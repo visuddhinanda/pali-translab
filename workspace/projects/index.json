@@ -1,7 +1,37 @@
 {
  "schema": 2,
- "updated": "2026-11-26 18:29:00",
+ "updated": "2026-12-02 10:25:41",
  "projects": [
+  {
+   "name": "vin3-vajirabuddhi",
+   "title": "律藏·大品 金刚觉疏 Vajirabuddhi 大品释（209:1708–2216）",
+   "state": "done",
+   "book": 215,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 5,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 5,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 194,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 190,
+    "failed": 0,
+    "skipped": 4,
+    "fixed": 0
+   },
+   "chars": 198851,
+   "pct": 100.0,
+   "updated": "2026-11-27 06:29:22",
+   "created": "2026-11-27 00:32:42"
+  },
   {
    "name": "kn13",
    "title": "所行藏 Cariyāpiṭaka 两层汉译（本文／义注 Cariyāpiṭaka-aṭṭhakathā）",
