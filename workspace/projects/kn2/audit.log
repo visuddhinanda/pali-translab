@@ -1913,3 +1913,4 @@
 {"ts":"2026-11-13T14:46:49Z","task":"SM27:revise","status":"ok","detail":"至多 77 句","book":"156","para":"1238-1392","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
 {"ts":"2026-11-13T14:49:55Z","task":"ESM:export","status":"ok","detail":"/mnt/workspace/pali-translab/workspace/projects/kn2/export","book":"156","para":"3-1392","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
 {"ts":"2026-11-13T15:04:33Z","task":"ESA:export","status":"ok","detail":"/mnt/workspace/pali-translab/workspace/projects/kn2/export","book":"122","para":"3-5229","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-12-03T05:18:25Z","task":"SM25:translate","status":"fixed","detail":"revise 已补齐（读回核对：缺的只有偈号数字句）","book":"156","para":"1080-1163","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}

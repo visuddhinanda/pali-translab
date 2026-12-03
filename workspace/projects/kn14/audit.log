@@ -5571,3 +5571,4 @@
 {"ts":"2026-12-02T17:47:28Z","task":"EA6:export","status":"ok","detail":"/home/ubuntu/workspace/pali-translab/workspace/projects/kn14/export","book":"114","para":"1-5079","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
 {"ts":"2026-12-02T17:48:10Z","task":"EA7:export","status":"ok","detail":"/home/ubuntu/workspace/pali-translab/workspace/projects/kn14/export","book":"115","para":"3-3688","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
 {"ts":"2026-12-02T17:51:47Z","task":"EA8:export","status":"ok","detail":"/home/ubuntu/workspace/pali-translab/workspace/projects/kn14/export","book":"117","para":"3-6463","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-12-03T04:33:42Z","task":"M2-5:translate","status":"fixed","detail":"revise 后缺 148-358-2-17（章尾题），已手补","book":"148","para":"319-398","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}

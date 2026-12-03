@@ -3,11 +3,11 @@
  "name": "kn10",
  "title": "譬喻 Apadāna 两层汉译（本文 长老譬喻·长老尼譬喻／义注 Visuddhajanavilāsinī）",
  "created": "2026-11-24 16:04:01",
- "updated": "2026-12-02 17:13:43",
+ "updated": "2026-12-03 05:18:33",
  "book": 143,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "idle",
+ "state": "done",
  "command": null,
  "steps": [
   "translate",

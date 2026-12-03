@@ -3,11 +3,11 @@
  "name": "kn15",
  "title": "大义释 Mahāniddesa 两层汉译（本文／义注 Saddhammapajjotikā）",
  "created": "2026-11-18 04:52:08",
- "updated": "2026-11-18 17:34:08",
+ "updated": "2026-12-03 05:18:33",
  "book": 149,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "idle",
+ "state": "done",
  "command": null,
  "steps": [
   "translate",

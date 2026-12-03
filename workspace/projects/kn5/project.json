@@ -3,11 +3,11 @@
  "name": "kn5",
  "title": "经集 Suttanipāta 两层汉译（本文／义注 Paramatthajotikā II）",
  "created": "2026-11-17 16:51:18",
- "updated": "2026-11-18 03:31:06",
+ "updated": "2026-12-03 05:18:33",
  "book": 159,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "idle",
+ "state": "done",
  "command": null,
  "steps": [
   "translate",
@@ -22781,7 +22781,7 @@
    "needs": [
     "M7:translate"
    ],
-   "status": "failed",
+   "status": "fixed",
    "tries": 2,
    "began": "2026-11-17 19:20:38",
    "ended": "2026-11-17 19:21:44",
