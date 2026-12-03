@@ -1,7 +1,127 @@
 {
  "schema": 2,
- "updated": "2026-11-26 15:57:45",
+ "updated": "2026-12-03 04:36:53",
  "projects": [
+  {
+   "name": "kn14",
+   "title": "本生 Jātaka 两层汉译（本文／义注 Jātaka-aṭṭhakathā）",
+   "state": "idle",
+   "book": 148,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 4,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 3,
+    "failed": 1,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 4990,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 4981,
+    "failed": 1,
+    "skipped": 3,
+    "fixed": 5
+   },
+   "chars": 5959736,
+   "pct": 100.0,
+   "updated": "2026-12-02 17:51:49",
+   "created": "2026-11-24 16:05:42"
+  },
+  {
+   "name": "kn10",
+   "title": "譬喻 Apadāna 两层汉译（本文 长老譬喻·长老尼譬喻／义注 Visuddhajanavilāsinī）",
+   "state": "idle",
+   "book": 143,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 4,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 4,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 1780,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 1774,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 6
+   },
+   "chars": 1957155,
+   "pct": 100.0,
+   "updated": "2026-12-02 17:13:43",
+   "created": "2026-11-24 16:04:01"
+  },
+  {
+   "name": "vin3-vajirabuddhi",
+   "title": "律藏·大品 金刚觉疏 Vajirabuddhi 大品释（209:1708–2216）",
+   "state": "done",
+   "book": 215,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 5,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 5,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 194,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 190,
+    "failed": 0,
+    "skipped": 4,
+    "fixed": 0
+   },
+   "chars": 198851,
+   "pct": 100.0,
+   "updated": "2026-11-27 06:29:22",
+   "created": "2026-11-27 00:32:42"
+  },
+  {
+   "name": "kn13",
+   "title": "所行藏 Cariyāpiṭaka 两层汉译（本文／义注 Cariyāpiṭaka-aṭṭhakathā）",
+   "state": "done",
+   "book": 146,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 4,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 4,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 500,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 500,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "chars": 598577,
+   "pct": 100.0,
+   "updated": "2026-11-26 18:28:59",
+   "created": "2026-11-25 16:34:38"
+  },
   {
    "name": "x40-tigumbacetiya-thomana",
    "title": "Tigumbacetiya thomanā 汉译（藏外·仅本文）",
@@ -421,6 +541,36 @@
    "pct": 100.0,
    "updated": "2026-11-26 14:58:19",
    "created": "2026-11-24 02:47:57"
+  },
+  {
+   "name": "kn9",
+   "title": "长老尼偈 Therīgāthā 两层汉译（本文／义注 Therīgāthā-aṭṭhakathā）",
+   "state": "done",
+   "book": 163,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 4,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 4,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 455,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 455,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "chars": 500143,
+   "pct": 100.0,
+   "updated": "2026-11-26 14:47:33",
+   "created": "2026-11-25 16:34:35"
   },
   {
    "name": "x44-jinalankara",
@@ -993,6 +1143,36 @@
    "created": "2026-11-24 11:28:47"
   },
   {
+   "name": "kn8",
+   "title": "长老偈 Theragāthā 两层汉译（本文／义注 Theragāthā-aṭṭhakathā）",
+   "state": "done",
+   "book": 162,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 4,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 4,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 1512,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 1511,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 1
+   },
+   "chars": 1707670,
+   "pct": 100.0,
+   "updated": "2026-11-26 08:04:57",
+   "created": "2026-11-25 16:34:29"
+  },
+  {
    "name": "x56-saddanitippakaranam-padamala",
    "title": "Saddanītippakaraṇaṃ (padamālā) 汉译（藏外·仅本文）",
    "state": "done",
@@ -1113,6 +1293,36 @@
    "created": "2026-11-24 11:28:16"
   },
   {
+   "name": "kn12",
+   "title": "佛种姓 Buddhavaṃsa 两层汉译（本文／义注 Buddhavaṃsa-aṭṭhakathā）",
+   "state": "done",
+   "book": 145,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 4,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 4,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 587,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 587,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "chars": 665825,
+   "pct": 100.0,
+   "updated": "2026-11-25 20:56:05",
+   "created": "2026-11-24 16:02:26"
+  },
+  {
    "name": "dn-pathikavagga",
    "title": "長部 波梨品 三層翻譯",
    "state": "done",
@@ -1141,6 +1351,36 @@
    "pct": 0.0,
    "updated": "2026-11-25 16:09:26",
    "created": "2026-11-23 18:02:24"
+  },
+  {
+   "name": "kn6",
+   "title": "天宫事 Vimānavatthu 两层汉译（本文／义注 Vimānavatthu-aṭṭhakathā）",
+   "state": "done",
+   "book": 160,
+   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+   "scan": true,
+   "jobs": 4,
+   "job_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 4,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 0
+   },
+   "units": 515,
+   "unit_counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 514,
+    "failed": 0,
+    "skipped": 0,
+    "fixed": 1
+   },
+   "chars": 598022,
+   "pct": 100.0,
+   "updated": "2026-11-25 10:37:11",
+   "created": "2026-11-24 16:02:17"
   },
   {
    "name": "mn-mulapannasa",
@@ -1175,152 +1415,32 @@
   {
    "name": "kn7",
    "title": "饿鬼事 Petavatthu 两层汉译（本文／义注 Petavatthu-aṭṭhakathā）",
-   "state": "running",
+   "state": "done",
    "book": 161,
    "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
    "scan": true,
    "jobs": 4,
    "job_counts": {
-    "pending": 3,
-    "running": 1,
-    "done": 0,
+    "pending": 0,
+    "running": 0,
+    "done": 4,
     "failed": 0,
     "skipped": 0,
     "fixed": 0
    },
    "units": 440,
    "unit_counts": {
-    "pending": 434,
-    "running": 3,
-    "done": 3,
+    "pending": 0,
+    "running": 0,
+    "done": 440,
     "failed": 0,
     "skipped": 0,
     "fixed": 0
    },
    "chars": 489463,
-   "pct": 1.7,
-   "updated": "2026-11-24 23:46:39",
+   "pct": 100.0,
+   "updated": "2026-11-25 04:24:45",
    "created": "2026-11-24 16:02:10"
-  },
-  {
-   "name": "kn14",
-   "title": "本生 Jātaka 两层汉译（本文／义注 Jātaka-aṭṭhakathā）",
-   "state": "idle",
-   "book": 148,
-   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
-   "scan": true,
-   "jobs": 4,
-   "job_counts": {
-    "pending": 4,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "units": 4990,
-   "unit_counts": {
-    "pending": 4990,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "chars": 5959736,
-   "pct": 0.0,
-   "updated": "2026-11-24 16:05:42",
-   "created": "2026-11-24 16:05:42"
-  },
-  {
-   "name": "kn10",
-   "title": "譬喻 Apadāna 两层汉译（本文 长老譬喻·长老尼譬喻／义注 Visuddhajanavilāsinī）",
-   "state": "idle",
-   "book": 143,
-   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
-   "scan": true,
-   "jobs": 4,
-   "job_counts": {
-    "pending": 4,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "units": 1780,
-   "unit_counts": {
-    "pending": 1780,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "chars": 1957155,
-   "pct": 0.0,
-   "updated": "2026-11-24 16:04:01",
-   "created": "2026-11-24 16:04:01"
-  },
-  {
-   "name": "kn12",
-   "title": "佛种姓 Buddhavaṃsa 两层汉译（本文／义注 Buddhavaṃsa-aṭṭhakathā）",
-   "state": "idle",
-   "book": 145,
-   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
-   "scan": true,
-   "jobs": 4,
-   "job_counts": {
-    "pending": 4,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "units": 587,
-   "unit_counts": {
-    "pending": 587,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "chars": 665825,
-   "pct": 0.0,
-   "updated": "2026-11-24 16:02:26",
-   "created": "2026-11-24 16:02:26"
-  },
-  {
-   "name": "kn6",
-   "title": "天宫事 Vimānavatthu 两层汉译（本文／义注 Vimānavatthu-aṭṭhakathā）",
-   "state": "idle",
-   "book": 160,
-   "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
-   "scan": true,
-   "jobs": 4,
-   "job_counts": {
-    "pending": 4,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "units": 515,
-   "unit_counts": {
-    "pending": 515,
-    "running": 0,
-    "done": 0,
-    "failed": 0,
-    "skipped": 0,
-    "fixed": 0
-   },
-   "chars": 598022,
-   "pct": 0.0,
-   "updated": "2026-11-24 16:02:17",
-   "created": "2026-11-24 16:02:17"
   },
   {
    "name": "kn19",

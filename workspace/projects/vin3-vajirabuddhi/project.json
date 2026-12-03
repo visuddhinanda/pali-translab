@@ -1,0 +1,9227 @@
+{
+ "schema": 3,
+ "name": "vin3-vajirabuddhi",
+ "title": "律藏·大品 金刚觉疏 Vajirabuddhi 大品释（209:1708–2216）",
+ "created": "2026-11-27 00:32:42",
+ "updated": "2026-11-27 06:29:22",
+ "book": 215,
+ "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+ "method": "default",
+ "state": "done",
+ "command": null,
+ "steps": [
+  "translate",
+  "review",
+  "revise",
+  "harmonize",
+  "export"
+ ],
+ "chunking": {
+  "chunk_chars": 5000,
+  "max_sents": 80,
+  "max_paras": 0,
+  "sent_counts": true,
+  "harm_chars": 30000,
+  "harm_sents": 200,
+  "harm_ctx": 60000,
+  "ref_chars": 0,
+  "scan": true
+ },
+ "align": null,
+ "books": {
+  "140": {
+   "layer": "atthakatha",
+   "title": "(SP) Mahāvagga-aṭṭhakathā"
+  },
+  "209": {
+   "layer": "tika",
+   "title": "Mahāvaggavaṇṇanā"
+  }
+ },
+ "layers": [
+  {
+   "layer": "tika",
+   "book": 209,
+   "title": "Mahāvaggavaṇṇanā",
+   "start": 1708,
+   "end": 2216,
+   "fam": "vin3",
+   "pfx": "T2-",
+   "id": "T2",
+   "chunks": [
+    {
+     "start": 1708,
+     "end": 1709,
+     "chars": 39,
+     "sents": 2,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 1708,
+       "end": 1708,
+       "title": "Mahāvaggavaṇṇanā"
+      },
+      {
+       "start": 1709,
+       "end": 1709,
+       "title": "1. Mahākhandhakavaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-1",
+     "book": 209,
+     "layer": "tika",
+     "title": "Mahāvaggavaṇṇanā … 1. Mahākhandhakavaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 3,
+         "end": 5
+        },
+        {
+         "start": 16,
+         "end": 24
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 3,
+        "end": 5
+       },
+       {
+        "start": 16,
+        "end": 24
+       }
+      ]
+     }
+    },
+    {
+     "start": 1710,
+     "end": 1715,
+     "chars": 3392,
+     "sents": 44,
+     "paras": 6,
+     "chapters": [
+      {
+       "start": 1710,
+       "end": 1721,
+       "title": "Bodhikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-2",
+     "book": 209,
+     "layer": "tika",
+     "title": "Bodhikathāvaṇṇanā（1710-1715）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 3,
+         "end": 5
+        },
+        {
+         "start": 16,
+         "end": 24
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 3,
+        "end": 5
+       },
+       {
+        "start": 16,
+        "end": 24
+       }
+      ]
+     }
+    },
+    {
+     "start": 1716,
+     "end": 1718,
+     "chars": 4869,
+     "sents": 51,
+     "paras": 3,
+     "chapters": [
+      {
+       "start": 1710,
+       "end": 1721,
+       "title": "Bodhikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-3",
+     "book": 209,
+     "layer": "tika",
+     "title": "Bodhikathāvaṇṇanā（1716-1718）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 3,
+         "end": 5
+        },
+        {
+         "start": 16,
+         "end": 24
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 3,
+        "end": 5
+       },
+       {
+        "start": 16,
+        "end": 24
+       }
+      ]
+     }
+    },
+    {
+     "start": 1719,
+     "end": 1721,
+     "chars": 1077,
+     "sents": 10,
+     "paras": 3,
+     "chapters": [
+      {
+       "start": 1710,
+       "end": 1721,
+       "title": "Bodhikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-4",
+     "book": 209,
+     "layer": "tika",
+     "title": "Bodhikathāvaṇṇanā（1719-1721）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 3,
+         "end": 5
+        },
+        {
+         "start": 16,
+         "end": 28
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 3,
+        "end": 5
+       },
+       {
+        "start": 16,
+        "end": 28
+       }
+      ]
+     }
+    },
+    {
+     "start": 1722,
+     "end": 1737,
+     "chars": 3927,
+     "sents": 69,
+     "paras": 16,
+     "chapters": [
+      {
+       "start": 1722,
+       "end": 1724,
+       "title": "Ajapālakathāvaṇṇanā"
+      },
+      {
+       "start": 1725,
+       "end": 1727,
+       "title": "Mucalindakathāvaṇṇanā"
+      },
+      {
+       "start": 1728,
+       "end": 1730,
+       "title": "Rājāyatanakathāvaṇṇanā"
+      },
+      {
+       "start": 1731,
+       "end": 1737,
+       "title": "Brahmayācanakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-5",
+     "book": 209,
+     "layer": "tika",
+     "title": "Ajapālakathāvaṇṇanā … Brahmayācanakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 29,
+         "end": 54
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 29,
+        "end": 54
+       }
+      ]
+     }
+    },
+    {
+     "start": 1738,
+     "end": 1745,
+     "chars": 4975,
+     "sents": 69,
+     "paras": 8,
+     "chapters": [
+      {
+       "start": 1738,
+       "end": 1782,
+       "title": "Pañcavaggiyakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-6",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pañcavaggiyakathāvaṇṇanā（1738-1745）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 55,
+         "end": 62
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 55,
+        "end": 62
+       }
+      ]
+     }
+    },
+    {
+     "start": 1746,
+     "end": 1758,
+     "chars": 4981,
+     "sents": 66,
+     "paras": 13,
+     "chapters": [
+      {
+       "start": 1738,
+       "end": 1782,
+       "title": "Pañcavaggiyakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-7",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pañcavaggiyakathāvaṇṇanā（1746-1758）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 63,
+         "end": 63
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 63,
+        "end": 63
+       }
+      ]
+     }
+    },
+    {
+     "start": 1759,
+     "end": 1778,
+     "chars": 2745,
+     "sents": 46,
+     "paras": 20,
+     "chapters": [
+      {
+       "start": 1738,
+       "end": 1782,
+       "title": "Pañcavaggiyakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-8",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pañcavaggiyakathāvaṇṇanā（1759-1778）",
+     "skip": [],
+     "parents": [],
+     "parent": null
+    },
+    {
+     "start": 1779,
+     "end": 1782,
+     "chars": 3829,
+     "sents": 46,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 1738,
+       "end": 1782,
+       "title": "Pañcavaggiyakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-9",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pañcavaggiyakathāvaṇṇanā（1779-1782）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 64,
+         "end": 65
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 64,
+        "end": 65
+       }
+      ]
+     }
+    },
+    {
+     "start": 1783,
+     "end": 1786,
+     "chars": 4877,
+     "sents": 62,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 1783,
+       "end": 1798,
+       "title": "Pabbajjākathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-10",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pabbajjākathāvaṇṇanā（1783-1786）",
+     "skip": [],
+     "parents": [],
+     "parent": null
+    },
+    {
+     "start": 1787,
+     "end": 1796,
+     "chars": 3430,
+     "sents": 38,
+     "paras": 10,
+     "chapters": [
+      {
+       "start": 1783,
+       "end": 1798,
+       "title": "Pabbajjākathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-11",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pabbajjākathāvaṇṇanā（1787-1796）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 74,
+         "end": 88
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 74,
+        "end": 88
+       }
+      ]
+     }
+    },
+    {
+     "start": 1797,
+     "end": 1798,
+     "chars": 1612,
+     "sents": 22,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 1783,
+       "end": 1798,
+       "title": "Pabbajjākathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-12",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pabbajjākathāvaṇṇanā（1797-1798）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 74,
+         "end": 88
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 74,
+        "end": 88
+       }
+      ]
+     }
+    },
+    {
+     "start": 1799,
+     "end": 1809,
+     "chars": 2952,
+     "sents": 62,
+     "paras": 11,
+     "chapters": [
+      {
+       "start": 1799,
+       "end": 1801,
+       "title": "Dutiyamārakathāvaṇṇanā"
+      },
+      {
+       "start": 1802,
+       "end": 1809,
+       "title": "Uruvelapāṭihāriyakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-13",
+     "book": 209,
+     "layer": "tika",
+     "title": "Dutiyamārakathāvaṇṇanā … Uruvelapāṭihāriyakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 89,
+         "end": 91
+        },
+        {
+         "start": 98,
+         "end": 99
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 89,
+        "end": 91
+       },
+       {
+        "start": 98,
+        "end": 99
+       }
+      ]
+     }
+    },
+    {
+     "start": 1810,
+     "end": 1831,
+     "chars": 2901,
+     "sents": 47,
+     "paras": 22,
+     "chapters": [
+      {
+       "start": 1810,
+       "end": 1818,
+       "title": "Bimbisārasamāgamakathāvaṇṇanā"
+      },
+      {
+       "start": 1819,
+       "end": 1831,
+       "title": "Sāriputtamoggallānapabbajjākathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-14",
+     "book": 209,
+     "layer": "tika",
+     "title": "Bimbisārasamāgamakathāvaṇṇanā … Sāriputtamoggallānapabbajjākathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 111,
+         "end": 111
+        },
+        {
+         "start": 114,
+         "end": 119
+        },
+        {
+         "start": 122,
+         "end": 123
+        },
+        {
+         "start": 125,
+         "end": 125
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 111,
+        "end": 111
+       },
+       {
+        "start": 114,
+        "end": 119
+       },
+       {
+        "start": 122,
+        "end": 123
+       },
+       {
+        "start": 125,
+        "end": 125
+       }
+      ]
+     }
+    },
+    {
+     "start": 1832,
+     "end": 1846,
+     "chars": 3816,
+     "sents": 51,
+     "paras": 15,
+     "chapters": [
+      {
+       "start": 1832,
+       "end": 1837,
+       "title": "Upajjhāyavattakathāvaṇṇanā"
+      },
+      {
+       "start": 1838,
+       "end": 1840,
+       "title": "Nasammāvattanādikathāvaṇṇanā"
+      },
+      {
+       "start": 1841,
+       "end": 1843,
+       "title": "Rādhabrāhmaṇavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1844,
+       "end": 1846,
+       "title": "Ācariyavattakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-15",
+     "book": 209,
+     "layer": "tika",
+     "title": "Upajjhāyavattakathāvaṇṇanā … Ācariyavattakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 124,
+         "end": 124
+        },
+        {
+         "start": 126,
+         "end": 138
+        },
+        {
+         "start": 142,
+         "end": 146
+        },
+        {
+         "start": 151,
+         "end": 152
+        },
+        {
+         "start": 155,
+         "end": 156
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 124,
+        "end": 124
+       },
+       {
+        "start": 126,
+        "end": 138
+       },
+       {
+        "start": 142,
+        "end": 146
+       },
+       {
+        "start": 151,
+        "end": 152
+       },
+       {
+        "start": 155,
+        "end": 156
+       }
+      ]
+     }
+    },
+    {
+     "start": 1847,
+     "end": 1849,
+     "chars": 2947,
+     "sents": 31,
+     "paras": 3,
+     "chapters": [
+      {
+       "start": 1847,
+       "end": 1851,
+       "title": "Nissayapaṭippassaddhikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-16",
+     "book": 209,
+     "layer": "tika",
+     "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1847-1849）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 162,
+         "end": 175
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 162,
+        "end": 175
+       }
+      ]
+     }
+    },
+    {
+     "start": 1850,
+     "end": 1851,
+     "chars": 2759,
+     "sents": 25,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 1847,
+       "end": 1851,
+       "title": "Nissayapaṭippassaddhikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-17",
+     "book": 209,
+     "layer": "tika",
+     "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1850-1851）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 162,
+         "end": 175
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 162,
+        "end": 175
+       }
+      ]
+     }
+    },
+    {
+     "start": 1852,
+     "end": 1871,
+     "chars": 4409,
+     "sents": 64,
+     "paras": 20,
+     "chapters": [
+      {
+       "start": 1852,
+       "end": 1854,
+       "title": "Upasampādetabbapañcakakathāvaṇṇanā"
+      },
+      {
+       "start": 1855,
+       "end": 1857,
+       "title": "Aññatitthiyapubbavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1858,
+       "end": 1860,
+       "title": "Pañcābādhavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1861,
+       "end": 1863,
+       "title": "Coravatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1864,
+       "end": 1867,
+       "title": "Iṇāyikadāsavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1868,
+       "end": 1871,
+       "title": "Kammārabhaṇḍuvatthādikathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-18",
+     "book": 209,
+     "layer": "tika",
+     "title": "Upasampādetabbapañcakakathāvaṇṇanā … Kammārabhaṇḍuvatthādikathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 176,
+         "end": 181
+        },
+        {
+         "start": 185,
+         "end": 187
+        },
+        {
+         "start": 199,
+         "end": 204
+        },
+        {
+         "start": 215,
+         "end": 225
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 176,
+        "end": 181
+       },
+       {
+        "start": 185,
+        "end": 187
+       },
+       {
+        "start": 199,
+        "end": 204
+       },
+       {
+        "start": 215,
+        "end": 225
+       }
+      ]
+     }
+    },
+    {
+     "start": 1872,
+     "end": 1922,
+     "chars": 3790,
+     "sents": 79,
+     "paras": 51,
+     "chapters": [
+      {
+       "start": 1872,
+       "end": 1919,
+       "title": "Rāhulavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1920,
+       "end": 1922,
+       "title": "Sikkhāpadadaṇḍakammavatthukathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-19",
+     "book": 209,
+     "layer": "tika",
+     "title": "Rāhulavatthukathāvaṇṇanā … Sikkhāpadadaṇḍakammavatthukathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 236,
+         "end": 264
+        },
+        {
+         "start": 267,
+         "end": 269
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 236,
+        "end": 264
+       },
+       {
+        "start": 267,
+        "end": 269
+       }
+      ]
+     }
+    },
+    {
+     "start": 1923,
+     "end": 1929,
+     "chars": 2903,
+     "sents": 35,
+     "paras": 7,
+     "chapters": [
+      {
+       "start": 1923,
+       "end": 1925,
+       "title": "Anāpucchāvaraṇavatthuādikathāvaṇṇanā"
+      },
+      {
+       "start": 1926,
+       "end": 1929,
+       "title": "Paṇḍakavatthukathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-20",
+     "book": 209,
+     "layer": "tika",
+     "title": "Anāpucchāvaraṇavatthuādikathāvaṇṇanā … Paṇḍakavatthukathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 270,
+         "end": 281
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 270,
+        "end": 281
+       }
+      ]
+     }
+    },
+    {
+     "start": 1930,
+     "end": 1945,
+     "chars": 4933,
+     "sents": 59,
+     "paras": 16,
+     "chapters": [
+      {
+       "start": 1930,
+       "end": 1933,
+       "title": "Theyyasaṃvāsakavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1934,
+       "end": 1936,
+       "title": "Titthiyapakkantakakathāvaṇṇanā"
+      },
+      {
+       "start": 1937,
+       "end": 1939,
+       "title": "Tiracchānagatavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1940,
+       "end": 1942,
+       "title": "Mātughātakādivatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1943,
+       "end": 1945,
+       "title": "Ubhatobyañjanakavatthukathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-21",
+     "book": 209,
+     "layer": "tika",
+     "title": "Theyyasaṃvāsakavatthukathāvaṇṇanā … Ubhatobyañjanakavatthukathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 282,
+         "end": 316
+        },
+        {
+         "start": 324,
+         "end": 327
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 282,
+        "end": 316
+       },
+       {
+        "start": 324,
+        "end": 327
+       }
+      ]
+     }
+    },
+    {
+     "start": 1946,
+     "end": 1950,
+     "chars": 4826,
+     "sents": 33,
+     "paras": 5,
+     "chapters": [
+      {
+       "start": 1946,
+       "end": 1948,
+       "title": "Anupajjhāyakādivatthukathāvaṇṇanā"
+      },
+      {
+       "start": 1949,
+       "end": 1950,
+       "title": "Apattakādivatthukathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-22",
+     "book": 209,
+     "layer": "tika",
+     "title": "Anupajjhāyakādivatthukathāvaṇṇanā … Apattakādivatthukathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 328,
+         "end": 335
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 328,
+        "end": 335
+       }
+      ]
+     }
+    },
+    {
+     "start": 1951,
+     "end": 1957,
+     "chars": 4552,
+     "sents": 44,
+     "paras": 7,
+     "chapters": [
+      {
+       "start": 1951,
+       "end": 1963,
+       "title": "Hatthacchinnādivatthukathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-23",
+     "book": 209,
+     "layer": "tika",
+     "title": "Hatthacchinnādivatthukathāvaṇṇanā（1951-1957）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 336,
+         "end": 354
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 336,
+        "end": 354
+       }
+      ]
+     }
+    },
+    {
+     "start": 1958,
+     "end": 1963,
+     "chars": 3209,
+     "sents": 39,
+     "paras": 6,
+     "chapters": [
+      {
+       "start": 1951,
+       "end": 1963,
+       "title": "Hatthacchinnādivatthukathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-24",
+     "book": 209,
+     "layer": "tika",
+     "title": "Hatthacchinnādivatthukathāvaṇṇanā（1958-1963）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 336,
+         "end": 354
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 336,
+        "end": 354
+       }
+      ]
+     }
+    },
+    {
+     "start": 1964,
+     "end": 1965,
+     "chars": 1049,
+     "sents": 13,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 1964,
+       "end": 1965,
+       "title": "Alajjīnissayavatthukathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-25",
+     "book": 209,
+     "layer": "tika",
+     "title": "Alajjīnissayavatthukathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 355,
+         "end": 358
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 355,
+        "end": 358
+       }
+      ]
+     }
+    },
+    {
+     "start": 1966,
+     "end": 1969,
+     "chars": 4485,
+     "sents": 44,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 1966,
+       "end": 1970,
+       "title": "Gamikādinissayavatthukathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-26",
+     "book": 209,
+     "layer": "tika",
+     "title": "Gamikādinissayavatthukathāvaṇṇanā（1966-1969）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 359,
+         "end": 366
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 359,
+        "end": 366
+       }
+      ]
+     }
+    },
+    {
+     "start": 1970,
+     "end": 1970,
+     "chars": 2069,
+     "sents": 23,
+     "paras": 1,
+     "chapters": [
+      {
+       "start": 1966,
+       "end": 1970,
+       "title": "Gamikādinissayavatthukathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-27",
+     "book": 209,
+     "layer": "tika",
+     "title": "Gamikādinissayavatthukathāvaṇṇanā（1970-1970）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 364,
+         "end": 366
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 364,
+        "end": 366
+       }
+      ]
+     }
+    },
+    {
+     "start": 1971,
+     "end": 1972,
+     "chars": 661,
+     "sents": 7,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 1971,
+       "end": 1972,
+       "title": "Upasampadāvidhikathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-28",
+     "book": 209,
+     "layer": "tika",
+     "title": "Upasampadāvidhikathāvaṇṇanā",
+     "skip": [],
+     "parents": [],
+     "parent": null
+    },
+    {
+     "start": 1973,
+     "end": 1981,
+     "chars": 4972,
+     "sents": 61,
+     "paras": 9,
+     "chapters": [
+      {
+       "start": 1973,
+       "end": 1983,
+       "title": "Cattāronissayādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-29",
+     "book": 209,
+     "layer": "tika",
+     "title": "Cattāronissayādikathāvaṇṇanā（1973-1981）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 373,
+         "end": 378
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 373,
+        "end": 378
+       }
+      ]
+     }
+    },
+    {
+     "start": 1982,
+     "end": 1983,
+     "chars": 62,
+     "sents": 2,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 1973,
+       "end": 1983,
+       "title": "Cattāronissayādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-30",
+     "book": 209,
+     "layer": "tika",
+     "title": "Cattāronissayādikathāvaṇṇanā（1982-1983）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 373,
+         "end": 378
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 373,
+        "end": 378
+       }
+      ]
+     }
+    },
+    {
+     "start": 1984,
+     "end": 1984,
+     "chars": 28,
+     "sents": 1,
+     "paras": 1,
+     "chapters": [
+      {
+       "start": 1984,
+       "end": 1984,
+       "title": "2. Uposathakkhandhakavaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-31",
+     "book": 209,
+     "layer": "tika",
+     "title": "2. Uposathakkhandhakavaṇṇanā",
+     "skip": [],
+     "parents": [],
+     "parent": null
+    },
+    {
+     "start": 1985,
+     "end": 1989,
+     "chars": 4470,
+     "sents": 47,
+     "paras": 5,
+     "chapters": [
+      {
+       "start": 1985,
+       "end": 1993,
+       "title": "Sannipātānujānanādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-32",
+     "book": 209,
+     "layer": "tika",
+     "title": "Sannipātānujānanādikathāvaṇṇanā（1985-1989）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 373,
+         "end": 378
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 373,
+        "end": 378
+       }
+      ]
+     }
+    },
+    {
+     "start": 1990,
+     "end": 1993,
+     "chars": 4496,
+     "sents": 58,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 1985,
+       "end": 1993,
+       "title": "Sannipātānujānanādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-33",
+     "book": 209,
+     "layer": "tika",
+     "title": "Sannipātānujānanādikathāvaṇṇanā（1990-1993）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 382,
+         "end": 387
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 382,
+        "end": 387
+       }
+      ]
+     }
+    },
+    {
+     "start": 1994,
+     "end": 2001,
+     "chars": 4254,
+     "sents": 54,
+     "paras": 8,
+     "chapters": [
+      {
+       "start": 1994,
+       "end": 2005,
+       "title": "Sīmānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-34",
+     "book": 209,
+     "layer": "tika",
+     "title": "Sīmānujānanakathāvaṇṇanā（1994-2001）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 389,
+         "end": 416
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 389,
+        "end": 416
+       }
+      ]
+     }
+    },
+    {
+     "start": 2002,
+     "end": 2005,
+     "chars": 3518,
+     "sents": 54,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 1994,
+       "end": 2005,
+       "title": "Sīmānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-35",
+     "book": 209,
+     "layer": "tika",
+     "title": "Sīmānujānanakathāvaṇṇanā（2002-2005）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 389,
+         "end": 426
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 389,
+        "end": 426
+       }
+      ]
+     }
+    },
+    {
+     "start": 2006,
+     "end": 2011,
+     "chars": 4137,
+     "sents": 57,
+     "paras": 6,
+     "chapters": [
+      {
+       "start": 2006,
+       "end": 2008,
+       "title": "Uposathāgārādikathāvaṇṇanā"
+      },
+      {
+       "start": 2009,
+       "end": 2011,
+       "title": "Avippavāsasīmānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-36",
+     "book": 209,
+     "layer": "tika",
+     "title": "Uposathāgārādikathāvaṇṇanā … Avippavāsasīmānujānanakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 427,
+         "end": 431
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 427,
+        "end": 431
+       }
+      ]
+     }
+    },
+    {
+     "start": 2012,
+     "end": 2020,
+     "chars": 4678,
+     "sents": 63,
+     "paras": 9,
+     "chapters": [
+      {
+       "start": 2012,
+       "end": 2022,
+       "title": "Gāmasīmādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-37",
+     "book": 209,
+     "layer": "tika",
+     "title": "Gāmasīmādikathāvaṇṇanā（2012-2020）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 437,
+         "end": 449
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 437,
+        "end": 449
+       }
+      ]
+     }
+    },
+    {
+     "start": 2021,
+     "end": 2022,
+     "chars": 2737,
+     "sents": 24,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 2012,
+       "end": 2022,
+       "title": "Gāmasīmādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-38",
+     "book": 209,
+     "layer": "tika",
+     "title": "Gāmasīmādikathāvaṇṇanā（2021-2022）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 437,
+         "end": 452
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 437,
+        "end": 452
+       }
+      ]
+     }
+    },
+    {
+     "start": 2023,
+     "end": 2034,
+     "chars": 4468,
+     "sents": 49,
+     "paras": 12,
+     "chapters": [
+      {
+       "start": 2023,
+       "end": 2024,
+       "title": "Uposathabhedādikathāvaṇṇanā"
+      },
+      {
+       "start": 2025,
+       "end": 2026,
+       "title": "Pātimokkhuddesakathāvaṇṇanā"
+      },
+      {
+       "start": 2027,
+       "end": 2028,
+       "title": "Adhammakammapaṭikkosanādikathāvaṇṇanā"
+      },
+      {
+       "start": 2029,
+       "end": 2030,
+       "title": "Pātimokkhuddesakaajjhesanādikathāvaṇṇanā"
+      },
+      {
+       "start": 2031,
+       "end": 2032,
+       "title": "Disaṃgamikādivatthukathāvaṇṇanā"
+      },
+      {
+       "start": 2033,
+       "end": 2034,
+       "title": "Pārisuddhidānakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-39",
+     "book": 209,
+     "layer": "tika",
+     "title": "Uposathabhedādikathāvaṇṇanā … Pārisuddhidānakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 453,
+         "end": 462
+        },
+        {
+         "start": 465,
+         "end": 468
+        },
+        {
+         "start": 475,
+         "end": 482
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 453,
+        "end": 462
+       },
+       {
+        "start": 465,
+        "end": 468
+       },
+       {
+        "start": 475,
+        "end": 482
+       }
+      ]
+     }
+    },
+    {
+     "start": 2035,
+     "end": 2052,
+     "chars": 4809,
+     "sents": 58,
+     "paras": 18,
+     "chapters": [
+      {
+       "start": 2035,
+       "end": 2036,
+       "title": "Chandadānādikathāvaṇṇanā"
+      },
+      {
+       "start": 2037,
+       "end": 2038,
+       "title": "Āpattipaṭikammavidhikathādivaṇṇanā"
+      },
+      {
+       "start": 2039,
+       "end": 2040,
+       "title": "Anāpattipannarasakādikathāvaṇṇanā"
+      },
+      {
+       "start": 2041,
+       "end": 2042,
+       "title": "Sīmokkantikapeyyālakathāvaṇṇanā"
+      },
+      {
+       "start": 2043,
+       "end": 2044,
+       "title": "Liṅgādidassanakathāvaṇṇanā"
+      },
+      {
+       "start": 2045,
+       "end": 2046,
+       "title": "Nagantabbagantabbavārakathāvaṇṇanā"
+      },
+      {
+       "start": 2047,
+       "end": 2049,
+       "title": "Vajjanīyapuggalasandassanakathāvaṇṇanā"
+      },
+      {
+       "start": 2050,
+       "end": 2050,
+       "title": "3. Vassūpanāyikakkhandhakavaṇṇanā"
+      },
+      {
+       "start": 2051,
+       "end": 2052,
+       "title": "Vassūpanāyikānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-40",
+     "book": 209,
+     "layer": "tika",
+     "title": "Chandadānādikathāvaṇṇanā … Vassūpanāyikānujānanakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 478,
+         "end": 482
+        },
+        {
+         "start": 500,
+         "end": 503
+        },
+        {
+         "start": 512,
+         "end": 512
+        },
+        {
+         "start": 515,
+         "end": 517
+        },
+        {
+         "start": 519,
+         "end": 525
+        },
+        {
+         "start": 527,
+         "end": 528
+        },
+        {
+         "start": 530,
+         "end": 531
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 478,
+        "end": 482
+       },
+       {
+        "start": 500,
+        "end": 503
+       },
+       {
+        "start": 512,
+        "end": 512
+       },
+       {
+        "start": 515,
+        "end": 517
+       },
+       {
+        "start": 519,
+        "end": 525
+       },
+       {
+        "start": 527,
+        "end": 528
+       },
+       {
+        "start": 530,
+        "end": 531
+       }
+      ]
+     }
+    },
+    {
+     "start": 2053,
+     "end": 2061,
+     "chars": 3203,
+     "sents": 31,
+     "paras": 9,
+     "chapters": [
+      {
+       "start": 2053,
+       "end": 2054,
+       "title": "Vassānecārikāpaṭikkhepādikathāvaṇṇanā"
+      },
+      {
+       "start": 2055,
+       "end": 2056,
+       "title": "Sattāhakaraṇīyānujānanakathāvaṇṇanā"
+      },
+      {
+       "start": 2057,
+       "end": 2059,
+       "title": "Pahiteyevaanujānanakathāvaṇṇanā"
+      },
+      {
+       "start": 2060,
+       "end": 2061,
+       "title": "Antarāyeanāpattivassacchedakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-41",
+     "book": 209,
+     "layer": "tika",
+     "title": "Vassānecārikāpaṭikkhepādikathāvaṇṇanā … Antarāyeanāpattivassacchedakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 535,
+         "end": 540
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 535,
+        "end": 540
+       }
+      ]
+     }
+    },
+    {
+     "start": 2062,
+     "end": 2065,
+     "chars": 4856,
+     "sents": 51,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 2062,
+       "end": 2065,
+       "title": "Vajādīsuvassūpagamanakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-42",
+     "book": 209,
+     "layer": "tika",
+     "title": "Vajādīsuvassūpagamanakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 543,
+         "end": 547
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 543,
+        "end": 547
+       }
+      ]
+     }
+    },
+    {
+     "start": 2066,
+     "end": 2079,
+     "chars": 4187,
+     "sents": 48,
+     "paras": 14,
+     "chapters": [
+      {
+       "start": 2066,
+       "end": 2072,
+       "title": "Adhammikakatikādikathāvaṇṇanā"
+      },
+      {
+       "start": 2073,
+       "end": 2073,
+       "title": "4. Pavāraṇākkhandhakavaṇṇanā"
+      },
+      {
+       "start": 2074,
+       "end": 2075,
+       "title": "Aphāsukavihārakathāvaṇṇanā"
+      },
+      {
+       "start": 2076,
+       "end": 2077,
+       "title": "Pavāraṇābhedavaṇṇanā"
+      },
+      {
+       "start": 2078,
+       "end": 2079,
+       "title": "Pavāraṇādānānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-43",
+     "book": 209,
+     "layer": "tika",
+     "title": "Adhammikakatikādikathāvaṇṇanā … Pavāraṇādānānujānanakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 549,
+         "end": 554
+        },
+        {
+         "start": 558,
+         "end": 558
+        },
+        {
+         "start": 560,
+         "end": 568
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 549,
+        "end": 554
+       },
+       {
+        "start": 558,
+        "end": 558
+       },
+       {
+        "start": 560,
+        "end": 568
+       }
+      ]
+     }
+    },
+    {
+     "start": 2080,
+     "end": 2095,
+     "chars": 4066,
+     "sents": 60,
+     "paras": 16,
+     "chapters": [
+      {
+       "start": 2080,
+       "end": 2085,
+       "title": "Anāpattipannarasakādikathāvaṇṇanā"
+      },
+      {
+       "start": 2086,
+       "end": 2086,
+       "title": "5. Cammakkhandhakavaṇṇanā"
+      },
+      {
+       "start": 2087,
+       "end": 2088,
+       "title": "Soṇakoḷivisavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 2089,
+       "end": 2091,
+       "title": "Soṇassapabbajjākathāvaṇṇanā"
+      },
+      {
+       "start": 2092,
+       "end": 2093,
+       "title": "Sabbanīlikādipaṭikkhepakathāvaṇṇanā"
+      },
+      {
+       "start": 2094,
+       "end": 2095,
+       "title": "Yānādipaṭikkhepakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-44",
+     "book": 209,
+     "layer": "tika",
+     "title": "Anāpattipannarasakādikathāvaṇṇanā … Yānādipaṭikkhepakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 566,
+         "end": 568
+        },
+        {
+         "start": 571,
+         "end": 572
+        },
+        {
+         "start": 581,
+         "end": 581
+        },
+        {
+         "start": 583,
+         "end": 586
+        },
+        {
+         "start": 593,
+         "end": 605
+        },
+        {
+         "start": 608,
+         "end": 610
+        },
+        {
+         "start": 619,
+         "end": 620
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 566,
+        "end": 568
+       },
+       {
+        "start": 571,
+        "end": 572
+       },
+       {
+        "start": 581,
+        "end": 581
+       },
+       {
+        "start": 583,
+        "end": 586
+       },
+       {
+        "start": 593,
+        "end": 605
+       },
+       {
+        "start": 608,
+        "end": 610
+       },
+       {
+        "start": 619,
+        "end": 620
+       }
+      ]
+     }
+    },
+    {
+     "start": 2096,
+     "end": 2101,
+     "chars": 1059,
+     "sents": 14,
+     "paras": 6,
+     "chapters": [
+      {
+       "start": 2096,
+       "end": 2100,
+       "title": "Sabbacammapaṭikkhepādikathāvaṇṇanā"
+      },
+      {
+       "start": 2101,
+       "end": 2101,
+       "title": "6. Bhesajjakkhandhakavaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-45",
+     "book": 209,
+     "layer": "tika",
+     "title": "Sabbacammapaṭikkhepādikathāvaṇṇanā … 6. Bhesajjakkhandhakavaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 621,
+         "end": 623
+        },
+        {
+         "start": 626,
+         "end": 633
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 621,
+        "end": 623
+       },
+       {
+        "start": 626,
+        "end": 633
+       }
+      ]
+     }
+    },
+    {
+     "start": 2102,
+     "end": 2106,
+     "chars": 4596,
+     "sents": 52,
+     "paras": 5,
+     "chapters": [
+      {
+       "start": 2102,
+       "end": 2110,
+       "title": "Pañcabhesajjādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-46",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pañcabhesajjādikathāvaṇṇanā（2102-2106）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 631,
+         "end": 633
+        },
+        {
+         "start": 635,
+         "end": 635
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 631,
+        "end": 633
+       },
+       {
+        "start": 635,
+        "end": 635
+       }
+      ]
+     }
+    },
+    {
+     "start": 2107,
+     "end": 2110,
+     "chars": 1095,
+     "sents": 22,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 2102,
+       "end": 2110,
+       "title": "Pañcabhesajjādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-47",
+     "book": 209,
+     "layer": "tika",
+     "title": "Pañcabhesajjādikathāvaṇṇanā（2107-2110）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 636,
+         "end": 641
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 636,
+        "end": 641
+       }
+      ]
+     }
+    },
+    {
+     "start": 2111,
+     "end": 2120,
+     "chars": 2982,
+     "sents": 43,
+     "paras": 10,
+     "chapters": [
+      {
+       "start": 2111,
+       "end": 2114,
+       "title": "Guḷādianujānanakathāvaṇṇanā"
+      },
+      {
+       "start": 2115,
+       "end": 2116,
+       "title": "Manussamaṃsapaṭikkhepakathāvaṇṇanā"
+      },
+      {
+       "start": 2117,
+       "end": 2120,
+       "title": "Hatthimaṃsādipaṭikkhepakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-48",
+     "book": 209,
+     "layer": "tika",
+     "title": "Guḷādianujānanakathāvaṇṇanā … Hatthimaṃsādipaṭikkhepakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 650,
+         "end": 650
+        },
+        {
+         "start": 653,
+         "end": 657
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 650,
+        "end": 650
+       },
+       {
+        "start": 653,
+        "end": 657
+       }
+      ]
+     }
+    },
+    {
+     "start": 2121,
+     "end": 2123,
+     "chars": 4242,
+     "sents": 30,
+     "paras": 3,
+     "chapters": [
+      {
+       "start": 2121,
+       "end": 2125,
+       "title": "Yāgumadhugoḷakādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-49",
+     "book": 209,
+     "layer": "tika",
+     "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2121-2123）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 660,
+         "end": 660
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 660,
+        "end": 660
+       }
+      ]
+     }
+    },
+    {
+     "start": 2124,
+     "end": 2125,
+     "chars": 1102,
+     "sents": 8,
+     "paras": 2,
+     "chapters": [
+      {
+       "start": 2121,
+       "end": 2125,
+       "title": "Yāgumadhugoḷakādikathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-50",
+     "book": 209,
+     "layer": "tika",
+     "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2124-2125）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 661,
+         "end": 663
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 661,
+        "end": 663
+       }
+      ]
+     }
+    },
+    {
+     "start": 2126,
+     "end": 2133,
+     "chars": 2338,
+     "sents": 36,
+     "paras": 8,
+     "chapters": [
+      {
+       "start": 2126,
+       "end": 2128,
+       "title": "Kappiyabhūmianujānanakathāvaṇṇanā"
+      },
+      {
+       "start": 2129,
+       "end": 2132,
+       "title": "Keṇiyajaṭilavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 2133,
+       "end": 2133,
+       "title": "7. Kathinakkhandhakavaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-51",
+     "book": 209,
+     "layer": "tika",
+     "title": "Kappiyabhūmianujānanakathāvaṇṇanā … 7. Kathinakkhandhakavaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 672,
+         "end": 687
+        },
+        {
+         "start": 689,
+         "end": 689
+        },
+        {
+         "start": 692,
+         "end": 713
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 672,
+        "end": 687
+       },
+       {
+        "start": 689,
+        "end": 689
+       },
+       {
+        "start": 692,
+        "end": 713
+       }
+      ]
+     }
+    },
+    {
+     "start": 2134,
+     "end": 2138,
+     "chars": 4598,
+     "sents": 44,
+     "paras": 5,
+     "chapters": [
+      {
+       "start": 2134,
+       "end": 2143,
+       "title": "Kathinānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-52",
+     "book": 209,
+     "layer": "tika",
+     "title": "Kathinānujānanakathāvaṇṇanā（2134-2138）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 700,
+         "end": 713
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 700,
+        "end": 713
+       }
+      ]
+     }
+    },
+    {
+     "start": 2139,
+     "end": 2142,
+     "chars": 4878,
+     "sents": 50,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 2134,
+       "end": 2143,
+       "title": "Kathinānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-53",
+     "book": 209,
+     "layer": "tika",
+     "title": "Kathinānujānanakathāvaṇṇanā（2139-2142）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 700,
+         "end": 718
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 700,
+        "end": 718
+       }
+      ]
+     }
+    },
+    {
+     "start": 2143,
+     "end": 2143,
+     "chars": 533,
+     "sents": 6,
+     "paras": 1,
+     "chapters": [
+      {
+       "start": 2134,
+       "end": 2143,
+       "title": "Kathinānujānanakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-54",
+     "book": 209,
+     "layer": "tika",
+     "title": "Kathinānujānanakathāvaṇṇanā（2143-2143）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 719,
+         "end": 719
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 719,
+        "end": 719
+       }
+      ]
+     }
+    },
+    {
+     "start": 2144,
+     "end": 2147,
+     "chars": 4973,
+     "sents": 49,
+     "paras": 4,
+     "chapters": [
+      {
+       "start": 2144,
+       "end": 2150,
+       "title": "Ādāyasattakakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-55",
+     "book": 209,
+     "layer": "tika",
+     "title": "Ādāyasattakakathāvaṇṇanā（2144-2147）",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 720,
+         "end": 736
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 720,
+        "end": 736
+       }
+      ]
+     }
+    },
+    {
+     "start": 2148,
+     "end": 2150,
+     "chars": 713,
+     "sents": 9,
+     "paras": 3,
+     "chapters": [
+      {
+       "start": 2144,
+       "end": 2150,
+       "title": "Ādāyasattakakathāvaṇṇanā"
+      }
+     ],
+     "split": true,
+     "id": "T2-56",
+     "book": 209,
+     "layer": "tika",
+     "title": "Ādāyasattakakathāvaṇṇanā（2148-2150）",
+     "skip": [],
+     "parents": [],
+     "parent": null
+    },
+    {
+     "start": 2151,
+     "end": 2175,
+     "chars": 4283,
+     "sents": 57,
+     "paras": 25,
+     "chapters": [
+      {
+       "start": 2151,
+       "end": 2151,
+       "title": "8. Cīvarakkhandhakavaṇṇanā"
+      },
+      {
+       "start": 2152,
+       "end": 2155,
+       "title": "Jīvakavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 2156,
+       "end": 2157,
+       "title": "Pajjotarājavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 2158,
+       "end": 2159,
+       "title": "Samattiṃsavirecanakathāvaṇṇanā"
+      },
+      {
+       "start": 2160,
+       "end": 2161,
+       "title": "Varayācanakathāvaṇṇanā"
+      },
+      {
+       "start": 2162,
+       "end": 2164,
+       "title": "Kambalānujānanādikathāvaṇṇanā"
+      },
+      {
+       "start": 2165,
+       "end": 2166,
+       "title": "Bhaṇḍāgārasammutiādikathāvaṇṇanā"
+      },
+      {
+       "start": 2167,
+       "end": 2168,
+       "title": "Cīvararajanakathāvaṇṇanā"
+      },
+      {
+       "start": 2169,
+       "end": 2171,
+       "title": "Nisīdanādianujānanakathāvaṇṇanā"
+      },
+      {
+       "start": 2172,
+       "end": 2173,
+       "title": "Saṅghikacīvaruppādakathāvaṇṇanā"
+      },
+      {
+       "start": 2174,
+       "end": 2175,
+       "title": "Upanandasakyaputtavatthukathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-57",
+     "book": 209,
+     "layer": "tika",
+     "title": "8. Cīvarakkhandhakavaṇṇanā … Upanandasakyaputtavatthukathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 737,
+         "end": 739
+        },
+        {
+         "start": 741,
+         "end": 745
+        },
+        {
+         "start": 752,
+         "end": 755
+        },
+        {
+         "start": 758,
+         "end": 762
+        },
+        {
+         "start": 766,
+         "end": 785
+        },
+        {
+         "start": 794,
+         "end": 794
+        },
+        {
+         "start": 800,
+         "end": 811
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 737,
+        "end": 739
+       },
+       {
+        "start": 741,
+        "end": 745
+       },
+       {
+        "start": 752,
+        "end": 755
+       },
+       {
+        "start": 758,
+        "end": 762
+       },
+       {
+        "start": 766,
+        "end": 785
+       },
+       {
+        "start": 794,
+        "end": 794
+       },
+       {
+        "start": 800,
+        "end": 811
+       }
+      ]
+     }
+    },
+    {
+     "start": 2176,
+     "end": 2183,
+     "chars": 3252,
+     "sents": 33,
+     "paras": 8,
+     "chapters": [
+      {
+       "start": 2176,
+       "end": 2179,
+       "title": "Matasantakakathāvaṇṇanā"
+      },
+      {
+       "start": 2180,
+       "end": 2181,
+       "title": "Vassaṃvutthānaṃanuppannacīvarakathāvaṇṇanā"
+      },
+      {
+       "start": 2182,
+       "end": 2183,
+       "title": "Saṅghebhinnecīvaruppādakathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-58",
+     "book": 209,
+     "layer": "tika",
+     "title": "Matasantakakathāvaṇṇanā … Saṅghebhinnecīvaruppādakathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 817,
+         "end": 823
+        },
+        {
+         "start": 828,
+         "end": 829
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 817,
+        "end": 823
+       },
+       {
+        "start": 828,
+        "end": 829
+       }
+      ]
+     }
+    },
+    {
+     "start": 2184,
+     "end": 2197,
+     "chars": 4564,
+     "sents": 57,
+     "paras": 14,
+     "chapters": [
+      {
+       "start": 2184,
+       "end": 2190,
+       "title": "Aṭṭhacīvaramātikākathāvaṇṇanā"
+      },
+      {
+       "start": 2191,
+       "end": 2191,
+       "title": "9. Campeyyakkhandhakavaṇṇanā"
+      },
+      {
+       "start": 2192,
+       "end": 2193,
+       "title": "Dvenissāraṇādikathāvaṇṇanā"
+      },
+      {
+       "start": 2194,
+       "end": 2196,
+       "title": "Upālipucchākathāvaṇṇanā"
+      },
+      {
+       "start": 2197,
+       "end": 2197,
+       "title": "10. Kosambakakkhandhakavaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-59",
+     "book": 209,
+     "layer": "tika",
+     "title": "Aṭṭhacīvaramātikākathāvaṇṇanā … 10. Kosambakakkhandhakavaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 830,
+         "end": 865
+        },
+        {
+         "start": 877,
+         "end": 878
+        },
+        {
+         "start": 881,
+         "end": 882
+        },
+        {
+         "start": 886,
+         "end": 889
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 830,
+        "end": 865
+       },
+       {
+        "start": 877,
+        "end": 878
+       },
+       {
+        "start": 881,
+        "end": 882
+       },
+       {
+        "start": 886,
+        "end": 889
+       }
+      ]
+     }
+    },
+    {
+     "start": 2198,
+     "end": 2216,
+     "chars": 2688,
+     "sents": 28,
+     "paras": 19,
+     "chapters": [
+      {
+       "start": 2198,
+       "end": 2200,
+       "title": "Kosambakavivādakathāvaṇṇanā"
+      },
+      {
+       "start": 2201,
+       "end": 2202,
+       "title": "Dīghāvuvatthukathāvaṇṇanā"
+      },
+      {
+       "start": 2203,
+       "end": 2204,
+       "title": "Pālileyyakagamanakathāvaṇṇanā"
+      },
+      {
+       "start": 2205,
+       "end": 2206,
+       "title": "Aṭṭhārasavatthukathāvaṇṇanā"
+      },
+      {
+       "start": 2207,
+       "end": 2216,
+       "title": "Saṅghasāmaggīkathāvaṇṇanā"
+      }
+     ],
+     "split": false,
+     "id": "T2-60",
+     "book": 209,
+     "layer": "tika",
+     "title": "Kosambakavivādakathāvaṇṇanā … Saṅghasāmaggīkathāvaṇṇanā",
+     "skip": [],
+     "parents": [
+      {
+       "book": 140,
+       "layer": "atthakatha",
+       "work": "A",
+       "spans": [
+        {
+         "start": 886,
+         "end": 889
+        },
+        {
+         "start": 892,
+         "end": 892
+        },
+        {
+         "start": 902,
+         "end": 906
+        },
+        {
+         "start": 909,
+         "end": 909
+        },
+        {
+         "start": 911,
+         "end": 923
+        }
+       ]
+      }
+     ],
+     "parent": {
+      "book": 140,
+      "layer": "atthakatha",
+      "work": "A",
+      "works": [
+       "A"
+      ],
+      "spans": [
+       {
+        "start": 886,
+        "end": 889
+       },
+       {
+        "start": 892,
+        "end": 892
+       },
+       {
+        "start": 902,
+        "end": 906
+       },
+       {
+        "start": 909,
+        "end": 909
+       },
+       {
+        "start": 911,
+        "end": 923
+       }
+      ]
+     }
+    }
+   ],
+   "paras": 509,
+   "chars": 198851,
+   "sents": 2437,
+   "layer_cn": "复注 ṭīkā",
+   "parent_ids": [
+    "A"
+   ]
+  }
+ ],
+ "harmonize": [
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     1
+    ],
+    [
+     "cs",
+     9
+    ]
+   ],
+   "chars": 13304,
+   "sents": 176,
+   "ctx_chars": 26403,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1708,
+     "end": 1737
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 3,
+     "end": 5
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 16,
+     "end": 54
+    }
+   ],
+   "id": "H56",
+   "kind": "pair",
+   "title": "A+T2 cs 1-cs 9"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     10
+    ],
+    [
+     "cs",
+     13
+    ]
+   ],
+   "chars": 12701,
+   "sents": 181,
+   "ctx_chars": 2674,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1738,
+     "end": 1778
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 55,
+     "end": 63
+    }
+   ],
+   "id": "H57",
+   "kind": "pair",
+   "title": "A+T2 cs 10-cs 13"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     18
+    ],
+    [
+     "cs",
+     35
+    ]
+   ],
+   "chars": 14795,
+   "sents": 190,
+   "ctx_chars": 8943,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1779,
+     "end": 1803
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 64,
+     "end": 65
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 74,
+     "end": 91
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 98,
+     "end": 99
+    }
+   ],
+   "id": "H58",
+   "kind": "pair",
+   "title": "A+T2 cs 18-cs 35"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     39
+    ],
+    [
+     "cs",
+     84
+    ]
+   ],
+   "chars": 14669,
+   "sents": 199,
+   "ctx_chars": 25295,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1804,
+     "end": 1854
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 98,
+     "end": 99
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 111,
+     "end": 111
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 114,
+     "end": 119
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 122,
+     "end": 138
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 142,
+     "end": 146
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 151,
+     "end": 152
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 155,
+     "end": 156
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 162,
+     "end": 181
+    }
+   ],
+   "id": "H59",
+   "kind": "pair",
+   "title": "A+T2 cs 39-cs 84"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     86
+    ],
+    [
+     "cs",
+     109
+    ]
+   ],
+   "chars": 10761,
+   "sents": 173,
+   "ctx_chars": 31157,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1855,
+     "end": 1929
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 185,
+     "end": 187
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 199,
+     "end": 204
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 215,
+     "end": 225
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 236,
+     "end": 264
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 267,
+     "end": 281
+    }
+   ],
+   "id": "H60",
+   "kind": "pair",
+   "title": "A+T2 cs 86-cs 109"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     110
+    ],
+    [
+     "cs",
+     121
+    ]
+   ],
+   "chars": 19551,
+   "sents": 198,
+   "ctx_chars": 29791,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1930,
+     "end": 1967
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 282,
+     "end": 316
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 324,
+     "end": 362
+    }
+   ],
+   "id": "H61",
+   "kind": "pair",
+   "title": "A+T2 cs 110-cs 121"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     122
+    ],
+    [
+     "cs",
+     130
+    ]
+   ],
+   "chars": 17192,
+   "sents": 191,
+   "ctx_chars": 2337,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1968,
+     "end": 1990
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 363,
+     "end": 366
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 373,
+     "end": 378
+    }
+   ],
+   "id": "H62",
+   "kind": "pair",
+   "title": "A+T2 cs 122-cs 130"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     135
+    ],
+    [
+     "cs",
+     142
+    ]
+   ],
+   "chars": 12560,
+   "sents": 178,
+   "ctx_chars": 24879,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1991,
+     "end": 2009
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 382,
+     "end": 387
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 389,
+     "end": 431
+    }
+   ],
+   "id": "H63",
+   "kind": "pair",
+   "title": "A+T2 cs 135-cs 142"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     142
+    ],
+    [
+     "cs",
+     180
+    ]
+   ],
+   "chars": 16517,
+   "sents": 197,
+   "ctx_chars": 26716,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2010,
+     "end": 2044
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 429,
+     "end": 431
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 437,
+     "end": 462
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 465,
+     "end": 468
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 475,
+     "end": 482
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 500,
+     "end": 503
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 512,
+     "end": 512
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 515,
+     "end": 515
+    }
+   ],
+   "id": "H64",
+   "kind": "pair",
+   "title": "A+T2 cs 142-cs 180"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     181
+    ],
+    [
+     "cs",
+     243
+    ]
+   ],
+   "chars": 17647,
+   "sents": 195,
+   "ctx_chars": 17999,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2045,
+     "end": 2090
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 516,
+     "end": 517
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 519,
+     "end": 525
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 527,
+     "end": 528
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 530,
+     "end": 531
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 535,
+     "end": 540
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 543,
+     "end": 547
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 549,
+     "end": 554
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 558,
+     "end": 558
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 560,
+     "end": 568
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 571,
+     "end": 572
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 581,
+     "end": 581
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 583,
+     "end": 586
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 593,
+     "end": 599
+    }
+   ],
+   "id": "H65",
+   "kind": "pair",
+   "title": "A+T2 cs 181-cs 243"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     244
+    ],
+    [
+     "cs",
+     285
+    ]
+   ],
+   "chars": 16334,
+   "sents": 190,
+   "ctx_chars": 12297,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2091,
+     "end": 2125
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 600,
+     "end": 605
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 608,
+     "end": 610
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 619,
+     "end": 623
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 626,
+     "end": 633
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 635,
+     "end": 641
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 650,
+     "end": 650
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 653,
+     "end": 657
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 660,
+     "end": 663
+    }
+   ],
+   "id": "H66",
+   "kind": "pair",
+   "title": "A+T2 cs 244-cs 285"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     295
+    ],
+    [
+     "cs",
+     328
+    ]
+   ],
+   "chars": 18216,
+   "sents": 200,
+   "ctx_chars": 29558,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2126,
+     "end": 2154
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 672,
+     "end": 687
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 689,
+     "end": 689
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 692,
+     "end": 739
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 741,
+     "end": 742
+    }
+   ],
+   "id": "H67",
+   "kind": "pair",
+   "title": "A+T2 cs 295-cs 328"
+  },
+  {
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "cs": [
+    [
+     "cs",
+     329
+    ],
+    [
+     "cs",
+     477
+    ]
+   ],
+   "chars": 14604,
+   "sents": 169,
+   "ctx_chars": 52160,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2155,
+     "end": 2216
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 743,
+     "end": 745
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 752,
+     "end": 755
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 758,
+     "end": 762
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 766,
+     "end": 785
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 794,
+     "end": 794
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 800,
+     "end": 811
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 817,
+     "end": 823
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 828,
+     "end": 865
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 877,
+     "end": 878
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 881,
+     "end": 882
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 886,
+     "end": 889
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 892,
+     "end": 892
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 902,
+     "end": 906
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 909,
+     "end": 909
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 911,
+     "end": 923
+    }
+   ],
+   "id": "H68",
+   "kind": "pair",
+   "title": "A+T2 cs 329-cs 477"
+  }
+ ],
+ "exports": [
+  {
+   "id": "ET2",
+   "book": 209,
+   "layer": "tika",
+   "start": 1708,
+   "end": 2216,
+   "title": "Mahāvaggavaṇṇanā"
+  }
+ ],
+ "stages": [
+  {
+   "id": "translate",
+   "step": "translate",
+   "layer": ""
+  },
+  {
+   "id": "review",
+   "step": "review",
+   "layer": ""
+  },
+  {
+   "id": "revise",
+   "step": "revise",
+   "layer": ""
+  },
+  {
+   "id": "harmonize",
+   "step": "harmonize",
+   "layer": ""
+  },
+  {
+   "id": "export",
+   "step": "export",
+   "layer": ""
+  }
+ ],
+ "tasks": [
+  {
+   "id": "T2-1:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1708,
+   "end": 1709,
+   "chars": 39,
+   "sents": 2,
+   "title": "Mahāvaggavaṇṇanā … 1. Mahākhandhakavaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:35:20",
+   "ended": "2026-11-27 00:35:37",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-2:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1710,
+   "end": 1715,
+   "chars": 3392,
+   "sents": 44,
+   "title": "Bodhikathāvaṇṇanā（1710-1715）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:35:37",
+   "ended": "2026-11-27 00:36:02",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-3:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1716,
+   "end": 1718,
+   "chars": 4869,
+   "sents": 51,
+   "title": "Bodhikathāvaṇṇanā（1716-1718）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:36:02",
+   "ended": "2026-11-27 00:37:45",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-4:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1719,
+   "end": 1721,
+   "chars": 1077,
+   "sents": 10,
+   "title": "Bodhikathāvaṇṇanā（1719-1721）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:37:45",
+   "ended": "2026-11-27 00:38:20",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-5:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1722,
+   "end": 1737,
+   "chars": 3927,
+   "sents": 69,
+   "title": "Ajapālakathāvaṇṇanā … Brahmayācanakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:38:20",
+   "ended": "2026-11-27 00:40:17",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-6:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1738,
+   "end": 1745,
+   "chars": 4975,
+   "sents": 69,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1738-1745）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:40:17",
+   "ended": "2026-11-27 00:42:35",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-7:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1746,
+   "end": 1758,
+   "chars": 4981,
+   "sents": 66,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1746-1758）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:42:35",
+   "ended": "2026-11-27 00:44:22",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-8:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1759,
+   "end": 1778,
+   "chars": 2745,
+   "sents": 46,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1759-1778）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:44:22",
+   "ended": "2026-11-27 00:45:34",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-9:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1779,
+   "end": 1782,
+   "chars": 3829,
+   "sents": 46,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1779-1782）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:45:34",
+   "ended": "2026-11-27 00:46:56",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-10:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1783,
+   "end": 1786,
+   "chars": 4877,
+   "sents": 62,
+   "title": "Pabbajjākathāvaṇṇanā（1783-1786）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:46:56",
+   "ended": "2026-11-27 00:48:42",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-11:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1787,
+   "end": 1796,
+   "chars": 3430,
+   "sents": 38,
+   "title": "Pabbajjākathāvaṇṇanā（1787-1796）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:48:42",
+   "ended": "2026-11-27 00:50:24",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-12:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1797,
+   "end": 1798,
+   "chars": 1612,
+   "sents": 22,
+   "title": "Pabbajjākathāvaṇṇanā（1797-1798）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:50:24",
+   "ended": "2026-11-27 00:51:16",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-13:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1799,
+   "end": 1809,
+   "chars": 2952,
+   "sents": 62,
+   "title": "Dutiyamārakathāvaṇṇanā … Uruvelapāṭihāriyakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:51:16",
+   "ended": "2026-11-27 00:53:43",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-14:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1810,
+   "end": 1831,
+   "chars": 2901,
+   "sents": 47,
+   "title": "Bimbisārasamāgamakathāvaṇṇanā … Sāriputtamoggallānapabbajjākathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:53:43",
+   "ended": "2026-11-27 00:55:26",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-15:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1832,
+   "end": 1846,
+   "chars": 3816,
+   "sents": 51,
+   "title": "Upajjhāyavattakathāvaṇṇanā … Ācariyavattakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:55:26",
+   "ended": "2026-11-27 00:57:28",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-16:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1847,
+   "end": 1849,
+   "chars": 2947,
+   "sents": 31,
+   "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1847-1849）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 00:57:28",
+   "ended": "2026-11-27 00:58:59",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-17:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1850,
+   "end": 1851,
+   "chars": 2759,
+   "sents": 25,
+   "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1850-1851）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:17:54",
+   "ended": "2026-11-27 01:26:04",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-18:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1852,
+   "end": 1871,
+   "chars": 4409,
+   "sents": 64,
+   "title": "Upasampādetabbapañcakakathāvaṇṇanā … Kammārabhaṇḍuvatthādikathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:26:04",
+   "ended": "2026-11-27 01:36:57",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-19:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1872,
+   "end": 1922,
+   "chars": 3790,
+   "sents": 79,
+   "title": "Rāhulavatthukathāvaṇṇanā … Sikkhāpadadaṇḍakammavatthukathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:36:57",
+   "ended": "2026-11-27 01:39:10",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-20:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1923,
+   "end": 1929,
+   "chars": 2903,
+   "sents": 35,
+   "title": "Anāpucchāvaraṇavatthuādikathāvaṇṇanā … Paṇḍakavatthukathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:39:10",
+   "ended": "2026-11-27 01:40:37",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-21:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1930,
+   "end": 1945,
+   "chars": 4933,
+   "sents": 59,
+   "title": "Theyyasaṃvāsakavatthukathāvaṇṇanā … Ubhatobyañjanakavatthukathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:40:37",
+   "ended": "2026-11-27 01:42:30",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-22:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1946,
+   "end": 1950,
+   "chars": 4826,
+   "sents": 33,
+   "title": "Anupajjhāyakādivatthukathāvaṇṇanā … Apattakādivatthukathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:42:30",
+   "ended": "2026-11-27 01:43:56",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-23:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1951,
+   "end": 1957,
+   "chars": 4552,
+   "sents": 44,
+   "title": "Hatthacchinnādivatthukathāvaṇṇanā（1951-1957）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:43:56",
+   "ended": "2026-11-27 01:45:22",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-24:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1958,
+   "end": 1963,
+   "chars": 3209,
+   "sents": 39,
+   "title": "Hatthacchinnādivatthukathāvaṇṇanā（1958-1963）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:45:22",
+   "ended": "2026-11-27 01:46:40",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-25:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1964,
+   "end": 1965,
+   "chars": 1049,
+   "sents": 13,
+   "title": "Alajjīnissayavatthukathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:46:40",
+   "ended": "2026-11-27 01:47:25",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-26:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1966,
+   "end": 1969,
+   "chars": 4485,
+   "sents": 44,
+   "title": "Gamikādinissayavatthukathāvaṇṇanā（1966-1969）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:47:25",
+   "ended": "2026-11-27 01:49:32",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-27:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1970,
+   "end": 1970,
+   "chars": 2069,
+   "sents": 23,
+   "title": "Gamikādinissayavatthukathāvaṇṇanā（1970-1970）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:49:32",
+   "ended": "2026-11-27 01:50:28",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-28:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1971,
+   "end": 1972,
+   "chars": 661,
+   "sents": 7,
+   "title": "Upasampadāvidhikathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:50:28",
+   "ended": "2026-11-27 01:50:55",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-29:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1973,
+   "end": 1981,
+   "chars": 4972,
+   "sents": 61,
+   "title": "Cattāronissayādikathāvaṇṇanā（1973-1981）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:50:55",
+   "ended": "2026-11-27 01:52:53",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-30:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1982,
+   "end": 1983,
+   "chars": 62,
+   "sents": 2,
+   "title": "Cattāronissayādikathāvaṇṇanā（1982-1983）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:52:53",
+   "ended": "2026-11-27 01:53:08",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-31:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1984,
+   "end": 1984,
+   "chars": 28,
+   "sents": 1,
+   "title": "2. Uposathakkhandhakavaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:53:08",
+   "ended": "2026-11-27 01:53:23",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-32:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1985,
+   "end": 1989,
+   "chars": 4470,
+   "sents": 47,
+   "title": "Sannipātānujānanādikathāvaṇṇanā（1985-1989）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:53:24",
+   "ended": "2026-11-27 01:55:00",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-33:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1990,
+   "end": 1993,
+   "chars": 4496,
+   "sents": 58,
+   "title": "Sannipātānujānanādikathāvaṇṇanā（1990-1993）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:55:00",
+   "ended": "2026-11-27 01:56:42",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-34:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 1994,
+   "end": 2001,
+   "chars": 4254,
+   "sents": 54,
+   "title": "Sīmānujānanakathāvaṇṇanā（1994-2001）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:56:42",
+   "ended": "2026-11-27 01:58:34",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-35:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2002,
+   "end": 2005,
+   "chars": 3518,
+   "sents": 54,
+   "title": "Sīmānujānanakathāvaṇṇanā（2002-2005）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 01:58:34",
+   "ended": "2026-11-27 02:00:21",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-36:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2006,
+   "end": 2011,
+   "chars": 4137,
+   "sents": 57,
+   "title": "Uposathāgārādikathāvaṇṇanā … Avippavāsasīmānujānanakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:00:21",
+   "ended": "2026-11-27 02:02:03",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-37:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2012,
+   "end": 2020,
+   "chars": 4678,
+   "sents": 63,
+   "title": "Gāmasīmādikathāvaṇṇanā（2012-2020）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:02:03",
+   "ended": "2026-11-27 02:04:16",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-38:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2021,
+   "end": 2022,
+   "chars": 2737,
+   "sents": 24,
+   "title": "Gāmasīmādikathāvaṇṇanā（2021-2022）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:04:16",
+   "ended": "2026-11-27 02:05:32",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-39:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2023,
+   "end": 2034,
+   "chars": 4468,
+   "sents": 49,
+   "title": "Uposathabhedādikathāvaṇṇanā … Pārisuddhidānakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:05:32",
+   "ended": "2026-11-27 02:07:45",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-40:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2035,
+   "end": 2052,
+   "chars": 4809,
+   "sents": 58,
+   "title": "Chandadānādikathāvaṇṇanā … Vassūpanāyikānujānanakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:07:45",
+   "ended": "2026-11-27 02:09:58",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-41:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2053,
+   "end": 2061,
+   "chars": 3203,
+   "sents": 31,
+   "title": "Vassānecārikāpaṭikkhepādikathāvaṇṇanā … Antarāyeanāpattivassacchedakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:09:58",
+   "ended": "2026-11-27 02:11:20",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-42:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2062,
+   "end": 2065,
+   "chars": 4856,
+   "sents": 51,
+   "title": "Vajādīsuvassūpagamanakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:11:21",
+   "ended": "2026-11-27 02:13:18",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-43:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2066,
+   "end": 2079,
+   "chars": 4187,
+   "sents": 48,
+   "title": "Adhammikakatikādikathāvaṇṇanā … Pavāraṇādānānujānanakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:13:18",
+   "ended": "2026-11-27 02:15:10",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-44:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2080,
+   "end": 2095,
+   "chars": 4066,
+   "sents": 60,
+   "title": "Anāpattipannarasakādikathāvaṇṇanā … Yānādipaṭikkhepakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:15:10",
+   "ended": "2026-11-27 02:17:07",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-45:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2096,
+   "end": 2101,
+   "chars": 1059,
+   "sents": 14,
+   "title": "Sabbacammapaṭikkhepādikathāvaṇṇanā … 6. Bhesajjakkhandhakavaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:17:07",
+   "ended": "2026-11-27 02:17:39",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-46:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2102,
+   "end": 2106,
+   "chars": 4596,
+   "sents": 52,
+   "title": "Pañcabhesajjādikathāvaṇṇanā（2102-2106）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:17:39",
+   "ended": "2026-11-27 02:19:15",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-47:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2107,
+   "end": 2110,
+   "chars": 1095,
+   "sents": 22,
+   "title": "Pañcabhesajjādikathāvaṇṇanā（2107-2110）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:19:15",
+   "ended": "2026-11-27 02:19:56",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-48:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2111,
+   "end": 2120,
+   "chars": 2982,
+   "sents": 43,
+   "title": "Guḷādianujānanakathāvaṇṇanā … Hatthimaṃsādipaṭikkhepakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:19:56",
+   "ended": "2026-11-27 02:21:44",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-49:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2121,
+   "end": 2123,
+   "chars": 4242,
+   "sents": 30,
+   "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2121-2123）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:21:44",
+   "ended": "2026-11-27 02:23:11",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-50:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2124,
+   "end": 2125,
+   "chars": 1102,
+   "sents": 8,
+   "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2124-2125）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:23:11",
+   "ended": "2026-11-27 02:23:42",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-51:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2126,
+   "end": 2133,
+   "chars": 2338,
+   "sents": 36,
+   "title": "Kappiyabhūmianujānanakathāvaṇṇanā … 7. Kathinakkhandhakavaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:23:42",
+   "ended": "2026-11-27 02:24:54",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-52:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2134,
+   "end": 2138,
+   "chars": 4598,
+   "sents": 44,
+   "title": "Kathinānujānanakathāvaṇṇanā（2134-2138）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:24:54",
+   "ended": "2026-11-27 02:26:42",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-53:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2139,
+   "end": 2142,
+   "chars": 4878,
+   "sents": 50,
+   "title": "Kathinānujānanakathāvaṇṇanā（2139-2142）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:26:42",
+   "ended": "2026-11-27 02:28:33",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-54:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2143,
+   "end": 2143,
+   "chars": 533,
+   "sents": 6,
+   "title": "Kathinānujānanakathāvaṇṇanā（2143-2143）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:28:33",
+   "ended": "2026-11-27 02:28:59",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-55:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2144,
+   "end": 2147,
+   "chars": 4973,
+   "sents": 49,
+   "title": "Ādāyasattakakathāvaṇṇanā（2144-2147）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:28:59",
+   "ended": "2026-11-27 02:30:41",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-56:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2148,
+   "end": 2150,
+   "chars": 713,
+   "sents": 9,
+   "title": "Ādāyasattakakathāvaṇṇanā（2148-2150）",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:30:41",
+   "ended": "2026-11-27 02:31:07",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-57:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2151,
+   "end": 2175,
+   "chars": 4283,
+   "sents": 57,
+   "title": "8. Cīvarakkhandhakavaṇṇanā … Upanandasakyaputtavatthukathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:31:07",
+   "ended": "2026-11-27 02:33:15",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-58:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2176,
+   "end": 2183,
+   "chars": 3252,
+   "sents": 33,
+   "title": "Matasantakakathāvaṇṇanā … Saṅghebhinnecīvaruppādakathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:33:15",
+   "ended": "2026-11-27 02:34:32",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-59:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2184,
+   "end": 2197,
+   "chars": 4564,
+   "sents": 57,
+   "title": "Aṭṭhacīvaramātikākathāvaṇṇanā … 10. Kosambakakkhandhakavaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:34:32",
+   "ended": "2026-11-27 02:36:25",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-60:translate",
+   "stage": "translate",
+   "step": "translate",
+   "layer": "tika",
+   "book": 209,
+   "start": 2198,
+   "end": 2216,
+   "chars": 2688,
+   "sents": 28,
+   "title": "Kosambakavivādakathāvaṇṇanā … Saṅghasāmaggīkathāvaṇṇanā",
+   "needs": [],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:36:25",
+   "ended": "2026-11-27 02:37:56",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-1:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1708,
+   "end": 1709,
+   "chars": 0,
+   "sents": 2,
+   "title": "Mahāvaggavaṇṇanā … 1. Mahākhandhakavaṇṇanā",
+   "needs": [
+    "T2-1:translate"
+   ],
+   "status": "skipped",
+   "tries": 1,
+   "began": "2026-11-27 02:37:56",
+   "ended": "2026-11-27 02:38:13",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-2:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1710,
+   "end": 1715,
+   "chars": 0,
+   "sents": 44,
+   "title": "Bodhikathāvaṇṇanā（1710-1715）",
+   "needs": [
+    "T2-2:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:38:13",
+   "ended": "2026-11-27 02:40:12",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-3:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1716,
+   "end": 1718,
+   "chars": 0,
+   "sents": 51,
+   "title": "Bodhikathāvaṇṇanā（1716-1718）",
+   "needs": [
+    "T2-3:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:40:12",
+   "ended": "2026-11-27 02:43:18",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-4:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1719,
+   "end": 1721,
+   "chars": 0,
+   "sents": 10,
+   "title": "Bodhikathāvaṇṇanā（1719-1721）",
+   "needs": [
+    "T2-4:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:43:18",
+   "ended": "2026-11-27 02:44:34",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-5:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1722,
+   "end": 1737,
+   "chars": 0,
+   "sents": 69,
+   "title": "Ajapālakathāvaṇṇanā … Brahmayācanakathāvaṇṇanā",
+   "needs": [
+    "T2-5:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:44:34",
+   "ended": "2026-11-27 02:47:45",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-6:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1738,
+   "end": 1745,
+   "chars": 0,
+   "sents": 69,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1738-1745）",
+   "needs": [
+    "T2-6:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:47:45",
+   "ended": "2026-11-27 02:50:28",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-7:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1746,
+   "end": 1758,
+   "chars": 0,
+   "sents": 66,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1746-1758）",
+   "needs": [
+    "T2-7:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:50:28",
+   "ended": "2026-11-27 02:53:17",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-8:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1759,
+   "end": 1778,
+   "chars": 0,
+   "sents": 46,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1759-1778）",
+   "needs": [
+    "T2-8:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:53:17",
+   "ended": "2026-11-27 02:55:34",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-9:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1779,
+   "end": 1782,
+   "chars": 0,
+   "sents": 46,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1779-1782）",
+   "needs": [
+    "T2-9:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:55:34",
+   "ended": "2026-11-27 02:57:21",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-10:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1783,
+   "end": 1786,
+   "chars": 0,
+   "sents": 62,
+   "title": "Pabbajjākathāvaṇṇanā（1783-1786）",
+   "needs": [
+    "T2-10:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:57:21",
+   "ended": "2026-11-27 02:59:34",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-11:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1787,
+   "end": 1796,
+   "chars": 0,
+   "sents": 38,
+   "title": "Pabbajjākathāvaṇṇanā（1787-1796）",
+   "needs": [
+    "T2-11:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 02:59:34",
+   "ended": "2026-11-27 03:01:57",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-12:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1797,
+   "end": 1798,
+   "chars": 0,
+   "sents": 22,
+   "title": "Pabbajjākathāvaṇṇanā（1797-1798）",
+   "needs": [
+    "T2-12:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:01:57",
+   "ended": "2026-11-27 03:03:44",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-13:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1799,
+   "end": 1809,
+   "chars": 0,
+   "sents": 62,
+   "title": "Dutiyamārakathāvaṇṇanā … Uruvelapāṭihāriyakathāvaṇṇanā",
+   "needs": [
+    "T2-13:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:03:44",
+   "ended": "2026-11-27 03:05:52",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-14:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1810,
+   "end": 1831,
+   "chars": 0,
+   "sents": 47,
+   "title": "Bimbisārasamāgamakathāvaṇṇanā … Sāriputtamoggallānapabbajjākathāvaṇṇanā",
+   "needs": [
+    "T2-14:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:05:52",
+   "ended": "2026-11-27 03:09:10",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-15:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1832,
+   "end": 1846,
+   "chars": 0,
+   "sents": 51,
+   "title": "Upajjhāyavattakathāvaṇṇanā … Ācariyavattakathāvaṇṇanā",
+   "needs": [
+    "T2-15:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:09:10",
+   "ended": "2026-11-27 03:12:04",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-16:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1847,
+   "end": 1849,
+   "chars": 0,
+   "sents": 31,
+   "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1847-1849）",
+   "needs": [
+    "T2-16:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:12:04",
+   "ended": "2026-11-27 03:14:22",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-17:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1850,
+   "end": 1851,
+   "chars": 0,
+   "sents": 25,
+   "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1850-1851）",
+   "needs": [
+    "T2-17:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:14:22",
+   "ended": "2026-11-27 03:16:15",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-18:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1852,
+   "end": 1871,
+   "chars": 0,
+   "sents": 64,
+   "title": "Upasampādetabbapañcakakathāvaṇṇanā … Kammārabhaṇḍuvatthādikathāvaṇṇanā",
+   "needs": [
+    "T2-18:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:16:15",
+   "ended": "2026-11-27 03:19:55",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-19:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1872,
+   "end": 1922,
+   "chars": 0,
+   "sents": 79,
+   "title": "Rāhulavatthukathāvaṇṇanā … Sikkhāpadadaṇḍakammavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-19:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:19:55",
+   "ended": "2026-11-27 03:24:40",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-20:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1923,
+   "end": 1929,
+   "chars": 0,
+   "sents": 35,
+   "title": "Anāpucchāvaraṇavatthuādikathāvaṇṇanā … Paṇḍakavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-20:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:24:41",
+   "ended": "2026-11-27 03:27:24",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-21:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1930,
+   "end": 1945,
+   "chars": 0,
+   "sents": 59,
+   "title": "Theyyasaṃvāsakavatthukathāvaṇṇanā … Ubhatobyañjanakavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-21:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:27:24",
+   "ended": "2026-11-27 03:30:53",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-22:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1946,
+   "end": 1950,
+   "chars": 0,
+   "sents": 33,
+   "title": "Anupajjhāyakādivatthukathāvaṇṇanā … Apattakādivatthukathāvaṇṇanā",
+   "needs": [
+    "T2-22:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:30:53",
+   "ended": "2026-11-27 03:33:06",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-23:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1951,
+   "end": 1957,
+   "chars": 0,
+   "sents": 44,
+   "title": "Hatthacchinnādivatthukathāvaṇṇanā（1951-1957）",
+   "needs": [
+    "T2-23:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:33:06",
+   "ended": "2026-11-27 03:35:14",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-24:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1958,
+   "end": 1963,
+   "chars": 0,
+   "sents": 39,
+   "title": "Hatthacchinnādivatthukathāvaṇṇanā（1958-1963）",
+   "needs": [
+    "T2-24:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:35:14",
+   "ended": "2026-11-27 03:37:48",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-25:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1964,
+   "end": 1965,
+   "chars": 0,
+   "sents": 13,
+   "title": "Alajjīnissayavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-25:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:37:48",
+   "ended": "2026-11-27 03:39:04",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-26:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1966,
+   "end": 1969,
+   "chars": 0,
+   "sents": 44,
+   "title": "Gamikādinissayavatthukathāvaṇṇanā（1966-1969）",
+   "needs": [
+    "T2-26:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:39:04",
+   "ended": "2026-11-27 03:41:27",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-27:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1970,
+   "end": 1970,
+   "chars": 0,
+   "sents": 23,
+   "title": "Gamikādinissayavatthukathāvaṇṇanā（1970-1970）",
+   "needs": [
+    "T2-27:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:41:27",
+   "ended": "2026-11-27 03:43:40",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-28:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1971,
+   "end": 1972,
+   "chars": 0,
+   "sents": 7,
+   "title": "Upasampadāvidhikathāvaṇṇanā",
+   "needs": [
+    "T2-28:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:43:40",
+   "ended": "2026-11-27 03:44:46",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-29:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1973,
+   "end": 1981,
+   "chars": 0,
+   "sents": 61,
+   "title": "Cattāronissayādikathāvaṇṇanā（1973-1981）",
+   "needs": [
+    "T2-29:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:44:46",
+   "ended": "2026-11-27 03:48:01",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-30:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1982,
+   "end": 1983,
+   "chars": 0,
+   "sents": 2,
+   "title": "Cattāronissayādikathāvaṇṇanā（1982-1983）",
+   "needs": [
+    "T2-30:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:48:01",
+   "ended": "2026-11-27 03:48:27",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-31:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1984,
+   "end": 1984,
+   "chars": 0,
+   "sents": 1,
+   "title": "2. Uposathakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-31:translate"
+   ],
+   "status": "skipped",
+   "tries": 1,
+   "began": "2026-11-27 03:48:27",
+   "ended": "2026-11-27 03:48:43",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-32:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1985,
+   "end": 1989,
+   "chars": 0,
+   "sents": 47,
+   "title": "Sannipātānujānanādikathāvaṇṇanā（1985-1989）",
+   "needs": [
+    "T2-32:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:48:43",
+   "ended": "2026-11-27 03:50:26",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-33:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1990,
+   "end": 1993,
+   "chars": 0,
+   "sents": 58,
+   "title": "Sannipātānujānanādikathāvaṇṇanā（1990-1993）",
+   "needs": [
+    "T2-33:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:50:26",
+   "ended": "2026-11-27 03:54:22",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-34:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 1994,
+   "end": 2001,
+   "chars": 0,
+   "sents": 54,
+   "title": "Sīmānujānanakathāvaṇṇanā（1994-2001）",
+   "needs": [
+    "T2-34:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:54:22",
+   "ended": "2026-11-27 03:57:46",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-35:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2002,
+   "end": 2005,
+   "chars": 0,
+   "sents": 54,
+   "title": "Sīmānujānanakathāvaṇṇanā（2002-2005）",
+   "needs": [
+    "T2-35:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 03:57:46",
+   "ended": "2026-11-27 04:00:15",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-36:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2006,
+   "end": 2011,
+   "chars": 0,
+   "sents": 57,
+   "title": "Uposathāgārādikathāvaṇṇanā … Avippavāsasīmānujānanakathāvaṇṇanā",
+   "needs": [
+    "T2-36:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:00:15",
+   "ended": "2026-11-27 04:02:43",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-37:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2012,
+   "end": 2020,
+   "chars": 0,
+   "sents": 63,
+   "title": "Gāmasīmādikathāvaṇṇanā（2012-2020）",
+   "needs": [
+    "T2-37:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:02:43",
+   "ended": "2026-11-27 04:05:47",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-38:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2021,
+   "end": 2022,
+   "chars": 0,
+   "sents": 24,
+   "title": "Gāmasīmādikathāvaṇṇanā（2021-2022）",
+   "needs": [
+    "T2-38:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:05:47",
+   "ended": "2026-11-27 04:08:19",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-39:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2023,
+   "end": 2034,
+   "chars": 0,
+   "sents": 49,
+   "title": "Uposathabhedādikathāvaṇṇanā … Pārisuddhidānakathāvaṇṇanā",
+   "needs": [
+    "T2-39:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:08:19",
+   "ended": "2026-11-27 04:11:18",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-40:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2035,
+   "end": 2052,
+   "chars": 0,
+   "sents": 58,
+   "title": "Chandadānādikathāvaṇṇanā … Vassūpanāyikānujānanakathāvaṇṇanā",
+   "needs": [
+    "T2-40:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:11:18",
+   "ended": "2026-11-27 04:14:12",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-41:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2053,
+   "end": 2061,
+   "chars": 0,
+   "sents": 31,
+   "title": "Vassānecārikāpaṭikkhepādikathāvaṇṇanā … Antarāyeanāpattivassacchedakathāvaṇṇanā",
+   "needs": [
+    "T2-41:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:14:12",
+   "ended": "2026-11-27 04:17:52",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-42:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2062,
+   "end": 2065,
+   "chars": 0,
+   "sents": 51,
+   "title": "Vajādīsuvassūpagamanakathāvaṇṇanā",
+   "needs": [
+    "T2-42:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:17:52",
+   "ended": "2026-11-27 04:20:45",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-43:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2066,
+   "end": 2079,
+   "chars": 0,
+   "sents": 48,
+   "title": "Adhammikakatikādikathāvaṇṇanā … Pavāraṇādānānujānanakathāvaṇṇanā",
+   "needs": [
+    "T2-43:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:20:45",
+   "ended": "2026-11-27 04:23:45",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-44:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2080,
+   "end": 2095,
+   "chars": 0,
+   "sents": 60,
+   "title": "Anāpattipannarasakādikathāvaṇṇanā … Yānādipaṭikkhepakathāvaṇṇanā",
+   "needs": [
+    "T2-44:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:23:45",
+   "ended": "2026-11-27 04:26:59",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-45:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2096,
+   "end": 2101,
+   "chars": 0,
+   "sents": 14,
+   "title": "Sabbacammapaṭikkhepādikathāvaṇṇanā … 6. Bhesajjakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-45:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:26:59",
+   "ended": "2026-11-27 04:28:16",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-46:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2102,
+   "end": 2106,
+   "chars": 0,
+   "sents": 52,
+   "title": "Pañcabhesajjādikathāvaṇṇanā（2102-2106）",
+   "needs": [
+    "T2-46:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:28:16",
+   "ended": "2026-11-27 04:31:20",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-47:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2107,
+   "end": 2110,
+   "chars": 0,
+   "sents": 22,
+   "title": "Pañcabhesajjādikathāvaṇṇanā（2107-2110）",
+   "needs": [
+    "T2-47:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:31:20",
+   "ended": "2026-11-27 04:32:37",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-48:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2111,
+   "end": 2120,
+   "chars": 0,
+   "sents": 43,
+   "title": "Guḷādianujānanakathāvaṇṇanā … Hatthimaṃsādipaṭikkhepakathāvaṇṇanā",
+   "needs": [
+    "T2-48:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:32:37",
+   "ended": "2026-11-27 04:34:59",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-49:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2121,
+   "end": 2123,
+   "chars": 0,
+   "sents": 30,
+   "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2121-2123）",
+   "needs": [
+    "T2-49:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:34:59",
+   "ended": "2026-11-27 04:37:02",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-50:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2124,
+   "end": 2125,
+   "chars": 0,
+   "sents": 8,
+   "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2124-2125）",
+   "needs": [
+    "T2-50:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:37:02",
+   "ended": "2026-11-27 04:38:19",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-51:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2126,
+   "end": 2133,
+   "chars": 0,
+   "sents": 36,
+   "title": "Kappiyabhūmianujānanakathāvaṇṇanā … 7. Kathinakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-51:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:38:19",
+   "ended": "2026-11-27 04:40:26",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-52:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2134,
+   "end": 2138,
+   "chars": 0,
+   "sents": 44,
+   "title": "Kathinānujānanakathāvaṇṇanā（2134-2138）",
+   "needs": [
+    "T2-52:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:40:26",
+   "ended": "2026-11-27 04:42:50",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-53:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2139,
+   "end": 2142,
+   "chars": 0,
+   "sents": 50,
+   "title": "Kathinānujānanakathāvaṇṇanā（2139-2142）",
+   "needs": [
+    "T2-53:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:42:50",
+   "ended": "2026-11-27 04:45:12",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-54:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2143,
+   "end": 2143,
+   "chars": 0,
+   "sents": 6,
+   "title": "Kathinānujānanakathāvaṇṇanā（2143-2143）",
+   "needs": [
+    "T2-54:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:45:12",
+   "ended": "2026-11-27 04:46:18",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-55:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2144,
+   "end": 2147,
+   "chars": 0,
+   "sents": 49,
+   "title": "Ādāyasattakakathāvaṇṇanā（2144-2147）",
+   "needs": [
+    "T2-55:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:46:18",
+   "ended": "2026-11-27 04:48:46",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-56:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2148,
+   "end": 2150,
+   "chars": 0,
+   "sents": 9,
+   "title": "Ādāyasattakakathāvaṇṇanā（2148-2150）",
+   "needs": [
+    "T2-56:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:48:46",
+   "ended": "2026-11-27 04:49:57",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-57:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2151,
+   "end": 2175,
+   "chars": 0,
+   "sents": 57,
+   "title": "8. Cīvarakkhandhakavaṇṇanā … Upanandasakyaputtavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-57:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:49:57",
+   "ended": "2026-11-27 04:54:12",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-58:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2176,
+   "end": 2183,
+   "chars": 0,
+   "sents": 33,
+   "title": "Matasantakakathāvaṇṇanā … Saṅghebhinnecīvaruppādakathāvaṇṇanā",
+   "needs": [
+    "T2-58:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:54:12",
+   "ended": "2026-11-27 04:55:54",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-59:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2184,
+   "end": 2197,
+   "chars": 0,
+   "sents": 57,
+   "title": "Aṭṭhacīvaramātikākathāvaṇṇanā … 10. Kosambakakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-59:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:55:54",
+   "ended": "2026-11-27 04:59:23",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-60:review",
+   "stage": "review",
+   "step": "review",
+   "layer": "tika",
+   "book": 209,
+   "start": 2198,
+   "end": 2216,
+   "chars": 0,
+   "sents": 28,
+   "title": "Kosambakavivādakathāvaṇṇanā … Saṅghasāmaggīkathāvaṇṇanā",
+   "needs": [
+    "T2-60:translate"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 04:59:23",
+   "ended": "2026-11-27 05:03:03",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-1:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1708,
+   "end": 1709,
+   "chars": 0,
+   "sents": 2,
+   "title": "Mahāvaggavaṇṇanā … 1. Mahākhandhakavaṇṇanā",
+   "needs": [
+    "T2-1:review"
+   ],
+   "status": "skipped",
+   "tries": 1,
+   "began": "2026-11-27 05:03:03",
+   "ended": "2026-11-27 05:03:18",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-2:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1710,
+   "end": 1715,
+   "chars": 0,
+   "sents": 44,
+   "title": "Bodhikathāvaṇṇanā（1710-1715）",
+   "needs": [
+    "T2-2:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:03:18",
+   "ended": "2026-11-27 05:04:14",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-3:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1716,
+   "end": 1718,
+   "chars": 0,
+   "sents": 51,
+   "title": "Bodhikathāvaṇṇanā（1716-1718）",
+   "needs": [
+    "T2-3:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:04:14",
+   "ended": "2026-11-27 05:05:30",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-4:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1719,
+   "end": 1721,
+   "chars": 0,
+   "sents": 10,
+   "title": "Bodhikathāvaṇṇanā（1719-1721）",
+   "needs": [
+    "T2-4:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:05:30",
+   "ended": "2026-11-27 05:06:11",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-5:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1722,
+   "end": 1737,
+   "chars": 0,
+   "sents": 69,
+   "title": "Ajapālakathāvaṇṇanā … Brahmayācanakathāvaṇṇanā",
+   "needs": [
+    "T2-5:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:06:11",
+   "ended": "2026-11-27 05:07:49",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-6:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1738,
+   "end": 1745,
+   "chars": 0,
+   "sents": 69,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1738-1745）",
+   "needs": [
+    "T2-6:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:07:49",
+   "ended": "2026-11-27 05:09:20",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-7:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1746,
+   "end": 1758,
+   "chars": 0,
+   "sents": 66,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1746-1758）",
+   "needs": [
+    "T2-7:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:09:20",
+   "ended": "2026-11-27 05:10:26",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-8:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1759,
+   "end": 1778,
+   "chars": 0,
+   "sents": 46,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1759-1778）",
+   "needs": [
+    "T2-8:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:10:26",
+   "ended": "2026-11-27 05:11:33",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-9:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1779,
+   "end": 1782,
+   "chars": 0,
+   "sents": 46,
+   "title": "Pañcavaggiyakathāvaṇṇanā（1779-1782）",
+   "needs": [
+    "T2-9:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:11:33",
+   "ended": "2026-11-27 05:12:19",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-10:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1783,
+   "end": 1786,
+   "chars": 0,
+   "sents": 62,
+   "title": "Pabbajjākathāvaṇṇanā（1783-1786）",
+   "needs": [
+    "T2-10:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:12:19",
+   "ended": "2026-11-27 05:13:21",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-11:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1787,
+   "end": 1796,
+   "chars": 0,
+   "sents": 38,
+   "title": "Pabbajjākathāvaṇṇanā（1787-1796）",
+   "needs": [
+    "T2-11:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:13:21",
+   "ended": "2026-11-27 05:14:22",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-12:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1797,
+   "end": 1798,
+   "chars": 0,
+   "sents": 22,
+   "title": "Pabbajjākathāvaṇṇanā（1797-1798）",
+   "needs": [
+    "T2-12:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:14:22",
+   "ended": "2026-11-27 05:15:03",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-13:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1799,
+   "end": 1809,
+   "chars": 0,
+   "sents": 62,
+   "title": "Dutiyamārakathāvaṇṇanā … Uruvelapāṭihāriyakathāvaṇṇanā",
+   "needs": [
+    "T2-13:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:15:03",
+   "ended": "2026-11-27 05:16:05",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-14:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1810,
+   "end": 1831,
+   "chars": 0,
+   "sents": 47,
+   "title": "Bimbisārasamāgamakathāvaṇṇanā … Sāriputtamoggallānapabbajjākathāvaṇṇanā",
+   "needs": [
+    "T2-14:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:16:05",
+   "ended": "2026-11-27 05:17:31",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-15:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1832,
+   "end": 1846,
+   "chars": 0,
+   "sents": 51,
+   "title": "Upajjhāyavattakathāvaṇṇanā … Ācariyavattakathāvaṇṇanā",
+   "needs": [
+    "T2-15:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:17:31",
+   "ended": "2026-11-27 05:18:38",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-16:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1847,
+   "end": 1849,
+   "chars": 0,
+   "sents": 31,
+   "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1847-1849）",
+   "needs": [
+    "T2-16:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:18:38",
+   "ended": "2026-11-27 05:19:19",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-17:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1850,
+   "end": 1851,
+   "chars": 0,
+   "sents": 25,
+   "title": "Nissayapaṭippassaddhikathāvaṇṇanā（1850-1851）",
+   "needs": [
+    "T2-17:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:19:19",
+   "ended": "2026-11-27 05:19:54",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-18:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1852,
+   "end": 1871,
+   "chars": 0,
+   "sents": 64,
+   "title": "Upasampādetabbapañcakakathāvaṇṇanā … Kammārabhaṇḍuvatthādikathāvaṇṇanā",
+   "needs": [
+    "T2-18:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:19:54",
+   "ended": "2026-11-27 05:21:27",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-19:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1872,
+   "end": 1922,
+   "chars": 0,
+   "sents": 79,
+   "title": "Rāhulavatthukathāvaṇṇanā … Sikkhāpadadaṇḍakammavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-19:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:21:27",
+   "ended": "2026-11-27 05:23:08",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-20:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1923,
+   "end": 1929,
+   "chars": 0,
+   "sents": 35,
+   "title": "Anāpucchāvaraṇavatthuādikathāvaṇṇanā … Paṇḍakavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-20:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:23:08",
+   "ended": "2026-11-27 05:24:15",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-21:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1930,
+   "end": 1945,
+   "chars": 0,
+   "sents": 59,
+   "title": "Theyyasaṃvāsakavatthukathāvaṇṇanā … Ubhatobyañjanakavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-21:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:24:15",
+   "ended": "2026-11-27 05:25:58",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-22:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1946,
+   "end": 1950,
+   "chars": 0,
+   "sents": 33,
+   "title": "Anupajjhāyakādivatthukathāvaṇṇanā … Apattakādivatthukathāvaṇṇanā",
+   "needs": [
+    "T2-22:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:25:58",
+   "ended": "2026-11-27 05:26:59",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-23:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1951,
+   "end": 1957,
+   "chars": 0,
+   "sents": 44,
+   "title": "Hatthacchinnādivatthukathāvaṇṇanā（1951-1957）",
+   "needs": [
+    "T2-23:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:26:59",
+   "ended": "2026-11-27 05:27:50",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-24:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1958,
+   "end": 1963,
+   "chars": 0,
+   "sents": 39,
+   "title": "Hatthacchinnādivatthukathāvaṇṇanā（1958-1963）",
+   "needs": [
+    "T2-24:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:27:50",
+   "ended": "2026-11-27 05:28:51",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-25:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1964,
+   "end": 1965,
+   "chars": 0,
+   "sents": 13,
+   "title": "Alajjīnissayavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-25:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:28:51",
+   "ended": "2026-11-27 05:29:16",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-26:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1966,
+   "end": 1969,
+   "chars": 0,
+   "sents": 44,
+   "title": "Gamikādinissayavatthukathāvaṇṇanā（1966-1969）",
+   "needs": [
+    "T2-26:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:29:16",
+   "ended": "2026-11-27 05:30:03",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-27:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1970,
+   "end": 1970,
+   "chars": 0,
+   "sents": 23,
+   "title": "Gamikādinissayavatthukathāvaṇṇanā（1970-1970）",
+   "needs": [
+    "T2-27:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:30:03",
+   "ended": "2026-11-27 05:30:49",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-28:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1971,
+   "end": 1972,
+   "chars": 0,
+   "sents": 7,
+   "title": "Upasampadāvidhikathāvaṇṇanā",
+   "needs": [
+    "T2-28:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:30:49",
+   "ended": "2026-11-27 05:31:19",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-29:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1973,
+   "end": 1981,
+   "chars": 0,
+   "sents": 61,
+   "title": "Cattāronissayādikathāvaṇṇanā（1973-1981）",
+   "needs": [
+    "T2-29:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:31:19",
+   "ended": "2026-11-27 05:32:25",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-30:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1982,
+   "end": 1983,
+   "chars": 0,
+   "sents": 2,
+   "title": "Cattāronissayādikathāvaṇṇanā（1982-1983）",
+   "needs": [
+    "T2-30:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:32:25",
+   "ended": "2026-11-27 05:32:46",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-31:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1984,
+   "end": 1984,
+   "chars": 0,
+   "sents": 1,
+   "title": "2. Uposathakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-31:review"
+   ],
+   "status": "skipped",
+   "tries": 1,
+   "began": "2026-11-27 05:32:46",
+   "ended": "2026-11-27 05:33:02",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-32:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1985,
+   "end": 1989,
+   "chars": 0,
+   "sents": 47,
+   "title": "Sannipātānujānanādikathāvaṇṇanā（1985-1989）",
+   "needs": [
+    "T2-32:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:33:02",
+   "ended": "2026-11-27 05:33:48",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-33:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1990,
+   "end": 1993,
+   "chars": 0,
+   "sents": 58,
+   "title": "Sannipātānujānanādikathāvaṇṇanā（1990-1993）",
+   "needs": [
+    "T2-33:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:33:48",
+   "ended": "2026-11-27 05:34:59",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-34:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 1994,
+   "end": 2001,
+   "chars": 0,
+   "sents": 54,
+   "title": "Sīmānujānanakathāvaṇṇanā（1994-2001）",
+   "needs": [
+    "T2-34:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:34:59",
+   "ended": "2026-11-27 05:36:16",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-35:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2002,
+   "end": 2005,
+   "chars": 0,
+   "sents": 54,
+   "title": "Sīmānujānanakathāvaṇṇanā（2002-2005）",
+   "needs": [
+    "T2-35:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:36:16",
+   "ended": "2026-11-27 05:37:13",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-36:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2006,
+   "end": 2011,
+   "chars": 0,
+   "sents": 57,
+   "title": "Uposathāgārādikathāvaṇṇanā … Avippavāsasīmānujānanakathāvaṇṇanā",
+   "needs": [
+    "T2-36:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:37:13",
+   "ended": "2026-11-27 05:38:09",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-37:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2012,
+   "end": 2020,
+   "chars": 0,
+   "sents": 63,
+   "title": "Gāmasīmādikathāvaṇṇanā（2012-2020）",
+   "needs": [
+    "T2-37:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:38:09",
+   "ended": "2026-11-27 05:39:15",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-38:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2021,
+   "end": 2022,
+   "chars": 0,
+   "sents": 24,
+   "title": "Gāmasīmādikathāvaṇṇanā（2021-2022）",
+   "needs": [
+    "T2-38:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:39:15",
+   "ended": "2026-11-27 05:39:56",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-39:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2023,
+   "end": 2034,
+   "chars": 0,
+   "sents": 49,
+   "title": "Uposathabhedādikathāvaṇṇanā … Pārisuddhidānakathāvaṇṇanā",
+   "needs": [
+    "T2-39:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:39:56",
+   "ended": "2026-11-27 05:40:52",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-40:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2035,
+   "end": 2052,
+   "chars": 0,
+   "sents": 58,
+   "title": "Chandadānādikathāvaṇṇanā … Vassūpanāyikānujānanakathāvaṇṇanā",
+   "needs": [
+    "T2-40:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:40:52",
+   "ended": "2026-11-27 05:41:58",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-41:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2053,
+   "end": 2061,
+   "chars": 0,
+   "sents": 31,
+   "title": "Vassānecārikāpaṭikkhepādikathāvaṇṇanā … Antarāyeanāpattivassacchedakathāvaṇṇanā",
+   "needs": [
+    "T2-41:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:41:58",
+   "ended": "2026-11-27 05:43:05",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-42:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2062,
+   "end": 2065,
+   "chars": 0,
+   "sents": 51,
+   "title": "Vajādīsuvassūpagamanakathāvaṇṇanā",
+   "needs": [
+    "T2-42:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:43:05",
+   "ended": "2026-11-27 05:43:51",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-43:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2066,
+   "end": 2079,
+   "chars": 0,
+   "sents": 48,
+   "title": "Adhammikakatikādikathāvaṇṇanā … Pavāraṇādānānujānanakathāvaṇṇanā",
+   "needs": [
+    "T2-43:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:43:51",
+   "ended": "2026-11-27 05:44:42",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-44:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2080,
+   "end": 2095,
+   "chars": 0,
+   "sents": 60,
+   "title": "Anāpattipannarasakādikathāvaṇṇanā … Yānādipaṭikkhepakathāvaṇṇanā",
+   "needs": [
+    "T2-44:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:44:42",
+   "ended": "2026-11-27 05:45:48",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-45:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2096,
+   "end": 2101,
+   "chars": 0,
+   "sents": 14,
+   "title": "Sabbacammapaṭikkhepādikathāvaṇṇanā … 6. Bhesajjakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-45:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:45:48",
+   "ended": "2026-11-27 05:46:23",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-46:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2102,
+   "end": 2106,
+   "chars": 0,
+   "sents": 52,
+   "title": "Pañcabhesajjādikathāvaṇṇanā（2102-2106）",
+   "needs": [
+    "T2-46:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:46:23",
+   "ended": "2026-11-27 05:47:35",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-47:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2107,
+   "end": 2110,
+   "chars": 0,
+   "sents": 22,
+   "title": "Pañcabhesajjādikathāvaṇṇanā（2107-2110）",
+   "needs": [
+    "T2-47:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:47:35",
+   "ended": "2026-11-27 05:48:07",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-48:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2111,
+   "end": 2120,
+   "chars": 0,
+   "sents": 43,
+   "title": "Guḷādianujānanakathāvaṇṇanā … Hatthimaṃsādipaṭikkhepakathāvaṇṇanā",
+   "needs": [
+    "T2-48:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:48:07",
+   "ended": "2026-11-27 05:49:03",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-49:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2121,
+   "end": 2123,
+   "chars": 0,
+   "sents": 30,
+   "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2121-2123）",
+   "needs": [
+    "T2-49:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:49:03",
+   "ended": "2026-11-27 05:50:04",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-50:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2124,
+   "end": 2125,
+   "chars": 0,
+   "sents": 8,
+   "title": "Yāgumadhugoḷakādikathāvaṇṇanā（2124-2125）",
+   "needs": [
+    "T2-50:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:50:04",
+   "ended": "2026-11-27 05:50:34",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-51:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2126,
+   "end": 2133,
+   "chars": 0,
+   "sents": 36,
+   "title": "Kappiyabhūmianujānanakathāvaṇṇanā … 7. Kathinakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-51:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:50:34",
+   "ended": "2026-11-27 05:51:30",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-52:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2134,
+   "end": 2138,
+   "chars": 0,
+   "sents": 44,
+   "title": "Kathinānujānanakathāvaṇṇanā（2134-2138）",
+   "needs": [
+    "T2-52:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:51:30",
+   "ended": "2026-11-27 05:52:27",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-53:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2139,
+   "end": 2142,
+   "chars": 0,
+   "sents": 50,
+   "title": "Kathinānujānanakathāvaṇṇanā（2139-2142）",
+   "needs": [
+    "T2-53:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:52:27",
+   "ended": "2026-11-27 05:53:23",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-54:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2143,
+   "end": 2143,
+   "chars": 0,
+   "sents": 6,
+   "title": "Kathinānujānanakathāvaṇṇanā（2143-2143）",
+   "needs": [
+    "T2-54:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:53:23",
+   "ended": "2026-11-27 05:53:53",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-55:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2144,
+   "end": 2147,
+   "chars": 0,
+   "sents": 49,
+   "title": "Ādāyasattakakathāvaṇṇanā（2144-2147）",
+   "needs": [
+    "T2-55:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:53:53",
+   "ended": "2026-11-27 05:54:54",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-56:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2148,
+   "end": 2150,
+   "chars": 0,
+   "sents": 9,
+   "title": "Ādāyasattakakathāvaṇṇanā（2148-2150）",
+   "needs": [
+    "T2-56:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:54:54",
+   "ended": "2026-11-27 05:55:20",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-57:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2151,
+   "end": 2175,
+   "chars": 0,
+   "sents": 57,
+   "title": "8. Cīvarakkhandhakavaṇṇanā … Upanandasakyaputtavatthukathāvaṇṇanā",
+   "needs": [
+    "T2-57:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:55:20",
+   "ended": "2026-11-27 05:56:47",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-58:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2176,
+   "end": 2183,
+   "chars": 0,
+   "sents": 33,
+   "title": "Matasantakakathāvaṇṇanā … Saṅghebhinnecīvaruppādakathāvaṇṇanā",
+   "needs": [
+    "T2-58:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:56:47",
+   "ended": "2026-11-27 05:57:48",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-59:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2184,
+   "end": 2197,
+   "chars": 0,
+   "sents": 57,
+   "title": "Aṭṭhacīvaramātikākathāvaṇṇanā … 10. Kosambakakkhandhakavaṇṇanā",
+   "needs": [
+    "T2-59:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:57:48",
+   "ended": "2026-11-27 05:59:04",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "T2-60:revise",
+   "stage": "revise",
+   "step": "revise",
+   "layer": "tika",
+   "book": 209,
+   "start": 2198,
+   "end": 2216,
+   "chars": 0,
+   "sents": 28,
+   "title": "Kosambakavivādakathāvaṇṇanā … Saṅghasāmaggīkathāvaṇṇanā",
+   "needs": [
+    "T2-60:review"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 05:59:04",
+   "ended": "2026-11-27 06:00:15",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H56:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 176,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1708,
+     "end": 1737
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 3,
+     "end": 5
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 16,
+     "end": 54
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 1-cs 9",
+   "needs": [
+    "T2-1:revise",
+    "T2-2:revise",
+    "T2-3:revise",
+    "T2-4:revise",
+    "T2-5:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:00:15",
+   "ended": "2026-11-27 06:01:33",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H57:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 181,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1738,
+     "end": 1778
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 55,
+     "end": 63
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 10-cs 13",
+   "needs": [
+    "T2-6:revise",
+    "T2-7:revise",
+    "T2-8:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:01:33",
+   "ended": "2026-11-27 06:02:54",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H58:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 190,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1779,
+     "end": 1803
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 64,
+     "end": 65
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 74,
+     "end": 91
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 98,
+     "end": 99
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 18-cs 35",
+   "needs": [
+    "T2-10:revise",
+    "T2-11:revise",
+    "T2-12:revise",
+    "T2-13:revise",
+    "T2-9:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:02:54",
+   "ended": "2026-11-27 06:04:10",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H59:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 199,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1804,
+     "end": 1854
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 98,
+     "end": 99
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 111,
+     "end": 111
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 114,
+     "end": 119
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 122,
+     "end": 138
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 142,
+     "end": 146
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 151,
+     "end": 152
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 155,
+     "end": 156
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 162,
+     "end": 181
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 39-cs 84",
+   "needs": [
+    "T2-13:revise",
+    "T2-14:revise",
+    "T2-15:revise",
+    "T2-16:revise",
+    "T2-17:revise",
+    "T2-18:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:04:10",
+   "ended": "2026-11-27 06:06:44",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H60:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 173,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1855,
+     "end": 1929
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 185,
+     "end": 187
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 199,
+     "end": 204
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 215,
+     "end": 225
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 236,
+     "end": 264
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 267,
+     "end": 281
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 86-cs 109",
+   "needs": [
+    "T2-18:revise",
+    "T2-19:revise",
+    "T2-20:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:06:44",
+   "ended": "2026-11-27 06:08:30",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H61:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 198,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1930,
+     "end": 1967
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 282,
+     "end": 316
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 324,
+     "end": 362
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 110-cs 121",
+   "needs": [
+    "T2-21:revise",
+    "T2-22:revise",
+    "T2-23:revise",
+    "T2-24:revise",
+    "T2-25:revise",
+    "T2-26:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:08:30",
+   "ended": "2026-11-27 06:10:18",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H62:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 191,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1968,
+     "end": 1990
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 363,
+     "end": 366
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 373,
+     "end": 378
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 122-cs 130",
+   "needs": [
+    "T2-26:revise",
+    "T2-27:revise",
+    "T2-28:revise",
+    "T2-29:revise",
+    "T2-30:revise",
+    "T2-31:revise",
+    "T2-32:revise",
+    "T2-33:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:10:18",
+   "ended": "2026-11-27 06:11:39",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H63:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 178,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 1991,
+     "end": 2009
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 382,
+     "end": 387
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 389,
+     "end": 431
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 135-cs 142",
+   "needs": [
+    "T2-33:revise",
+    "T2-34:revise",
+    "T2-35:revise",
+    "T2-36:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:11:39",
+   "ended": "2026-11-27 06:13:02",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H64:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 197,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2010,
+     "end": 2044
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 429,
+     "end": 431
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 437,
+     "end": 462
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 465,
+     "end": 468
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 475,
+     "end": 482
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 500,
+     "end": 503
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 512,
+     "end": 512
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 515,
+     "end": 515
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 142-cs 180",
+   "needs": [
+    "T2-36:revise",
+    "T2-37:revise",
+    "T2-38:revise",
+    "T2-39:revise",
+    "T2-40:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:13:02",
+   "ended": "2026-11-27 06:14:43",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H65:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 195,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2045,
+     "end": 2090
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 516,
+     "end": 517
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 519,
+     "end": 525
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 527,
+     "end": 528
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 530,
+     "end": 531
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 535,
+     "end": 540
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 543,
+     "end": 547
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 549,
+     "end": 554
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 558,
+     "end": 558
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 560,
+     "end": 568
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 571,
+     "end": 572
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 581,
+     "end": 581
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 583,
+     "end": 586
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 593,
+     "end": 599
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 181-cs 243",
+   "needs": [
+    "T2-40:revise",
+    "T2-41:revise",
+    "T2-42:revise",
+    "T2-43:revise",
+    "T2-44:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:14:43",
+   "ended": "2026-11-27 06:17:57",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H66:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 190,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2091,
+     "end": 2125
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 600,
+     "end": 605
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 608,
+     "end": 610
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 619,
+     "end": 623
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 626,
+     "end": 633
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 635,
+     "end": 641
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 650,
+     "end": 650
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 653,
+     "end": 657
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 660,
+     "end": 663
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 244-cs 285",
+   "needs": [
+    "T2-44:revise",
+    "T2-45:revise",
+    "T2-46:revise",
+    "T2-47:revise",
+    "T2-48:revise",
+    "T2-49:revise",
+    "T2-50:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:17:57",
+   "ended": "2026-11-27 06:20:10",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H67:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 200,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2126,
+     "end": 2154
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 672,
+     "end": 687
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 689,
+     "end": 689
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 692,
+     "end": 739
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 741,
+     "end": 742
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 295-cs 328",
+   "needs": [
+    "T2-51:revise",
+    "T2-52:revise",
+    "T2-53:revise",
+    "T2-54:revise",
+    "T2-55:revise",
+    "T2-56:revise",
+    "T2-57:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:20:10",
+   "ended": "2026-11-27 06:22:08",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "H68:harmonize",
+   "stage": "harmonize",
+   "step": "harmonize",
+   "layer": "",
+   "book": null,
+   "start": null,
+   "end": null,
+   "chars": 0,
+   "sents": 169,
+   "write": [
+    {
+     "book": 209,
+     "layer": "tika",
+     "work": "T2",
+     "start": 2155,
+     "end": 2216
+    }
+   ],
+   "read": [
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 743,
+     "end": 745
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 752,
+     "end": 755
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 758,
+     "end": 762
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 766,
+     "end": 785
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 794,
+     "end": 794
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 800,
+     "end": 811
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 817,
+     "end": 823
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 828,
+     "end": 865
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 877,
+     "end": 878
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 881,
+     "end": 882
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 886,
+     "end": 889
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 892,
+     "end": 892
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 902,
+     "end": 906
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 909,
+     "end": 909
+    },
+    {
+     "book": 140,
+     "layer": "atthakatha",
+     "work": "A",
+     "start": 911,
+     "end": 923
+    }
+   ],
+   "pair": [
+    "A",
+    "T2"
+   ],
+   "title": "A+T2 cs 329-cs 477",
+   "needs": [
+    "T2-57:revise",
+    "T2-58:revise",
+    "T2-59:revise",
+    "T2-60:revise"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:22:08",
+   "ended": "2026-11-27 06:25:07",
+   "note": "",
+   "detail": ""
+  },
+  {
+   "id": "ET2:export",
+   "stage": "export",
+   "step": "export",
+   "layer": "tika",
+   "book": 209,
+   "start": 1708,
+   "end": 2216,
+   "chars": 0,
+   "sents": 0,
+   "title": "Mahāvaggavaṇṇanā",
+   "needs": [
+    "H56:harmonize",
+    "H57:harmonize",
+    "H58:harmonize",
+    "H59:harmonize",
+    "H60:harmonize",
+    "H61:harmonize",
+    "H62:harmonize",
+    "H63:harmonize",
+    "H64:harmonize",
+    "H65:harmonize",
+    "H66:harmonize",
+    "H67:harmonize",
+    "H68:harmonize"
+   ],
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-27 06:25:07",
+   "ended": "2026-11-27 06:29:22",
+   "note": "",
+   "detail": ""
+  }
+ ]
+}
