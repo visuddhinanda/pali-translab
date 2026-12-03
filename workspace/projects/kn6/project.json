@@ -3,11 +3,11 @@
  "name": "kn6",
  "title": "天宫事 Vimānavatthu 两层汉译（本文／义注 Vimānavatthu-aṭṭhakathā）",
  "created": "2026-11-24 16:02:17",
- "updated": "2026-11-24 16:02:17",
+ "updated": "2026-11-25 10:37:11",
  "book": 160,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "idle",
+ "state": "done",
  "command": null,
  "steps": [
   "translate",
@@ -13709,10 +13709,10 @@
    "sents": 79,
    "title": "Vimānavatthupāḷi … 23.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:25:01",
+   "ended": "2026-11-25 04:26:08",
    "note": "",
    "detail": ""
   },
@@ -13728,10 +13728,10 @@
    "sents": 79,
    "title": "24. … 48.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:25:12",
+   "ended": "2026-11-25 04:26:39",
    "note": "",
    "detail": ""
   },
@@ -13747,10 +13747,10 @@
    "sents": 79,
    "title": "49. … 73.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:25:22",
+   "ended": "2026-11-25 04:26:39",
    "note": "",
    "detail": ""
   },
@@ -13766,10 +13766,10 @@
    "sents": 79,
    "title": "74. … 97.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:26:08",
+   "ended": "2026-11-25 04:27:34",
    "note": "",
    "detail": ""
   },
@@ -13785,10 +13785,10 @@
    "sents": 79,
    "title": "98. … 121.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:26:39",
+   "ended": "2026-11-25 04:28:06",
    "note": "",
    "detail": ""
   },
@@ -13804,10 +13804,10 @@
    "sents": 80,
    "title": "122. … 145.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:26:49",
+   "ended": "2026-11-25 04:28:26",
    "note": "",
    "detail": ""
   },
@@ -13823,10 +13823,10 @@
    "sents": 80,
    "title": "146. … 168.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:27:34",
+   "ended": "2026-11-25 04:29:12",
    "note": "",
    "detail": ""
   },
@@ -13842,10 +13842,10 @@
    "sents": 78,
    "title": "169. … 192.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:28:06",
+   "ended": "2026-11-25 04:29:37",
    "note": "",
    "detail": ""
   },
@@ -13861,10 +13861,10 @@
    "sents": 80,
    "title": "193. … 216.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:28:26",
+   "ended": "2026-11-25 04:29:53",
    "note": "",
    "detail": ""
   },
@@ -13880,10 +13880,10 @@
    "sents": 78,
    "title": "6. Soṇadinnāvimānavatthu … 244.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:29:12",
+   "ended": "2026-11-25 04:30:23",
    "note": "",
    "detail": ""
   },
@@ -13899,10 +13899,10 @@
    "sents": 79,
    "title": "245. … 282.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:29:37",
+   "ended": "2026-11-25 04:30:55",
    "note": "",
    "detail": ""
   },
@@ -13918,10 +13918,10 @@
    "sents": 79,
    "title": "283. … 305.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:29:53",
+   "ended": "2026-11-25 04:31:25",
    "note": "",
    "detail": ""
   },
@@ -13937,10 +13937,10 @@
    "sents": 78,
    "title": "306. … 328.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:30:23",
+   "ended": "2026-11-25 04:32:01",
    "note": "",
    "detail": ""
   },
@@ -13956,10 +13956,10 @@
    "sents": 79,
    "title": "329. … 358.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:30:55",
+   "ended": "2026-11-25 04:32:17",
    "note": "",
    "detail": ""
   },
@@ -13975,10 +13975,10 @@
    "sents": 80,
    "title": "359. … 401.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:31:25",
+   "ended": "2026-11-25 04:32:47",
    "note": "",
    "detail": ""
   },
@@ -13994,10 +13994,10 @@
    "sents": 79,
    "title": "404. … 541.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:32:01",
+   "ended": "2026-11-25 04:33:29",
    "note": "",
    "detail": ""
   },
@@ -14013,10 +14013,10 @@
    "sents": 79,
    "title": "546. … 632.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:32:17",
+   "ended": "2026-11-25 04:33:45",
    "note": "",
    "detail": ""
   },
@@ -14032,10 +14032,10 @@
    "sents": 80,
    "title": "633. … 657.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:32:47",
+   "ended": "2026-11-25 04:34:30",
    "note": "",
    "detail": ""
   },
@@ -14051,10 +14051,10 @@
    "sents": 78,
    "title": "8. Mallikāvimānavatthu … 681.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:33:29",
+   "ended": "2026-11-25 04:34:46",
    "note": "",
    "detail": ""
   },
@@ -14070,10 +14070,10 @@
    "sents": 77,
    "title": "682. … 703.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:33:45",
+   "ended": "2026-11-25 04:35:02",
    "note": "",
    "detail": ""
   },
@@ -14089,10 +14089,10 @@
    "sents": 80,
    "title": "704. … 731.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:34:30",
+   "ended": "2026-11-25 04:35:48",
    "note": "",
    "detail": ""
   },
@@ -14108,10 +14108,10 @@
    "sents": 79,
    "title": "732. … 759.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:34:46",
+   "ended": "2026-11-25 04:36:35",
    "note": "",
    "detail": ""
   },
@@ -14127,10 +14127,10 @@
    "sents": 80,
    "title": "760. … 800.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:35:02",
+   "ended": "2026-11-25 04:36:19",
    "note": "",
    "detail": ""
   },
@@ -14146,10 +14146,10 @@
    "sents": 78,
    "title": "801. … 826.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:35:48",
+   "ended": "2026-11-25 04:37:05",
    "note": "",
    "detail": ""
   },
@@ -14165,10 +14165,10 @@
    "sents": 78,
    "title": "827. … 852.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:36:19",
+   "ended": "2026-11-25 04:37:41",
    "note": "",
    "detail": ""
   },
@@ -14184,10 +14184,10 @@
    "sents": 80,
    "title": "853. … 874.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:36:35",
+   "ended": "2026-11-25 04:38:16",
    "note": "",
    "detail": ""
   },
@@ -14203,10 +14203,10 @@
    "sents": 79,
    "title": "875. … 898.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:37:05",
+   "ended": "2026-11-25 04:38:42",
    "note": "",
    "detail": ""
   },
@@ -14222,10 +14222,10 @@
    "sents": 80,
    "title": "899. … 924.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:37:41",
+   "ended": "2026-11-25 04:39:03",
    "note": "",
    "detail": ""
   },
@@ -14241,10 +14241,10 @@
    "sents": 80,
    "title": "6. Paṭhamakaraṇīyavimānavatthu … 10. Paṭhamanāgavimānavatthu",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:38:16",
+   "ended": "2026-11-25 04:39:44",
    "note": "",
    "detail": ""
   },
@@ -14260,10 +14260,10 @@
    "sents": 79,
    "title": "961. … 988.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:38:42",
+   "ended": "2026-11-25 04:40:04",
    "note": "",
    "detail": ""
   },
@@ -14279,10 +14279,10 @@
    "sents": 80,
    "title": "989. … 14. Mahārathavimānavatthu",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:39:03",
+   "ended": "2026-11-25 04:40:29",
    "note": "",
    "detail": ""
   },
@@ -14298,10 +14298,10 @@
    "sents": 78,
    "title": "1015. … 1040.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:39:44",
+   "ended": "2026-11-25 04:41:26",
    "note": "",
    "detail": ""
   },
@@ -14317,10 +14317,10 @@
    "sents": 78,
    "title": "1041. … 1065.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:40:04",
+   "ended": "2026-11-25 04:41:41",
    "note": "",
    "detail": ""
   },
@@ -14336,10 +14336,10 @@
    "sents": 78,
    "title": "1066. … 9. Dutiyakuṇḍalīvimānavatthu",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:40:29",
+   "ended": "2026-11-25 04:41:57",
    "note": "",
    "detail": ""
   },
@@ -14355,10 +14355,10 @@
    "sents": 80,
    "title": "1101. … 1127.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:41:26",
+   "ended": "2026-11-25 04:42:53",
    "note": "",
    "detail": ""
   },
@@ -14374,10 +14374,10 @@
    "sents": 78,
    "title": "1128. … 1156.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:41:42",
+   "ended": "2026-11-25 04:43:14",
    "note": "",
    "detail": ""
   },
@@ -14393,10 +14393,10 @@
    "sents": 78,
    "title": "1157. … 1181.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:41:57",
+   "ended": "2026-11-25 04:43:39",
    "note": "",
    "detail": ""
   },
@@ -14412,10 +14412,10 @@
    "sents": 78,
    "title": "1182. … 9. Maṭṭhakuṇḍalīvimānavatthu",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:42:53",
+   "ended": "2026-11-25 04:44:25",
    "note": "",
    "detail": ""
   },
@@ -14431,10 +14431,10 @@
    "sents": 80,
    "title": "1207. … 1232.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:43:14",
+   "ended": "2026-11-25 04:44:40",
    "note": "",
    "detail": ""
   },
@@ -14450,10 +14450,10 @@
    "sents": 79,
    "title": "1233. … 1258.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:43:39",
+   "ended": "2026-11-25 04:45:06",
    "note": "",
    "detail": ""
   },
@@ -14469,10 +14469,10 @@
    "sents": 75,
    "title": "1259. … 1279.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:44:25",
+   "ended": "2026-11-25 04:45:57",
    "note": "",
    "detail": ""
   },
@@ -14488,10 +14488,10 @@
    "sents": 49,
    "title": "1280. … 1289.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:44:41",
+   "ended": "2026-11-25 04:45:42",
    "note": "",
    "detail": ""
   },
@@ -14507,10 +14507,10 @@
    "sents": 1,
    "title": "Vimānavatthu-aṭṭhakathā",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:45:06",
+   "ended": "2026-11-25 04:45:22",
    "note": "",
    "detail": ""
   },
@@ -14526,10 +14526,10 @@
    "sents": 42,
    "title": "Ganthārambhakathā（4-31）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:45:22",
+   "ended": "2026-11-25 04:46:53",
    "note": "",
    "detail": ""
   },
@@ -14545,10 +14545,10 @@
    "sents": 5,
    "title": "Ganthārambhakathā（32-33）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:45:42",
+   "ended": "2026-11-25 04:46:13",
    "note": "",
    "detail": ""
   },
@@ -14564,10 +14564,10 @@
    "sents": 45,
    "title": "1. Itthivimānaṃ … 6.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:45:57",
+   "ended": "2026-11-25 04:47:19",
    "note": "",
    "detail": ""
   },
@@ -14583,10 +14583,10 @@
    "sents": 51,
    "title": "7.（63-71）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:46:13",
+   "ended": "2026-11-25 04:47:45",
    "note": "",
    "detail": ""
   },
@@ -14602,10 +14602,10 @@
    "sents": 47,
    "title": "7.（72-82）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:46:53",
+   "ended": "2026-11-25 04:48:21",
    "note": "",
    "detail": ""
   },
@@ -14621,10 +14621,10 @@
    "sents": 44,
    "title": "7.（83-87）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:47:19",
+   "ended": "2026-11-25 04:48:41",
    "note": "",
    "detail": ""
   },
@@ -14640,10 +14640,10 @@
    "sents": 53,
    "title": "7.（88-100）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:47:45",
+   "ended": "2026-11-25 04:49:17",
    "note": "",
    "detail": ""
   },
@@ -14659,10 +14659,10 @@
    "sents": 45,
    "title": "7.（101-106）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:48:21",
+   "ended": "2026-11-25 04:49:47",
    "note": "",
    "detail": ""
   },
@@ -14678,10 +14678,10 @@
    "sents": 14,
    "title": "7.（107-110）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:48:41",
+   "ended": "2026-11-25 04:49:17",
    "note": "",
    "detail": ""
   },
@@ -14697,10 +14697,10 @@
    "sents": 65,
    "title": "2. Dutiyapīṭhavimānavaṇṇanā … 21.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:49:17",
+   "ended": "2026-11-25 04:50:54",
    "note": "",
    "detail": ""
   },
@@ -14716,10 +14716,10 @@
    "sents": 67,
    "title": "22. … 30.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:49:27",
+   "ended": "2026-11-25 04:51:10",
    "note": "",
    "detail": ""
   },
@@ -14735,10 +14735,10 @@
    "sents": 44,
    "title": "5. Kuñjaravimānavaṇṇanā … 35.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:49:47",
+   "ended": "2026-11-25 04:51:25",
    "note": "",
    "detail": ""
   },
@@ -14754,10 +14754,10 @@
    "sents": 58,
    "title": "36. … 41.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:50:54",
+   "ended": "2026-11-25 04:52:27",
    "note": "",
    "detail": ""
   },
@@ -14773,10 +14773,10 @@
    "sents": 80,
    "title": "42. … 50.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:51:10",
+   "ended": "2026-11-25 04:52:52",
    "note": "",
    "detail": ""
   },
@@ -14792,10 +14792,10 @@
    "sents": 75,
    "title": "51. … 62.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:51:26",
+   "ended": "2026-11-25 04:53:08",
    "note": "",
    "detail": ""
   },
@@ -14811,10 +14811,10 @@
    "sents": 45,
    "title": "8. Tatiyanāvāvimānavaṇṇanā … 67.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:52:27",
+   "ended": "2026-11-25 04:53:33",
    "note": "",
    "detail": ""
   },
@@ -14830,10 +14830,10 @@
    "sents": 78,
    "title": "68. … 83.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:52:52",
+   "ended": "2026-11-25 04:54:35",
    "note": "",
    "detail": ""
   },
@@ -14849,10 +14849,10 @@
    "sents": 76,
    "title": "84. … 92.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:53:08",
+   "ended": "2026-11-25 04:54:55",
    "note": "",
    "detail": ""
   },
@@ -14868,10 +14868,10 @@
    "sents": 79,
    "title": "11. Paṭhamapatibbatāvimānavaṇṇanā … 103.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:53:33",
+   "ended": "2026-11-25 04:55:31",
    "note": "",
    "detail": ""
   },
@@ -14887,10 +14887,10 @@
    "sents": 79,
    "title": "104. … 118.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:54:35",
+   "ended": "2026-11-25 04:56:17",
    "note": "",
    "detail": ""
   },
@@ -14906,10 +14906,10 @@
    "sents": 20,
    "title": "119. … 123.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:54:55",
+   "ended": "2026-11-25 04:55:31",
    "note": "",
    "detail": ""
   },
@@ -14925,10 +14925,10 @@
    "sents": 34,
    "title": "15. Uttarāvimānavaṇṇanā（574-579）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:55:31",
+   "ended": "2026-11-25 04:56:33",
    "note": "",
    "detail": ""
   },
@@ -14944,10 +14944,10 @@
    "sents": 31,
    "title": "15. Uttarāvimānavaṇṇanā（580-583）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:55:41",
+   "ended": "2026-11-25 04:56:48",
    "note": "",
    "detail": ""
   },
@@ -14963,10 +14963,10 @@
    "sents": 33,
    "title": "15. Uttarāvimānavaṇṇanā（584-589）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:56:17",
+   "ended": "2026-11-25 04:57:13",
    "note": "",
    "detail": ""
   },
@@ -14982,10 +14982,10 @@
    "sents": 36,
    "title": "124. … 134.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:56:33",
+   "ended": "2026-11-25 04:57:29",
    "note": "",
    "detail": ""
   },
@@ -15001,10 +15001,10 @@
    "sents": 53,
    "title": "135.（625-638）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:56:48",
+   "ended": "2026-11-25 04:58:57",
    "note": "",
    "detail": ""
   },
@@ -15020,10 +15020,10 @@
    "sents": 18,
    "title": "135.（639-644）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:57:13",
+   "ended": "2026-11-25 04:57:54",
    "note": "",
    "detail": ""
   },
@@ -15039,10 +15039,10 @@
    "sents": 37,
    "title": "16. Sirimāvimānavaṇṇanā（645-649）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:57:29",
+   "ended": "2026-11-25 04:58:25",
    "note": "",
    "detail": ""
   },
@@ -15058,10 +15058,10 @@
    "sents": 19,
    "title": "16. Sirimāvimānavaṇṇanā（650-654）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:57:54",
+   "ended": "2026-11-25 04:58:41",
    "note": "",
    "detail": ""
   },
@@ -15077,10 +15077,10 @@
    "sents": 78,
    "title": "137. … 144.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:58:25",
+   "ended": "2026-11-25 05:01:05",
    "note": "",
    "detail": ""
   },
@@ -15096,10 +15096,10 @@
    "sents": 12,
    "title": "145. … 148.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:58:41",
+   "ended": "2026-11-25 04:59:13",
    "note": "",
    "detail": ""
   },
@@ -15115,10 +15115,10 @@
    "sents": 52,
    "title": "149.（704-715）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:58:57",
+   "ended": "2026-11-25 05:00:49",
    "note": "",
    "detail": ""
   },
@@ -15134,10 +15134,10 @@
    "sents": 14,
    "title": "149.（716-719）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:59:13",
+   "ended": "2026-11-25 04:59:43",
    "note": "",
    "detail": ""
   },
@@ -15153,10 +15153,10 @@
    "sents": 52,
    "title": "17. Kesakārīvimānavaṇṇanā … 153.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 04:59:43",
+   "ended": "2026-11-25 05:01:51",
    "note": "",
    "detail": ""
   },
@@ -15172,10 +15172,10 @@
    "sents": 78,
    "title": "154. … 164.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:00:49",
+   "ended": "2026-11-25 05:02:37",
    "note": "",
    "detail": ""
   },
@@ -15191,10 +15191,10 @@
    "sents": 21,
    "title": "165. … 171.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:01:05",
+   "ended": "2026-11-25 05:01:36",
    "note": "",
    "detail": ""
   },
@@ -15210,10 +15210,10 @@
    "sents": 46,
    "title": "172.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:01:36",
+   "ended": "2026-11-25 05:03:24",
    "note": "",
    "detail": ""
   },
@@ -15229,10 +15229,10 @@
    "sents": 53,
    "title": "2. Lakhumāvimānavaṇṇanā … 183.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:01:51",
+   "ended": "2026-11-25 05:03:08",
    "note": "",
    "detail": ""
   },
@@ -15248,10 +15248,10 @@
    "sents": 66,
    "title": "3. Ācāmadāyikāvimānavaṇṇanā … 193.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:02:37",
+   "ended": "2026-11-25 05:04:25",
    "note": "",
    "detail": ""
   },
@@ -15267,10 +15267,10 @@
    "sents": 63,
    "title": "194. … 197.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:03:08",
+   "ended": "2026-11-25 05:05:01",
    "note": "",
    "detail": ""
   },
@@ -15286,10 +15286,10 @@
    "sents": 76,
    "title": "198. … 206.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:03:24",
+   "ended": "2026-11-25 05:05:27",
    "note": "",
    "detail": ""
   },
@@ -15305,10 +15305,10 @@
    "sents": 57,
    "title": "207. … 215.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:04:25",
+   "ended": "2026-11-25 05:05:57",
    "note": "",
    "detail": ""
   },
@@ -15324,10 +15324,10 @@
    "sents": 78,
    "title": "216. … 241.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:05:01",
+   "ended": "2026-11-25 05:06:48",
    "note": "",
    "detail": ""
   },
@@ -15343,10 +15343,10 @@
    "sents": 80,
    "title": "242. … 262.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:05:27",
+   "ended": "2026-11-25 05:07:13",
    "note": "",
    "detail": ""
   },
@@ -15362,10 +15362,10 @@
    "sents": 80,
    "title": "268. … 286.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:05:57",
+   "ended": "2026-11-25 05:07:29",
    "note": "",
    "detail": ""
   },
@@ -15381,10 +15381,10 @@
    "sents": 76,
    "title": "287. … 297.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:06:48",
+   "ended": "2026-11-25 05:08:46",
    "note": "",
    "detail": ""
   },
@@ -15400,10 +15400,10 @@
    "sents": 75,
    "title": "298. … 306.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:07:13",
+   "ended": "2026-11-25 05:09:16",
    "note": "",
    "detail": ""
   },
@@ -15419,10 +15419,10 @@
    "sents": 69,
    "title": "3. Pallaṅkavimānavaṇṇanā … 315.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:07:29",
+   "ended": "2026-11-25 05:09:42",
    "note": "",
    "detail": ""
   },
@@ -15438,10 +15438,10 @@
    "sents": 53,
    "title": "4. Latāvimānavaṇṇanā … 325.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:08:46",
+   "ended": "2026-11-25 05:10:13",
    "note": "",
    "detail": ""
   },
@@ -15457,10 +15457,10 @@
    "sents": 59,
    "title": "326.（1316-1329）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:09:16",
+   "ended": "2026-11-25 05:11:30",
    "note": "",
    "detail": ""
   },
@@ -15476,10 +15476,10 @@
    "sents": 1,
    "title": "326.（1330-1330）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:09:42",
+   "ended": "2026-11-25 05:09:57",
    "note": "",
    "detail": ""
   },
@@ -15495,10 +15495,10 @@
    "sents": 31,
    "title": "5. Guttilavimānavaṇṇanā … 327.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:09:57",
+   "ended": "2026-11-25 05:11:15",
    "note": "",
    "detail": ""
   },
@@ -15514,10 +15514,10 @@
    "sents": 68,
    "title": "328. … 373.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:10:13",
+   "ended": "2026-11-25 05:11:51",
    "note": "",
    "detail": ""
   },
@@ -15533,10 +15533,10 @@
    "sents": 60,
    "title": "381. … 617.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:11:15",
+   "ended": "2026-11-25 05:12:16",
    "note": "",
    "detail": ""
   },
@@ -15552,10 +15552,10 @@
    "sents": 72,
    "title": "618. … 620.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:11:31",
+   "ended": "2026-11-25 05:13:22",
    "note": "",
    "detail": ""
   },
@@ -15571,10 +15571,10 @@
    "sents": 80,
    "title": "621. … 634.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:11:51",
+   "ended": "2026-11-25 05:13:43",
    "note": "",
    "detail": ""
   },
@@ -15590,10 +15590,10 @@
    "sents": 38,
    "title": "635. … 644.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:12:16",
+   "ended": "2026-11-25 05:13:02",
    "note": "",
    "detail": ""
   },
@@ -15609,10 +15609,10 @@
    "sents": 44,
    "title": "645.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:13:02",
+   "ended": "2026-11-25 05:14:34",
    "note": "",
    "detail": ""
   },
@@ -15628,10 +15628,10 @@
    "sents": 42,
    "title": "7. Pesavatīvimānavaṇṇanā … 650.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:13:22",
+   "ended": "2026-11-25 05:14:55",
    "note": "",
    "detail": ""
   },
@@ -15647,10 +15647,10 @@
    "sents": 67,
    "title": "651. … 656.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:13:43",
+   "ended": "2026-11-25 05:15:51",
    "note": "",
    "detail": ""
   },
@@ -15666,10 +15666,10 @@
    "sents": 54,
    "title": "657. … 662.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:14:34",
+   "ended": "2026-11-25 05:16:21",
    "note": "",
    "detail": ""
   },
@@ -15685,10 +15685,10 @@
    "sents": 71,
    "title": "663. … 665.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:14:55",
+   "ended": "2026-11-25 05:16:46",
    "note": "",
    "detail": ""
   },
@@ -15704,10 +15704,10 @@
    "sents": 78,
    "title": "9. Visālakkhivimānavaṇṇanā … 679.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:15:51",
+   "ended": "2026-11-25 05:17:43",
    "note": "",
    "detail": ""
   },
@@ -15723,10 +15723,10 @@
    "sents": 68,
    "title": "10. Pāricchattakavimānavaṇṇanā … 4. Mañjiṭṭhakavaggo",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:16:21",
+   "ended": "2026-11-25 05:18:14",
    "note": "",
    "detail": ""
   },
@@ -15742,10 +15742,10 @@
    "sents": 73,
    "title": "1. Mañjiṭṭhakavimānavaṇṇanā … 698.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:16:46",
+   "ended": "2026-11-25 05:18:34",
    "note": "",
    "detail": ""
   },
@@ -15761,10 +15761,10 @@
    "sents": 67,
    "title": "699. … 706.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:17:43",
+   "ended": "2026-11-25 05:19:40",
    "note": "",
    "detail": ""
   },
@@ -15780,10 +15780,10 @@
    "sents": 80,
    "title": "707. … 719.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:18:14",
+   "ended": "2026-11-25 05:19:56",
    "note": "",
    "detail": ""
   },
@@ -15799,10 +15799,10 @@
    "sents": 67,
    "title": "721. … 733.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:18:34",
+   "ended": "2026-11-25 05:20:17",
    "note": "",
    "detail": ""
   },
@@ -15818,10 +15818,10 @@
    "sents": 78,
    "title": "734. … 746.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:19:40",
+   "ended": "2026-11-25 05:21:38",
    "note": "",
    "detail": ""
   },
@@ -15837,10 +15837,10 @@
    "sents": 76,
    "title": "747. … 7. Caturitthivimānavaṇṇanā",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:19:56",
+   "ended": "2026-11-25 05:22:15",
    "note": "",
    "detail": ""
   },
@@ -15856,10 +15856,10 @@
    "sents": 79,
    "title": "759. … 790.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:20:17",
+   "ended": "2026-11-25 05:21:59",
    "note": "",
    "detail": ""
   },
@@ -15875,10 +15875,10 @@
    "sents": 80,
    "title": "791. … 802.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:21:38",
+   "ended": "2026-11-25 05:23:37",
    "note": "",
    "detail": ""
   },
@@ -15894,10 +15894,10 @@
    "sents": 77,
    "title": "803. … 818.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:21:59",
+   "ended": "2026-11-25 05:23:53",
    "note": "",
    "detail": ""
   },
@@ -15913,10 +15913,10 @@
    "sents": 25,
    "title": "11. Vandanavimānavaṇṇanā … 824.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:22:15",
+   "ended": "2026-11-25 05:23:00",
    "note": "",
    "detail": ""
   },
@@ -15932,10 +15932,10 @@
    "sents": 55,
    "title": "12. Rajjumālāvimānavaṇṇanā … 831.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:23:01",
+   "ended": "2026-11-25 05:24:28",
    "note": "",
    "detail": ""
   },
@@ -15951,10 +15951,10 @@
    "sents": 80,
    "title": "832. … 855.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:23:37",
+   "ended": "2026-11-25 05:25:04",
    "note": "",
    "detail": ""
   },
@@ -15970,10 +15970,10 @@
    "sents": 61,
    "title": "856.（2307-2322）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:23:53",
+   "ended": "2026-11-25 05:26:21",
    "note": "",
    "detail": ""
   },
@@ -15989,10 +15989,10 @@
    "sents": 25,
    "title": "856.（2323-2332）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:24:28",
+   "ended": "2026-11-25 05:25:19",
    "note": "",
    "detail": ""
   },
@@ -16008,10 +16008,10 @@
    "sents": 60,
    "title": "2. Purisavimānaṃ … 860.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:25:04",
+   "ended": "2026-11-25 05:26:41",
    "note": "",
    "detail": ""
   },
@@ -16027,10 +16027,10 @@
    "sents": 26,
    "title": "2. Revatīvimānavaṇṇanā … 861.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:25:19",
+   "ended": "2026-11-25 05:26:05",
    "note": "",
    "detail": ""
   },
@@ -16046,10 +16046,10 @@
    "sents": 73,
    "title": "862. … 868.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:26:05",
+   "ended": "2026-11-25 05:28:09",
    "note": "",
    "detail": ""
   },
@@ -16065,10 +16065,10 @@
    "sents": 79,
    "title": "869. … 881.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:26:21",
+   "ended": "2026-11-25 05:28:09",
    "note": "",
    "detail": ""
   },
@@ -16084,10 +16084,10 @@
    "sents": 44,
    "title": "882. … 887.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:26:42",
+   "ended": "2026-11-25 05:27:53",
    "note": "",
    "detail": ""
   },
@@ -16103,10 +16103,10 @@
    "sents": 53,
    "title": "888.（2476-2484）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:27:53",
+   "ended": "2026-11-25 05:29:35",
    "note": "",
    "detail": ""
   },
@@ -16122,10 +16122,10 @@
    "sents": 7,
    "title": "888.（2485-2486）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:28:09",
+   "ended": "2026-11-25 05:28:39",
    "note": "",
    "detail": ""
   },
@@ -16141,10 +16141,10 @@
    "sents": 79,
    "title": "889. … 901.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:28:19",
+   "ended": "2026-11-25 05:30:27",
    "note": "",
    "detail": ""
   },
@@ -16160,10 +16160,10 @@
    "sents": 21,
    "title": "902. … 908.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:28:39",
+   "ended": "2026-11-25 05:29:20",
    "note": "",
    "detail": ""
   },
@@ -16179,10 +16179,10 @@
    "sents": 69,
    "title": "909.（2556-2571）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:29:20",
+   "ended": "2026-11-25 05:31:08",
    "note": "",
    "detail": ""
   },
@@ -16198,10 +16198,10 @@
    "sents": 10,
    "title": "909.（2572-2574）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:29:35",
+   "ended": "2026-11-25 05:30:12",
    "note": "",
    "detail": ""
   },
@@ -16217,10 +16217,10 @@
    "sents": 74,
    "title": "4. Kakkaṭakarasadāyakavimānavaṇṇanā … 918.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:30:12",
+   "ended": "2026-11-25 05:31:54",
    "note": "",
    "detail": ""
   },
@@ -16236,10 +16236,10 @@
    "sents": 71,
    "title": "919. … 941.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:30:28",
+   "ended": "2026-11-25 05:32:24",
    "note": "",
    "detail": ""
   },
@@ -16255,10 +16255,10 @@
    "sents": 65,
    "title": "8. Paṭhamasūcivimānavaṇṇanā … 962.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:31:08",
+   "ended": "2026-11-25 05:32:40",
    "note": "",
    "detail": ""
   },
@@ -16274,10 +16274,10 @@
    "sents": 71,
    "title": "963. … 974.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:31:54",
+   "ended": "2026-11-25 05:33:47",
    "note": "",
    "detail": ""
   },
@@ -16293,10 +16293,10 @@
    "sents": 60,
    "title": "12. Tatiyanāgavimānavaṇṇanā … 980.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:32:24",
+   "ended": "2026-11-25 05:34:17",
    "note": "",
    "detail": ""
   },
@@ -16312,10 +16312,10 @@
    "sents": 79,
    "title": "13. Cūḷarathavimānavaṇṇanā … 987.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:32:40",
+   "ended": "2026-11-25 05:34:43",
    "note": "",
    "detail": ""
   },
@@ -16331,10 +16331,10 @@
    "sents": 80,
    "title": "988. … 1000.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:33:47",
+   "ended": "2026-11-25 05:35:38",
    "note": "",
    "detail": ""
   },
@@ -16350,10 +16350,10 @@
    "sents": 73,
    "title": "1001. … 1011.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:34:17",
+   "ended": "2026-11-25 05:36:15",
    "note": "",
    "detail": ""
   },
@@ -16369,10 +16369,10 @@
    "sents": 79,
    "title": "1012. … 1031.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:34:43",
+   "ended": "2026-11-25 05:37:06",
    "note": "",
    "detail": ""
   },
@@ -16388,11 +16388,11 @@
    "sents": 21,
    "title": "1032. … 1038.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
-   "note": "",
+   "status": "fixed",
+   "tries": 2,
+   "began": "2026-11-25 05:36:30",
+   "ended": "2026-11-25 05:36:50",
+   "note": "退出码 1，见 A100-translate.log",
    "detail": ""
   },
   {
@@ -16407,10 +16407,10 @@
    "sents": 67,
    "title": "1039.（2991-2999）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:36:15",
+   "ended": "2026-11-25 05:38:22",
    "note": "",
    "detail": ""
   },
@@ -16426,10 +16426,10 @@
    "sents": 76,
    "title": "1039.（3000-3009）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:36:50",
+   "ended": "2026-11-25 05:38:37",
    "note": "",
    "detail": ""
   },
@@ -16445,10 +16445,10 @@
    "sents": 34,
    "title": "1039.（3010-3017）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:37:06",
+   "ended": "2026-11-25 05:38:07",
    "note": "",
    "detail": ""
   },
@@ -16464,10 +16464,10 @@
    "sents": 69,
    "title": "1040. … 6. Pāyāsivaggo",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:38:07",
+   "ended": "2026-11-25 05:39:59",
    "note": "",
    "detail": ""
   },
@@ -16483,10 +16483,10 @@
    "sents": 79,
    "title": "1. Paṭhamaagāriyavimānavaṇṇanā … 1060.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:38:22",
+   "ended": "2026-11-25 05:40:15",
    "note": "",
    "detail": ""
   },
@@ -16502,10 +16502,10 @@
    "sents": 78,
    "title": "1061. … 1079.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:38:37",
+   "ended": "2026-11-25 05:40:15",
    "note": "",
    "detail": ""
   },
@@ -16521,10 +16521,10 @@
    "sents": 79,
    "title": "6. Bhikkhādāyakavimānavaṇṇanā … 1096.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:39:59",
+   "ended": "2026-11-25 05:41:32",
    "note": "",
    "detail": ""
   },
@@ -16540,10 +16540,10 @@
    "sents": 66,
    "title": "1098. … 1111.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:40:15",
+   "ended": "2026-11-25 05:41:32",
    "note": "",
    "detail": ""
   },
@@ -16559,10 +16559,10 @@
    "sents": 73,
    "title": "1112. … 1124.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:40:25",
+   "ended": "2026-11-25 05:41:58",
    "note": "",
    "detail": ""
   },
@@ -16578,10 +16578,10 @@
    "sents": 69,
    "title": "3. Maṇithūṇavimānavaṇṇanā … 1144.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:41:32",
+   "ended": "2026-11-25 05:42:53",
    "note": "",
    "detail": ""
   },
@@ -16597,10 +16597,10 @@
    "sents": 78,
    "title": "1145. … 1154.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:41:42",
+   "ended": "2026-11-25 05:43:29",
    "note": "",
    "detail": ""
   },
@@ -16616,10 +16616,10 @@
    "sents": 78,
    "title": "1155. … 1168.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:41:58",
+   "ended": "2026-11-25 05:43:54",
    "note": "",
    "detail": ""
   },
@@ -16635,10 +16635,10 @@
    "sents": 80,
    "title": "1169. … 1181.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:42:53",
+   "ended": "2026-11-25 05:45:07",
    "note": "",
    "detail": ""
   },
@@ -16654,10 +16654,10 @@
    "sents": 44,
    "title": "1182. … 1195.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:43:29",
+   "ended": "2026-11-25 05:44:26",
    "note": "",
    "detail": ""
   },
@@ -16673,10 +16673,10 @@
    "sents": 66,
    "title": "1196.（3538-3556）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:43:54",
+   "ended": "2026-11-25 05:45:42",
    "note": "",
    "detail": ""
   },
@@ -16692,10 +16692,10 @@
    "sents": 7,
    "title": "1196.（3557-3558）",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:44:26",
+   "ended": "2026-11-25 05:44:51",
    "note": "",
    "detail": ""
   },
@@ -16711,10 +16711,10 @@
    "sents": 52,
    "title": "1197. … 1205.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:44:51",
+   "ended": "2026-11-25 05:46:02",
    "note": "",
    "detail": ""
   },
@@ -16730,10 +16730,10 @@
    "sents": 48,
    "title": "1206.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:45:07",
+   "ended": "2026-11-25 05:46:39",
    "note": "",
    "detail": ""
   },
@@ -16749,10 +16749,10 @@
    "sents": 52,
    "title": "9. Maṭṭhakuṇḍalīvimānavaṇṇanā … 1212.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:45:42",
+   "ended": "2026-11-25 05:47:04",
    "note": "",
    "detail": ""
   },
@@ -16768,10 +16768,10 @@
    "sents": 75,
    "title": "1213. … 1221.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:46:02",
+   "ended": "2026-11-25 05:47:45",
    "note": "",
    "detail": ""
   },
@@ -16787,10 +16787,10 @@
    "sents": 43,
    "title": "1222. … 1227.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:46:39",
+   "ended": "2026-11-25 05:47:45",
    "note": "",
    "detail": ""
   },
@@ -16806,10 +16806,10 @@
    "sents": 57,
    "title": "10. Serīsakavimānavaṇṇanā … 1232.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:47:04",
+   "ended": "2026-11-25 05:48:51",
    "note": "",
    "detail": ""
   },
@@ -16825,10 +16825,10 @@
    "sents": 75,
    "title": "1233. … 1238.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:47:45",
+   "ended": "2026-11-25 05:50:03",
    "note": "",
    "detail": ""
   },
@@ -16844,10 +16844,10 @@
    "sents": 73,
    "title": "1239. … 1248.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:47:55",
+   "ended": "2026-11-25 05:49:48",
    "note": "",
    "detail": ""
   },
@@ -16863,10 +16863,10 @@
    "sents": 67,
    "title": "1249. … 1260.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:48:51",
+   "ended": "2026-11-25 05:50:39",
    "note": "",
    "detail": ""
   },
@@ -16882,10 +16882,10 @@
    "sents": 73,
    "title": "1261. … 1270.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:49:48",
+   "ended": "2026-11-25 05:51:40",
    "note": "",
    "detail": ""
   },
@@ -16901,10 +16901,10 @@
    "sents": 79,
    "title": "1271. … 1278.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:50:03",
+   "ended": "2026-11-25 05:52:06",
    "note": "",
    "detail": ""
   },
@@ -16920,10 +16920,10 @@
    "sents": 71,
    "title": "1279. … 1288.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:50:39",
+   "ended": "2026-11-25 05:52:27",
    "note": "",
    "detail": ""
   },
@@ -16939,10 +16939,10 @@
    "sents": 43,
    "title": "1289. … Nigamanakathā",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:51:40",
+   "ended": "2026-11-25 05:52:42",
    "note": "",
    "detail": ""
   },
@@ -16960,10 +16960,10 @@
    "needs": [
     "M1:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:52:06",
+   "ended": "2026-11-25 05:55:00",
    "note": "",
    "detail": ""
   },
@@ -16981,10 +16981,10 @@
    "needs": [
     "M2:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:52:27",
+   "ended": "2026-11-25 05:56:11",
    "note": "",
    "detail": ""
   },
@@ -17002,10 +17002,10 @@
    "needs": [
     "M3:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:52:42",
+   "ended": "2026-11-25 05:56:27",
    "note": "",
    "detail": ""
   },
@@ -17023,10 +17023,10 @@
    "needs": [
     "M4:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:55:00",
+   "ended": "2026-11-25 05:58:09",
    "note": "",
    "detail": ""
   },
@@ -17044,10 +17044,10 @@
    "needs": [
     "M5:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:56:11",
+   "ended": "2026-11-25 05:59:10",
    "note": "",
    "detail": ""
   },
@@ -17065,10 +17065,10 @@
    "needs": [
     "M6:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:56:27",
+   "ended": "2026-11-25 06:00:43",
    "note": "",
    "detail": ""
   },
@@ -17086,10 +17086,10 @@
    "needs": [
     "M7:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:58:09",
+   "ended": "2026-11-25 06:02:51",
    "note": "",
    "detail": ""
   },
@@ -17107,10 +17107,10 @@
    "needs": [
     "M8:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 05:59:10",
+   "ended": "2026-11-25 06:03:07",
    "note": "",
    "detail": ""
   },
@@ -17128,10 +17128,10 @@
    "needs": [
     "M9:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:00:43",
+   "ended": "2026-11-25 06:04:54",
    "note": "",
    "detail": ""
   },
@@ -17149,10 +17149,10 @@
    "needs": [
     "M10:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:02:51",
+   "ended": "2026-11-25 06:06:12",
    "note": "",
    "detail": ""
   },
@@ -17170,10 +17170,10 @@
    "needs": [
     "M11:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:03:07",
+   "ended": "2026-11-25 06:06:28",
    "note": "",
    "detail": ""
   },
@@ -17191,10 +17191,10 @@
    "needs": [
     "M12:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:04:54",
+   "ended": "2026-11-25 06:09:06",
    "note": "",
    "detail": ""
   },
@@ -17212,10 +17212,10 @@
    "needs": [
     "M13:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:06:12",
+   "ended": "2026-11-25 06:10:22",
    "note": "",
    "detail": ""
   },
@@ -17233,10 +17233,10 @@
    "needs": [
     "M14:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:06:28",
+   "ended": "2026-11-25 06:09:47",
    "note": "",
    "detail": ""
   },
@@ -17254,10 +17254,10 @@
    "needs": [
     "M15:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:09:06",
+   "ended": "2026-11-25 06:13:02",
    "note": "",
    "detail": ""
   },
@@ -17275,10 +17275,10 @@
    "needs": [
     "M16:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:09:47",
+   "ended": "2026-11-25 06:14:08",
    "note": "",
    "detail": ""
   },
@@ -17296,10 +17296,10 @@
    "needs": [
     "M17:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:10:22",
+   "ended": "2026-11-25 06:14:54",
    "note": "",
    "detail": ""
   },
@@ -17317,10 +17317,10 @@
    "needs": [
     "M18:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:13:02",
+   "ended": "2026-11-25 06:17:54",
    "note": "",
    "detail": ""
   },
@@ -17338,10 +17338,10 @@
    "needs": [
     "M19:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:14:08",
+   "ended": "2026-11-25 06:18:39",
    "note": "",
    "detail": ""
   },
@@ -17359,10 +17359,10 @@
    "needs": [
     "M20:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:14:54",
+   "ended": "2026-11-25 06:19:35",
    "note": "",
    "detail": ""
   },
@@ -17380,10 +17380,10 @@
    "needs": [
     "M21:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:17:54",
+   "ended": "2026-11-25 06:22:40",
    "note": "",
    "detail": ""
   },
@@ -17401,10 +17401,10 @@
    "needs": [
     "M22:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:18:39",
+   "ended": "2026-11-25 06:24:12",
    "note": "",
    "detail": ""
   },
@@ -17422,10 +17422,10 @@
    "needs": [
     "M23:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:19:35",
+   "ended": "2026-11-25 06:23:46",
    "note": "",
    "detail": ""
   },
@@ -17443,10 +17443,10 @@
    "needs": [
     "M24:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:22:40",
+   "ended": "2026-11-25 06:27:06",
    "note": "",
    "detail": ""
   },
@@ -17464,10 +17464,10 @@
    "needs": [
     "M25:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:23:46",
+   "ended": "2026-11-25 06:28:38",
    "note": "",
    "detail": ""
   },
@@ -17485,10 +17485,10 @@
    "needs": [
     "M26:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:24:12",
+   "ended": "2026-11-25 06:28:54",
    "note": "",
    "detail": ""
   },
@@ -17506,10 +17506,10 @@
    "needs": [
     "M27:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:27:06",
+   "ended": "2026-11-25 06:31:37",
    "note": "",
    "detail": ""
   },
@@ -17527,10 +17527,10 @@
    "needs": [
     "M28:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:28:38",
+   "ended": "2026-11-25 06:33:25",
    "note": "",
    "detail": ""
   },
@@ -17548,10 +17548,10 @@
    "needs": [
     "M29:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:28:54",
+   "ended": "2026-11-25 06:32:49",
    "note": "",
    "detail": ""
   },
@@ -17569,10 +17569,10 @@
    "needs": [
     "M30:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:31:37",
+   "ended": "2026-11-25 06:35:43",
    "note": "",
    "detail": ""
   },
@@ -17590,10 +17590,10 @@
    "needs": [
     "M31:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:32:49",
+   "ended": "2026-11-25 06:37:05",
    "note": "",
    "detail": ""
   },
@@ -17611,10 +17611,10 @@
    "needs": [
     "M32:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:33:25",
+   "ended": "2026-11-25 06:38:48",
    "note": "",
    "detail": ""
   },
@@ -17632,10 +17632,10 @@
    "needs": [
     "M33:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:35:43",
+   "ended": "2026-11-25 06:40:09",
    "note": "",
    "detail": ""
   },
@@ -17653,10 +17653,10 @@
    "needs": [
     "M34:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:37:05",
+   "ended": "2026-11-25 06:41:11",
    "note": "",
    "detail": ""
   },
@@ -17674,10 +17674,10 @@
    "needs": [
     "M35:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:38:48",
+   "ended": "2026-11-25 06:42:49",
    "note": "",
    "detail": ""
   },
@@ -17695,10 +17695,10 @@
    "needs": [
     "M36:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:40:09",
+   "ended": "2026-11-25 06:44:46",
    "note": "",
    "detail": ""
   },
@@ -17716,10 +17716,10 @@
    "needs": [
     "M37:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:41:11",
+   "ended": "2026-11-25 06:45:27",
    "note": "",
    "detail": ""
   },
@@ -17737,10 +17737,10 @@
    "needs": [
     "M38:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:42:49",
+   "ended": "2026-11-25 06:46:49",
    "note": "",
    "detail": ""
   },
@@ -17758,10 +17758,10 @@
    "needs": [
     "M39:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:44:46",
+   "ended": "2026-11-25 06:49:17",
    "note": "",
    "detail": ""
   },
@@ -17779,10 +17779,10 @@
    "needs": [
     "M40:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:45:27",
+   "ended": "2026-11-25 06:50:04",
    "note": "",
    "detail": ""
   },
@@ -17800,10 +17800,10 @@
    "needs": [
     "M41:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:46:49",
+   "ended": "2026-11-25 06:51:15",
    "note": "",
    "detail": ""
   },
@@ -17821,10 +17821,10 @@
    "needs": [
     "M42:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:49:17",
+   "ended": "2026-11-25 06:52:01",
    "note": "",
    "detail": ""
   },
@@ -17842,10 +17842,10 @@
    "needs": [
     "A1:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:50:04",
+   "ended": "2026-11-25 06:50:19",
    "note": "",
    "detail": ""
   },
@@ -17863,10 +17863,10 @@
    "needs": [
     "A2:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:50:19",
+   "ended": "2026-11-25 06:53:48",
    "note": "",
    "detail": ""
   },
@@ -17884,10 +17884,10 @@
    "needs": [
     "A3:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:51:15",
+   "ended": "2026-11-25 06:52:16",
    "note": "",
    "detail": ""
   },
@@ -17905,10 +17905,10 @@
    "needs": [
     "A4:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:52:01",
+   "ended": "2026-11-25 06:54:50",
    "note": "",
    "detail": ""
   },
@@ -17926,10 +17926,10 @@
    "needs": [
     "A5:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:52:16",
+   "ended": "2026-11-25 06:54:34",
    "note": "",
    "detail": ""
   },
@@ -17947,10 +17947,10 @@
    "needs": [
     "A6:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:53:48",
+   "ended": "2026-11-25 06:55:26",
    "note": "",
    "detail": ""
   },
@@ -17968,10 +17968,10 @@
    "needs": [
     "A7:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:54:34",
+   "ended": "2026-11-25 06:57:03",
    "note": "",
    "detail": ""
   },
@@ -17989,10 +17989,10 @@
    "needs": [
     "A8:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:54:50",
+   "ended": "2026-11-25 06:56:47",
    "note": "",
    "detail": ""
   },
@@ -18010,10 +18010,10 @@
    "needs": [
     "A9:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:55:26",
+   "ended": "2026-11-25 06:57:49",
    "note": "",
    "detail": ""
   },
@@ -18031,10 +18031,10 @@
    "needs": [
     "A10:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:56:47",
+   "ended": "2026-11-25 06:58:05",
    "note": "",
    "detail": ""
   },
@@ -18052,10 +18052,10 @@
    "needs": [
     "A11:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:57:03",
+   "ended": "2026-11-25 06:59:31",
    "note": "",
    "detail": ""
   },
@@ -18073,10 +18073,10 @@
    "needs": [
     "A12:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:57:49",
+   "ended": "2026-11-25 07:00:34",
    "note": "",
    "detail": ""
   },
@@ -18094,10 +18094,10 @@
    "needs": [
     "A13:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:58:05",
+   "ended": "2026-11-25 07:00:18",
    "note": "",
    "detail": ""
   },
@@ -18115,10 +18115,10 @@
    "needs": [
     "A14:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 06:59:31",
+   "ended": "2026-11-25 07:03:02",
    "note": "",
    "detail": ""
   },
@@ -18136,10 +18136,10 @@
    "needs": [
     "A15:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:00:18",
+   "ended": "2026-11-25 07:04:13",
    "note": "",
    "detail": ""
   },
@@ -18157,10 +18157,10 @@
    "needs": [
     "A16:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:00:34",
+   "ended": "2026-11-25 07:04:29",
    "note": "",
    "detail": ""
   },
@@ -18178,10 +18178,10 @@
    "needs": [
     "A17:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:03:02",
+   "ended": "2026-11-25 07:05:36",
    "note": "",
    "detail": ""
   },
@@ -18199,10 +18199,10 @@
    "needs": [
     "A18:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:04:13",
+   "ended": "2026-11-25 07:07:49",
    "note": "",
    "detail": ""
   },
@@ -18220,10 +18220,10 @@
    "needs": [
     "A19:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:04:29",
+   "ended": "2026-11-25 07:07:23",
    "note": "",
    "detail": ""
   },
@@ -18241,10 +18241,10 @@
    "needs": [
     "A20:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:05:36",
+   "ended": "2026-11-25 07:08:29",
    "note": "",
    "detail": ""
   },
@@ -18262,10 +18262,10 @@
    "needs": [
     "A21:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:07:23",
+   "ended": "2026-11-25 07:10:12",
    "note": "",
    "detail": ""
   },
@@ -18283,10 +18283,10 @@
    "needs": [
     "A22:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:07:49",
+   "ended": "2026-11-25 07:09:05",
    "note": "",
    "detail": ""
   },
@@ -18304,10 +18304,10 @@
    "needs": [
     "A23:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:08:29",
+   "ended": "2026-11-25 07:10:28",
    "note": "",
    "detail": ""
   },
@@ -18325,10 +18325,10 @@
    "needs": [
     "A24:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:09:05",
+   "ended": "2026-11-25 07:10:48",
    "note": "",
    "detail": ""
   },
@@ -18346,10 +18346,10 @@
    "needs": [
     "A25:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:10:12",
+   "ended": "2026-11-25 07:12:35",
    "note": "",
    "detail": ""
   },
@@ -18367,10 +18367,10 @@
    "needs": [
     "A26:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:10:28",
+   "ended": "2026-11-25 07:13:01",
    "note": "",
    "detail": ""
   },
@@ -18388,10 +18388,10 @@
    "needs": [
     "A27:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:10:48",
+   "ended": "2026-11-25 07:16:46",
    "note": "",
    "detail": ""
   },
@@ -18409,10 +18409,10 @@
    "needs": [
     "A28:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:12:35",
+   "ended": "2026-11-25 07:13:47",
    "note": "",
    "detail": ""
   },
@@ -18430,10 +18430,10 @@
    "needs": [
     "A29:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:13:01",
+   "ended": "2026-11-25 07:14:34",
    "note": "",
    "detail": ""
   },
@@ -18451,10 +18451,10 @@
    "needs": [
     "A30:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:13:47",
+   "ended": "2026-11-25 07:15:09",
    "note": "",
    "detail": ""
   },
@@ -18472,10 +18472,10 @@
    "needs": [
     "A31:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:14:34",
+   "ended": "2026-11-25 07:17:58",
    "note": "",
    "detail": ""
   },
@@ -18493,10 +18493,10 @@
    "needs": [
     "A32:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:15:09",
+   "ended": "2026-11-25 07:16:30",
    "note": "",
    "detail": ""
   },
@@ -18514,10 +18514,10 @@
    "needs": [
     "A33:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:16:30",
+   "ended": "2026-11-25 07:19:04",
    "note": "",
    "detail": ""
   },
@@ -18535,10 +18535,10 @@
    "needs": [
     "A34:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:16:46",
+   "ended": "2026-11-25 07:17:58",
    "note": "",
    "detail": ""
   },
@@ -18556,10 +18556,10 @@
    "needs": [
     "A35:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:17:58",
+   "ended": "2026-11-25 07:20:46",
    "note": "",
    "detail": ""
   },
@@ -18577,10 +18577,10 @@
    "needs": [
     "A36:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:18:08",
+   "ended": "2026-11-25 07:25:18",
    "note": "",
    "detail": ""
   },
@@ -18598,10 +18598,10 @@
    "needs": [
     "A37:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:19:04",
+   "ended": "2026-11-25 07:21:02",
    "note": "",
    "detail": ""
   },
@@ -18619,10 +18619,10 @@
    "needs": [
     "A38:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:20:46",
+   "ended": "2026-11-25 07:23:35",
    "note": "",
    "detail": ""
   },
@@ -18640,10 +18640,10 @@
    "needs": [
     "A39:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:21:02",
+   "ended": "2026-11-25 07:24:06",
    "note": "",
    "detail": ""
   },
@@ -18661,10 +18661,10 @@
    "needs": [
     "A40:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:23:35",
+   "ended": "2026-11-25 07:26:14",
    "note": "",
    "detail": ""
   },
@@ -18682,10 +18682,10 @@
    "needs": [
     "A41:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:24:06",
+   "ended": "2026-11-25 07:27:05",
    "note": "",
    "detail": ""
   },
@@ -18703,10 +18703,10 @@
    "needs": [
     "A42:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:25:18",
+   "ended": "2026-11-25 07:28:32",
    "note": "",
    "detail": ""
   },
@@ -18724,10 +18724,10 @@
    "needs": [
     "A43:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:26:14",
+   "ended": "2026-11-25 07:28:57",
    "note": "",
    "detail": ""
   },
@@ -18745,10 +18745,10 @@
    "needs": [
     "A44:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:27:05",
+   "ended": "2026-11-25 07:30:25",
    "note": "",
    "detail": ""
   },
@@ -18766,10 +18766,10 @@
    "needs": [
     "A45:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:28:32",
+   "ended": "2026-11-25 07:32:17",
    "note": "",
    "detail": ""
   },
@@ -18787,10 +18787,10 @@
    "needs": [
     "A46:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:28:57",
+   "ended": "2026-11-25 07:31:57",
    "note": "",
    "detail": ""
   },
@@ -18808,10 +18808,10 @@
    "needs": [
     "A47:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:30:25",
+   "ended": "2026-11-25 07:34:25",
    "note": "",
    "detail": ""
   },
@@ -18829,10 +18829,10 @@
    "needs": [
     "A48:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:31:57",
+   "ended": "2026-11-25 07:34:41",
    "note": "",
    "detail": ""
   },
@@ -18850,10 +18850,10 @@
    "needs": [
     "A49:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:32:17",
+   "ended": "2026-11-25 07:35:57",
    "note": "",
    "detail": ""
   },
@@ -18871,10 +18871,10 @@
    "needs": [
     "A50:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:34:25",
+   "ended": "2026-11-25 07:37:19",
    "note": "",
    "detail": ""
   },
@@ -18892,10 +18892,10 @@
    "needs": [
     "A51:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:34:41",
+   "ended": "2026-11-25 07:37:03",
    "note": "",
    "detail": ""
   },
@@ -18913,10 +18913,10 @@
    "needs": [
     "A52:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:35:57",
+   "ended": "2026-11-25 07:36:12",
    "note": "",
    "detail": ""
   },
@@ -18934,10 +18934,10 @@
    "needs": [
     "A53:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:36:12",
+   "ended": "2026-11-25 07:37:50",
    "note": "",
    "detail": ""
   },
@@ -18955,10 +18955,10 @@
    "needs": [
     "A54:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:37:04",
+   "ended": "2026-11-25 07:40:38",
    "note": "",
    "detail": ""
   },
@@ -18976,10 +18976,10 @@
    "needs": [
     "A55:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:37:19",
+   "ended": "2026-11-25 07:39:53",
    "note": "",
    "detail": ""
   },
@@ -18997,10 +18997,10 @@
    "needs": [
     "A56:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:37:50",
+   "ended": "2026-11-25 07:41:04",
    "note": "",
    "detail": ""
   },
@@ -19018,10 +19018,10 @@
    "needs": [
     "A57:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:39:53",
+   "ended": "2026-11-25 07:43:38",
    "note": "",
    "detail": ""
   },
@@ -19039,10 +19039,10 @@
    "needs": [
     "A58:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:40:38",
+   "ended": "2026-11-25 07:43:22",
    "note": "",
    "detail": ""
   },
@@ -19060,10 +19060,10 @@
    "needs": [
     "A59:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:41:04",
+   "ended": "2026-11-25 07:43:38",
    "note": "",
    "detail": ""
   },
@@ -19081,10 +19081,10 @@
    "needs": [
     "A60:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:43:22",
+   "ended": "2026-11-25 07:46:17",
    "note": "",
    "detail": ""
   },
@@ -19102,10 +19102,10 @@
    "needs": [
     "A61:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:43:38",
+   "ended": "2026-11-25 07:46:33",
    "note": "",
    "detail": ""
   },
@@ -19123,10 +19123,10 @@
    "needs": [
     "A62:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:43:48",
+   "ended": "2026-11-25 07:47:03",
    "note": "",
    "detail": ""
   },
@@ -19144,10 +19144,10 @@
    "needs": [
     "A63:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:46:17",
+   "ended": "2026-11-25 07:49:11",
    "note": "",
    "detail": ""
   },
@@ -19165,10 +19165,10 @@
    "needs": [
     "A64:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:46:33",
+   "ended": "2026-11-25 07:50:12",
    "note": "",
    "detail": ""
   },
@@ -19186,10 +19186,10 @@
    "needs": [
     "A65:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:47:03",
+   "ended": "2026-11-25 07:50:28",
    "note": "",
    "detail": ""
   },
@@ -19207,10 +19207,10 @@
    "needs": [
     "A66:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:49:11",
+   "ended": "2026-11-25 07:52:31",
    "note": "",
    "detail": ""
   },
@@ -19228,10 +19228,10 @@
    "needs": [
     "A67:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:50:12",
+   "ended": "2026-11-25 07:53:26",
    "note": "",
    "detail": ""
   },
@@ -19249,10 +19249,10 @@
    "needs": [
     "A68:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:50:28",
+   "ended": "2026-11-25 07:54:08",
    "note": "",
    "detail": ""
   },
@@ -19270,10 +19270,10 @@
    "needs": [
     "A69:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:52:31",
+   "ended": "2026-11-25 07:56:00",
    "note": "",
    "detail": ""
   },
@@ -19291,10 +19291,10 @@
    "needs": [
     "A70:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:53:26",
+   "ended": "2026-11-25 07:57:17",
    "note": "",
    "detail": ""
   },
@@ -19312,10 +19312,10 @@
    "needs": [
     "A71:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:54:08",
+   "ended": "2026-11-25 07:58:34",
    "note": "",
    "detail": ""
   },
@@ -19333,10 +19333,10 @@
    "needs": [
     "A72:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:56:00",
+   "ended": "2026-11-25 07:59:10",
    "note": "",
    "detail": ""
   },
@@ -19354,10 +19354,10 @@
    "needs": [
     "A73:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:57:17",
+   "ended": "2026-11-25 08:00:47",
    "note": "",
    "detail": ""
   },
@@ -19375,10 +19375,10 @@
    "needs": [
     "A74:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:58:34",
+   "ended": "2026-11-25 08:02:09",
    "note": "",
    "detail": ""
   },
@@ -19396,10 +19396,10 @@
    "needs": [
     "A75:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 07:59:10",
+   "ended": "2026-11-25 08:00:31",
    "note": "",
    "detail": ""
   },
@@ -19417,10 +19417,10 @@
    "needs": [
     "A76:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:00:31",
+   "ended": "2026-11-25 08:02:34",
    "note": "",
    "detail": ""
   },
@@ -19438,10 +19438,10 @@
    "needs": [
     "A77:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:00:47",
+   "ended": "2026-11-25 08:04:12",
    "note": "",
    "detail": ""
   },
@@ -19459,10 +19459,10 @@
    "needs": [
     "A78:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:02:09",
+   "ended": "2026-11-25 08:05:13",
    "note": "",
    "detail": ""
   },
@@ -19480,10 +19480,10 @@
    "needs": [
     "A79:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:02:34",
+   "ended": "2026-11-25 08:03:56",
    "note": "",
    "detail": ""
   },
@@ -19501,10 +19501,10 @@
    "needs": [
     "A80:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:03:56",
+   "ended": "2026-11-25 08:06:20",
    "note": "",
    "detail": ""
   },
@@ -19522,10 +19522,10 @@
    "needs": [
     "A81:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:04:12",
+   "ended": "2026-11-25 08:05:43",
    "note": "",
    "detail": ""
   },
@@ -19543,10 +19543,10 @@
    "needs": [
     "A82:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:05:13",
+   "ended": "2026-11-25 08:07:56",
    "note": "",
    "detail": ""
   },
@@ -19564,10 +19564,10 @@
    "needs": [
     "A83:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:05:43",
+   "ended": "2026-11-25 08:09:13",
    "note": "",
    "detail": ""
   },
@@ -19585,10 +19585,10 @@
    "needs": [
     "A84:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:06:20",
+   "ended": "2026-11-25 08:08:33",
    "note": "",
    "detail": ""
   },
@@ -19606,10 +19606,10 @@
    "needs": [
     "A85:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:07:56",
+   "ended": "2026-11-25 08:10:20",
    "note": "",
    "detail": ""
   },
@@ -19627,10 +19627,10 @@
    "needs": [
     "A86:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:08:33",
+   "ended": "2026-11-25 08:09:29",
    "note": "",
    "detail": ""
   },
@@ -19648,10 +19648,10 @@
    "needs": [
     "A87:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:09:13",
+   "ended": "2026-11-25 08:12:38",
    "note": "",
    "detail": ""
   },
@@ -19669,10 +19669,10 @@
    "needs": [
     "A88:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:09:29",
+   "ended": "2026-11-25 08:11:21",
    "note": "",
    "detail": ""
   },
@@ -19690,10 +19690,10 @@
    "needs": [
     "A89:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:10:20",
+   "ended": "2026-11-25 08:12:59",
    "note": "",
    "detail": ""
   },
@@ -19711,10 +19711,10 @@
    "needs": [
     "A90:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:11:21",
+   "ended": "2026-11-25 08:12:17",
    "note": "",
    "detail": ""
   },
@@ -19732,10 +19732,10 @@
    "needs": [
     "A91:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:12:17",
+   "ended": "2026-11-25 08:14:56",
    "note": "",
    "detail": ""
   },
@@ -19753,10 +19753,10 @@
    "needs": [
     "A92:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:12:38",
+   "ended": "2026-11-25 08:15:22",
    "note": "",
    "detail": ""
   },
@@ -19774,10 +19774,10 @@
    "needs": [
     "A93:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:12:59",
+   "ended": "2026-11-25 08:15:38",
    "note": "",
    "detail": ""
   },
@@ -19795,10 +19795,10 @@
    "needs": [
     "A94:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:14:56",
+   "ended": "2026-11-25 08:17:46",
    "note": "",
    "detail": ""
   },
@@ -19816,10 +19816,10 @@
    "needs": [
     "A95:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:15:22",
+   "ended": "2026-11-25 08:18:06",
    "note": "",
    "detail": ""
   },
@@ -19837,10 +19837,10 @@
    "needs": [
     "A96:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:15:38",
+   "ended": "2026-11-25 08:18:26",
    "note": "",
    "detail": ""
   },
@@ -19858,10 +19858,10 @@
    "needs": [
     "A97:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:17:46",
+   "ended": "2026-11-25 08:21:05",
    "note": "",
    "detail": ""
   },
@@ -19879,10 +19879,10 @@
    "needs": [
     "A98:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:18:06",
+   "ended": "2026-11-25 08:20:39",
    "note": "",
    "detail": ""
   },
@@ -19900,10 +19900,10 @@
    "needs": [
     "A99:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:18:26",
+   "ended": "2026-11-25 08:22:06",
    "note": "",
    "detail": ""
   },
@@ -19921,10 +19921,10 @@
    "needs": [
     "A100:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:20:39",
+   "ended": "2026-11-25 08:22:32",
    "note": "",
    "detail": ""
   },
@@ -19942,10 +19942,10 @@
    "needs": [
     "A101:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:21:05",
+   "ended": "2026-11-25 08:23:28",
    "note": "",
    "detail": ""
   },
@@ -19963,10 +19963,10 @@
    "needs": [
     "A102:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:22:06",
+   "ended": "2026-11-25 08:24:24",
    "note": "",
    "detail": ""
   },
@@ -19984,10 +19984,10 @@
    "needs": [
     "A103:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:22:32",
+   "ended": "2026-11-25 08:24:40",
    "note": "",
    "detail": ""
   },
@@ -20005,10 +20005,10 @@
    "needs": [
     "A104:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:23:28",
+   "ended": "2026-11-25 08:26:48",
    "note": "",
    "detail": ""
   },
@@ -20026,10 +20026,10 @@
    "needs": [
     "A105:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:24:24",
+   "ended": "2026-11-25 08:26:48",
    "note": "",
    "detail": ""
   },
@@ -20047,10 +20047,10 @@
    "needs": [
     "A106:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:24:40",
+   "ended": "2026-11-25 08:27:55",
    "note": "",
    "detail": ""
   },
@@ -20068,10 +20068,10 @@
    "needs": [
     "A107:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:26:48",
+   "ended": "2026-11-25 08:30:04",
    "note": "",
    "detail": ""
   },
@@ -20089,10 +20089,10 @@
    "needs": [
     "A108:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:26:58",
+   "ended": "2026-11-25 08:29:48",
    "note": "",
    "detail": ""
   },
@@ -20110,10 +20110,10 @@
    "needs": [
     "A109:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:27:55",
+   "ended": "2026-11-25 08:30:49",
    "note": "",
    "detail": ""
   },
@@ -20131,10 +20131,10 @@
    "needs": [
     "A110:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:29:48",
+   "ended": "2026-11-25 08:32:42",
    "note": "",
    "detail": ""
   },
@@ -20152,10 +20152,10 @@
    "needs": [
     "A111:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:30:04",
+   "ended": "2026-11-25 08:32:42",
    "note": "",
    "detail": ""
   },
@@ -20173,10 +20173,10 @@
    "needs": [
     "A112:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:30:49",
+   "ended": "2026-11-25 08:34:14",
    "note": "",
    "detail": ""
   },
@@ -20194,10 +20194,10 @@
    "needs": [
     "A113:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:32:42",
+   "ended": "2026-11-25 08:36:17",
    "note": "",
    "detail": ""
   },
@@ -20215,10 +20215,10 @@
    "needs": [
     "A114:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:32:52",
+   "ended": "2026-11-25 08:35:11",
    "note": "",
    "detail": ""
   },
@@ -20236,10 +20236,10 @@
    "needs": [
     "A115:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:34:14",
+   "ended": "2026-11-25 08:36:42",
    "note": "",
    "detail": ""
   },
@@ -20257,10 +20257,10 @@
    "needs": [
     "A116:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:35:11",
+   "ended": "2026-11-25 08:36:01",
    "note": "",
    "detail": ""
   },
@@ -20278,10 +20278,10 @@
    "needs": [
     "A117:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:36:01",
+   "ended": "2026-11-25 08:38:20",
    "note": "",
    "detail": ""
   },
@@ -20299,10 +20299,10 @@
    "needs": [
     "A118:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:36:17",
+   "ended": "2026-11-25 08:39:10",
    "note": "",
    "detail": ""
   },
@@ -20320,10 +20320,10 @@
    "needs": [
     "A119:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:36:42",
+   "ended": "2026-11-25 08:39:10",
    "note": "",
    "detail": ""
   },
@@ -20341,10 +20341,10 @@
    "needs": [
     "A120:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:38:20",
+   "ended": "2026-11-25 08:41:49",
    "note": "",
    "detail": ""
   },
@@ -20362,10 +20362,10 @@
    "needs": [
     "A121:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:39:10",
+   "ended": "2026-11-25 08:41:18",
    "note": "",
    "detail": ""
   },
@@ -20383,10 +20383,10 @@
    "needs": [
     "A122:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:39:20",
+   "ended": "2026-11-25 08:42:05",
    "note": "",
    "detail": ""
   },
@@ -20404,10 +20404,10 @@
    "needs": [
     "A123:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:41:18",
+   "ended": "2026-11-25 08:44:08",
    "note": "",
    "detail": ""
   },
@@ -20425,10 +20425,10 @@
    "needs": [
     "A124:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:41:49",
+   "ended": "2026-11-25 08:44:43",
    "note": "",
    "detail": ""
   },
@@ -20446,10 +20446,10 @@
    "needs": [
     "A125:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:42:05",
+   "ended": "2026-11-25 08:45:29",
    "note": "",
    "detail": ""
   },
@@ -20467,10 +20467,10 @@
    "needs": [
     "A126:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:44:08",
+   "ended": "2026-11-25 08:47:47",
    "note": "",
    "detail": ""
   },
@@ -20488,10 +20488,10 @@
    "needs": [
     "A127:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:44:43",
+   "ended": "2026-11-25 08:48:13",
    "note": "",
    "detail": ""
   },
@@ -20509,10 +20509,10 @@
    "needs": [
     "A128:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:45:29",
+   "ended": "2026-11-25 08:48:29",
    "note": "",
    "detail": ""
   },
@@ -20530,10 +20530,10 @@
    "needs": [
     "A129:translate"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:47:47",
+   "ended": "2026-11-25 08:50:00",
    "note": "",
    "detail": ""
   },
@@ -20551,10 +20551,10 @@
    "needs": [
     "M1:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:48:13",
+   "ended": "2026-11-25 08:50:32",
    "note": "",
    "detail": ""
   },
@@ -20572,10 +20572,10 @@
    "needs": [
     "M2:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:48:29",
+   "ended": "2026-11-25 08:50:57",
    "note": "",
    "detail": ""
   },
@@ -20593,10 +20593,10 @@
    "needs": [
     "M3:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:50:00",
+   "ended": "2026-11-25 08:52:40",
    "note": "",
    "detail": ""
   },
@@ -20614,10 +20614,10 @@
    "needs": [
     "M4:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:50:32",
+   "ended": "2026-11-25 08:53:46",
    "note": "",
    "detail": ""
   },
@@ -20635,10 +20635,10 @@
    "needs": [
     "M5:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:50:57",
+   "ended": "2026-11-25 08:54:02",
    "note": "",
    "detail": ""
   },
@@ -20656,10 +20656,10 @@
    "needs": [
     "M6:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:52:40",
+   "ended": "2026-11-25 08:55:19",
    "note": "",
    "detail": ""
   },
@@ -20677,10 +20677,10 @@
    "needs": [
     "M7:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:53:46",
+   "ended": "2026-11-25 08:56:10",
    "note": "",
    "detail": ""
   },
@@ -20698,10 +20698,10 @@
    "needs": [
     "M8:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:54:02",
+   "ended": "2026-11-25 08:56:26",
    "note": "",
    "detail": ""
   },
@@ -20719,10 +20719,10 @@
    "needs": [
     "M9:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:55:19",
+   "ended": "2026-11-25 08:57:43",
    "note": "",
    "detail": ""
   },
@@ -20740,10 +20740,10 @@
    "needs": [
     "M10:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:56:10",
+   "ended": "2026-11-25 08:58:29",
    "note": "",
    "detail": ""
   },
@@ -20761,10 +20761,10 @@
    "needs": [
     "M11:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:56:26",
+   "ended": "2026-11-25 08:58:29",
    "note": "",
    "detail": ""
   },
@@ -20782,10 +20782,10 @@
    "needs": [
     "M12:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:57:43",
+   "ended": "2026-11-25 09:00:16",
    "note": "",
    "detail": ""
   },
@@ -20803,10 +20803,10 @@
    "needs": [
     "M13:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:58:29",
+   "ended": "2026-11-25 09:00:47",
    "note": "",
    "detail": ""
   },
@@ -20824,10 +20824,10 @@
    "needs": [
     "M14:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 08:58:39",
+   "ended": "2026-11-25 09:01:03",
    "note": "",
    "detail": ""
   },
@@ -20845,10 +20845,10 @@
    "needs": [
     "M15:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:00:16",
+   "ended": "2026-11-25 09:02:35",
    "note": "",
    "detail": ""
   },
@@ -20866,10 +20866,10 @@
    "needs": [
     "M16:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:00:47",
+   "ended": "2026-11-25 09:03:11",
    "note": "",
    "detail": ""
   },
@@ -20887,10 +20887,10 @@
    "needs": [
     "M17:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:01:03",
+   "ended": "2026-11-25 09:03:27",
    "note": "",
    "detail": ""
   },
@@ -20908,10 +20908,10 @@
    "needs": [
     "M18:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:02:35",
+   "ended": "2026-11-25 09:05:35",
    "note": "",
    "detail": ""
   },
@@ -20929,10 +20929,10 @@
    "needs": [
     "M19:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:03:11",
+   "ended": "2026-11-25 09:05:51",
    "note": "",
    "detail": ""
   },
@@ -20950,10 +20950,10 @@
    "needs": [
     "M20:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:03:27",
+   "ended": "2026-11-25 09:06:07",
    "note": "",
    "detail": ""
   },
@@ -20971,10 +20971,10 @@
    "needs": [
     "M21:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:05:35",
+   "ended": "2026-11-25 09:08:04",
    "note": "",
    "detail": ""
   },
@@ -20992,10 +20992,10 @@
    "needs": [
     "M22:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:05:51",
+   "ended": "2026-11-25 09:08:30",
    "note": "",
    "detail": ""
   },
@@ -21013,10 +21013,10 @@
    "needs": [
     "M23:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:06:07",
+   "ended": "2026-11-25 09:08:46",
    "note": "",
    "detail": ""
   },
@@ -21034,10 +21034,10 @@
    "needs": [
     "M24:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:08:04",
+   "ended": "2026-11-25 09:10:23",
    "note": "",
    "detail": ""
   },
@@ -21055,10 +21055,10 @@
    "needs": [
     "M25:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:08:30",
+   "ended": "2026-11-25 09:11:09",
    "note": "",
    "detail": ""
   },
@@ -21076,10 +21076,10 @@
    "needs": [
     "M26:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:08:46",
+   "ended": "2026-11-25 09:11:25",
    "note": "",
    "detail": ""
   },
@@ -21097,10 +21097,10 @@
    "needs": [
     "M27:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:10:23",
+   "ended": "2026-11-25 09:12:57",
    "note": "",
    "detail": ""
   },
@@ -21118,10 +21118,10 @@
    "needs": [
     "M28:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:11:09",
+   "ended": "2026-11-25 09:13:38",
    "note": "",
    "detail": ""
   },
@@ -21139,10 +21139,10 @@
    "needs": [
     "M29:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:11:25",
+   "ended": "2026-11-25 09:13:58",
    "note": "",
    "detail": ""
   },
@@ -21160,10 +21160,10 @@
    "needs": [
     "M30:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:12:57",
+   "ended": "2026-11-25 09:15:46",
    "note": "",
    "detail": ""
   },
@@ -21181,10 +21181,10 @@
    "needs": [
     "M31:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:13:38",
+   "ended": "2026-11-25 09:16:26",
    "note": "",
    "detail": ""
   },
@@ -21202,10 +21202,10 @@
    "needs": [
     "M32:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:13:58",
+   "ended": "2026-11-25 09:16:52",
    "note": "",
    "detail": ""
   },
@@ -21223,10 +21223,10 @@
    "needs": [
     "M33:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:15:46",
+   "ended": "2026-11-25 09:18:39",
    "note": "",
    "detail": ""
   },
@@ -21244,10 +21244,10 @@
    "needs": [
     "M34:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:16:26",
+   "ended": "2026-11-25 09:19:06",
    "note": "",
    "detail": ""
   },
@@ -21265,10 +21265,10 @@
    "needs": [
     "M35:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:16:53",
+   "ended": "2026-11-25 09:19:51",
    "note": "",
    "detail": ""
   },
@@ -21286,10 +21286,10 @@
    "needs": [
     "M36:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:18:39",
+   "ended": "2026-11-25 09:21:39",
    "note": "",
    "detail": ""
   },
@@ -21307,10 +21307,10 @@
    "needs": [
     "M37:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:19:06",
+   "ended": "2026-11-25 09:22:15",
    "note": "",
    "detail": ""
   },
@@ -21328,10 +21328,10 @@
    "needs": [
     "M38:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:19:51",
+   "ended": "2026-11-25 09:22:40",
    "note": "",
    "detail": ""
   },
@@ -21349,10 +21349,10 @@
    "needs": [
     "M39:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:21:39",
+   "ended": "2026-11-25 09:24:13",
    "note": "",
    "detail": ""
   },
@@ -21370,10 +21370,10 @@
    "needs": [
     "M40:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:22:15",
+   "ended": "2026-11-25 09:24:28",
    "note": "",
    "detail": ""
   },
@@ -21391,10 +21391,10 @@
    "needs": [
     "M41:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:22:40",
+   "ended": "2026-11-25 09:25:00",
    "note": "",
    "detail": ""
   },
@@ -21412,10 +21412,10 @@
    "needs": [
     "M42:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:24:13",
+   "ended": "2026-11-25 09:25:45",
    "note": "",
    "detail": ""
   },
@@ -21433,10 +21433,10 @@
    "needs": [
     "A1:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:24:28",
+   "ended": "2026-11-25 09:24:44",
    "note": "",
    "detail": ""
   },
@@ -21454,10 +21454,10 @@
    "needs": [
     "A2:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:24:44",
+   "ended": "2026-11-25 09:26:16",
    "note": "",
    "detail": ""
   },
@@ -21475,10 +21475,10 @@
    "needs": [
     "A3:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:25:00",
+   "ended": "2026-11-25 09:25:20",
    "note": "",
    "detail": ""
   },
@@ -21496,10 +21496,10 @@
    "needs": [
     "A4:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:25:20",
+   "ended": "2026-11-25 09:26:47",
    "note": "",
    "detail": ""
   },
@@ -21517,10 +21517,10 @@
    "needs": [
     "A5:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:25:45",
+   "ended": "2026-11-25 09:26:47",
    "note": "",
    "detail": ""
   },
@@ -21538,10 +21538,10 @@
    "needs": [
     "A6:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:26:16",
+   "ended": "2026-11-25 09:27:13",
    "note": "",
    "detail": ""
   },
@@ -21559,10 +21559,10 @@
    "needs": [
     "A7:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:26:47",
+   "ended": "2026-11-25 09:27:33",
    "note": "",
    "detail": ""
   },
@@ -21580,10 +21580,10 @@
    "needs": [
     "A8:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:26:57",
+   "ended": "2026-11-25 09:27:48",
    "note": "",
    "detail": ""
   },
@@ -21601,10 +21601,10 @@
    "needs": [
     "A9:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:27:13",
+   "ended": "2026-11-25 09:28:19",
    "note": "",
    "detail": ""
   },
@@ -21622,10 +21622,10 @@
    "needs": [
     "A10:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:27:33",
+   "ended": "2026-11-25 09:28:03",
    "note": "",
    "detail": ""
   },
@@ -21643,10 +21643,10 @@
    "needs": [
     "A11:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:27:48",
+   "ended": "2026-11-25 09:29:21",
    "note": "",
    "detail": ""
   },
@@ -21664,10 +21664,10 @@
    "needs": [
     "A12:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:28:03",
+   "ended": "2026-11-25 09:29:21",
    "note": "",
    "detail": ""
   },
@@ -21685,10 +21685,10 @@
    "needs": [
     "A13:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:28:19",
+   "ended": "2026-11-25 09:29:47",
    "note": "",
    "detail": ""
   },
@@ -21706,10 +21706,10 @@
    "needs": [
     "A14:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:29:21",
+   "ended": "2026-11-25 09:30:53",
    "note": "",
    "detail": ""
   },
@@ -21727,10 +21727,10 @@
    "needs": [
     "A15:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:29:31",
+   "ended": "2026-11-25 09:31:09",
    "note": "",
    "detail": ""
   },
@@ -21748,10 +21748,10 @@
    "needs": [
     "A16:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:29:47",
+   "ended": "2026-11-25 09:31:24",
    "note": "",
    "detail": ""
   },
@@ -21769,10 +21769,10 @@
    "needs": [
     "A17:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:30:53",
+   "ended": "2026-11-25 09:31:55",
    "note": "",
    "detail": ""
   },
@@ -21790,10 +21790,10 @@
    "needs": [
     "A18:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:31:09",
+   "ended": "2026-11-25 09:32:56",
    "note": "",
    "detail": ""
   },
@@ -21811,10 +21811,10 @@
    "needs": [
     "A19:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:31:24",
+   "ended": "2026-11-25 09:33:12",
    "note": "",
    "detail": ""
   },
@@ -21832,10 +21832,10 @@
    "needs": [
     "A20:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:31:55",
+   "ended": "2026-11-25 09:33:37",
    "note": "",
    "detail": ""
   },
@@ -21853,10 +21853,10 @@
    "needs": [
     "A21:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:32:56",
+   "ended": "2026-11-25 09:34:55",
    "note": "",
    "detail": ""
   },
@@ -21874,10 +21874,10 @@
    "needs": [
     "A22:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:33:12",
+   "ended": "2026-11-25 09:33:53",
    "note": "",
    "detail": ""
   },
@@ -21895,10 +21895,10 @@
    "needs": [
     "A23:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:33:37",
+   "ended": "2026-11-25 09:34:23",
    "note": "",
    "detail": ""
   },
@@ -21916,10 +21916,10 @@
    "needs": [
     "A24:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:33:53",
+   "ended": "2026-11-25 09:34:39",
    "note": "",
    "detail": ""
   },
@@ -21937,10 +21937,10 @@
    "needs": [
     "A25:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:34:23",
+   "ended": "2026-11-25 09:35:20",
    "note": "",
    "detail": ""
   },
@@ -21958,10 +21958,10 @@
    "needs": [
     "A26:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:34:39",
+   "ended": "2026-11-25 09:35:45",
    "note": "",
    "detail": ""
   },
@@ -21979,10 +21979,10 @@
    "needs": [
     "A27:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:34:55",
+   "ended": "2026-11-25 09:36:17",
    "note": "",
    "detail": ""
   },
@@ -22000,10 +22000,10 @@
    "needs": [
     "A28:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:35:20",
+   "ended": "2026-11-25 09:36:01",
    "note": "",
    "detail": ""
   },
@@ -22021,10 +22021,10 @@
    "needs": [
     "A29:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:35:45",
+   "ended": "2026-11-25 09:36:32",
    "note": "",
    "detail": ""
   },
@@ -22042,10 +22042,10 @@
    "needs": [
     "A30:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:36:01",
+   "ended": "2026-11-25 09:36:48",
    "note": "",
    "detail": ""
   },
@@ -22063,10 +22063,10 @@
    "needs": [
     "A31:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:36:17",
+   "ended": "2026-11-25 09:37:59",
    "note": "",
    "detail": ""
   },
@@ -22084,10 +22084,10 @@
    "needs": [
     "A32:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:36:32",
+   "ended": "2026-11-25 09:37:08",
    "note": "",
    "detail": ""
   },
@@ -22105,10 +22105,10 @@
    "needs": [
     "A33:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:36:48",
+   "ended": "2026-11-25 09:38:15",
    "note": "",
    "detail": ""
   },
@@ -22126,10 +22126,10 @@
    "needs": [
     "A34:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:37:08",
+   "ended": "2026-11-25 09:37:43",
    "note": "",
    "detail": ""
   },
@@ -22147,10 +22147,10 @@
    "needs": [
     "A35:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:37:44",
+   "ended": "2026-11-25 09:39:06",
    "note": "",
    "detail": ""
   },
@@ -22168,10 +22168,10 @@
    "needs": [
     "A36:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:37:59",
+   "ended": "2026-11-25 09:40:12",
    "note": "",
    "detail": ""
   },
@@ -22189,10 +22189,10 @@
    "needs": [
     "A37:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:38:15",
+   "ended": "2026-11-25 09:39:22",
    "note": "",
    "detail": ""
   },
@@ -22210,10 +22210,10 @@
    "needs": [
     "A38:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:39:06",
+   "ended": "2026-11-25 09:40:28",
    "note": "",
    "detail": ""
   },
@@ -22231,10 +22231,10 @@
    "needs": [
     "A39:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:39:22",
+   "ended": "2026-11-25 09:40:59",
    "note": "",
    "detail": ""
   },
@@ -22252,10 +22252,10 @@
    "needs": [
     "A40:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:40:12",
+   "ended": "2026-11-25 09:42:20",
    "note": "",
    "detail": ""
   },
@@ -22273,10 +22273,10 @@
    "needs": [
     "A41:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:40:28",
+   "ended": "2026-11-25 09:41:50",
    "note": "",
    "detail": ""
   },
@@ -22294,10 +22294,10 @@
    "needs": [
     "A42:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:40:59",
+   "ended": "2026-11-25 09:42:51",
    "note": "",
    "detail": ""
   },
@@ -22315,10 +22315,10 @@
    "needs": [
     "A43:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:41:50",
+   "ended": "2026-11-25 09:43:32",
    "note": "",
    "detail": ""
   },
@@ -22336,10 +22336,10 @@
    "needs": [
     "A44:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:42:20",
+   "ended": "2026-11-25 09:44:13",
    "note": "",
    "detail": ""
   },
@@ -22357,10 +22357,10 @@
    "needs": [
     "A45:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:42:51",
+   "ended": "2026-11-25 09:44:49",
    "note": "",
    "detail": ""
   },
@@ -22378,10 +22378,10 @@
    "needs": [
     "A46:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:43:32",
+   "ended": "2026-11-25 09:45:30",
    "note": "",
    "detail": ""
   },
@@ -22399,10 +22399,10 @@
    "needs": [
     "A47:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:44:13",
+   "ended": "2026-11-25 09:46:36",
    "note": "",
    "detail": ""
   },
@@ -22420,10 +22420,10 @@
    "needs": [
     "A48:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:44:49",
+   "ended": "2026-11-25 09:46:52",
    "note": "",
    "detail": ""
   },
@@ -22441,10 +22441,10 @@
    "needs": [
     "A49:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:45:30",
+   "ended": "2026-11-25 09:47:48",
    "note": "",
    "detail": ""
   },
@@ -22462,10 +22462,10 @@
    "needs": [
     "A50:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:46:36",
+   "ended": "2026-11-25 09:48:20",
    "note": "",
    "detail": ""
   },
@@ -22483,10 +22483,10 @@
    "needs": [
     "A51:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:46:52",
+   "ended": "2026-11-25 09:48:20",
    "note": "",
    "detail": ""
   },
@@ -22504,10 +22504,10 @@
    "needs": [
     "A52:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:47:48",
+   "ended": "2026-11-25 09:48:04",
    "note": "",
    "detail": ""
   },
@@ -22525,10 +22525,10 @@
    "needs": [
     "A53:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:48:04",
+   "ended": "2026-11-25 09:48:50",
    "note": "",
    "detail": ""
   },
@@ -22546,10 +22546,10 @@
    "needs": [
     "A54:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:48:20",
+   "ended": "2026-11-25 09:50:33",
    "note": "",
    "detail": ""
   },
@@ -22567,10 +22567,10 @@
    "needs": [
     "A55:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:48:30",
+   "ended": "2026-11-25 09:50:49",
    "note": "",
    "detail": ""
   },
@@ -22588,10 +22588,10 @@
    "needs": [
     "A56:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:48:50",
+   "ended": "2026-11-25 09:50:49",
    "note": "",
    "detail": ""
   },
@@ -22609,10 +22609,10 @@
    "needs": [
     "A57:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:50:33",
+   "ended": "2026-11-25 09:53:12",
    "note": "",
    "detail": ""
   },
@@ -22630,10 +22630,10 @@
    "needs": [
     "A58:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:50:49",
+   "ended": "2026-11-25 09:52:31",
    "note": "",
    "detail": ""
   },
@@ -22651,10 +22651,10 @@
    "needs": [
     "A59:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:50:59",
+   "ended": "2026-11-25 09:52:10",
    "note": "",
    "detail": ""
   },
@@ -22672,10 +22672,10 @@
    "needs": [
     "A60:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:52:10",
+   "ended": "2026-11-25 09:53:47",
    "note": "",
    "detail": ""
   },
@@ -22693,10 +22693,10 @@
    "needs": [
     "A61:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:52:31",
+   "ended": "2026-11-25 09:54:03",
    "note": "",
    "detail": ""
   },
@@ -22714,10 +22714,10 @@
    "needs": [
     "A62:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:53:12",
+   "ended": "2026-11-25 09:55:04",
    "note": "",
    "detail": ""
   },
@@ -22735,10 +22735,10 @@
    "needs": [
     "A63:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:53:47",
+   "ended": "2026-11-25 09:55:04",
    "note": "",
    "detail": ""
   },
@@ -22756,10 +22756,10 @@
    "needs": [
     "A64:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:54:03",
+   "ended": "2026-11-25 09:56:26",
    "note": "",
    "detail": ""
   },
@@ -22777,10 +22777,10 @@
    "needs": [
     "A65:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:55:05",
+   "ended": "2026-11-25 09:57:01",
    "note": "",
    "detail": ""
   },
@@ -22798,10 +22798,10 @@
    "needs": [
     "A66:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:55:15",
+   "ended": "2026-11-25 09:57:17",
    "note": "",
    "detail": ""
   },
@@ -22819,10 +22819,10 @@
    "needs": [
     "A67:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:56:26",
+   "ended": "2026-11-25 09:58:08",
    "note": "",
    "detail": ""
   },
@@ -22840,10 +22840,10 @@
    "needs": [
     "A68:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:57:01",
+   "ended": "2026-11-25 09:59:25",
    "note": "",
    "detail": ""
   },
@@ -22861,10 +22861,10 @@
    "needs": [
     "A69:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:57:17",
+   "ended": "2026-11-25 09:59:41",
    "note": "",
    "detail": ""
   },
@@ -22882,10 +22882,10 @@
    "needs": [
     "A70:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:58:08",
+   "ended": "2026-11-25 10:00:42",
    "note": "",
    "detail": ""
   },
@@ -22903,10 +22903,10 @@
    "needs": [
     "A71:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:59:25",
+   "ended": "2026-11-25 10:01:33",
    "note": "",
    "detail": ""
   },
@@ -22924,10 +22924,10 @@
    "needs": [
     "A72:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 09:59:41",
+   "ended": "2026-11-25 10:01:49",
    "note": "",
    "detail": ""
   },
@@ -22945,10 +22945,10 @@
    "needs": [
     "A73:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:00:42",
+   "ended": "2026-11-25 10:02:50",
    "note": "",
    "detail": ""
   },
@@ -22966,10 +22966,10 @@
    "needs": [
     "A74:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:01:33",
+   "ended": "2026-11-25 10:03:52",
    "note": "",
    "detail": ""
   },
@@ -22987,10 +22987,10 @@
    "needs": [
     "A75:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:01:49",
+   "ended": "2026-11-25 10:02:29",
    "note": "",
    "detail": ""
   },
@@ -23008,10 +23008,10 @@
    "needs": [
     "A76:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:02:29",
+   "ended": "2026-11-25 10:03:36",
    "note": "",
    "detail": ""
   },
@@ -23029,10 +23029,10 @@
    "needs": [
     "A77:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:02:50",
+   "ended": "2026-11-25 10:05:08",
    "note": "",
    "detail": ""
   },
@@ -23050,10 +23050,10 @@
    "needs": [
     "A78:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:03:36",
+   "ended": "2026-11-25 10:04:47",
    "note": "",
    "detail": ""
   },
@@ -23071,10 +23071,10 @@
    "needs": [
     "A79:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:03:52",
+   "ended": "2026-11-25 10:04:32",
    "note": "",
    "detail": ""
   },
@@ -23092,10 +23092,10 @@
    "needs": [
     "A80:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:04:32",
+   "ended": "2026-11-25 10:05:53",
    "note": "",
    "detail": ""
   },
@@ -23113,10 +23113,10 @@
    "needs": [
     "A81:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:04:47",
+   "ended": "2026-11-25 10:05:33",
    "note": "",
    "detail": ""
   },
@@ -23134,10 +23134,10 @@
    "needs": [
     "A82:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:05:08",
+   "ended": "2026-11-25 10:06:35",
    "note": "",
    "detail": ""
   },
@@ -23155,10 +23155,10 @@
    "needs": [
     "A83:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:05:33",
+   "ended": "2026-11-25 10:07:31",
    "note": "",
    "detail": ""
   },
@@ -23176,10 +23176,10 @@
    "needs": [
     "A84:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:05:54",
+   "ended": "2026-11-25 10:07:05",
    "note": "",
    "detail": ""
   },
@@ -23197,10 +23197,10 @@
    "needs": [
     "A85:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:06:35",
+   "ended": "2026-11-25 10:07:31",
    "note": "",
    "detail": ""
   },
@@ -23218,10 +23218,10 @@
    "needs": [
     "A86:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:07:05",
+   "ended": "2026-11-25 10:07:31",
    "note": "",
    "detail": ""
   },
@@ -23239,10 +23239,10 @@
    "needs": [
     "A87:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:07:31",
+   "ended": "2026-11-25 10:09:34",
    "note": "",
    "detail": ""
   },
@@ -23260,10 +23260,10 @@
    "needs": [
     "A88:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:07:41",
+   "ended": "2026-11-25 10:08:37",
    "note": "",
    "detail": ""
   },
@@ -23281,10 +23281,10 @@
    "needs": [
     "A89:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:07:51",
+   "ended": "2026-11-25 10:09:19",
    "note": "",
    "detail": ""
   },
@@ -23302,10 +23302,10 @@
    "needs": [
     "A90:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:08:37",
+   "ended": "2026-11-25 10:09:03",
    "note": "",
    "detail": ""
   },
@@ -23323,10 +23323,10 @@
    "needs": [
     "A91:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:09:03",
+   "ended": "2026-11-25 10:10:30",
    "note": "",
    "detail": ""
   },
@@ -23344,10 +23344,10 @@
    "needs": [
     "A92:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:09:19",
+   "ended": "2026-11-25 10:11:15",
    "note": "",
    "detail": ""
   },
@@ -23365,10 +23365,10 @@
    "needs": [
     "A93:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:09:34",
+   "ended": "2026-11-25 10:11:00",
    "note": "",
    "detail": ""
   },
@@ -23386,10 +23386,10 @@
    "needs": [
     "A94:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:10:30",
+   "ended": "2026-11-25 10:12:07",
    "note": "",
    "detail": ""
   },
@@ -23407,10 +23407,10 @@
    "needs": [
     "A95:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:11:00",
+   "ended": "2026-11-25 10:12:33",
    "note": "",
    "detail": ""
   },
@@ -23428,10 +23428,10 @@
    "needs": [
     "A96:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:11:16",
+   "ended": "2026-11-25 10:12:49",
    "note": "",
    "detail": ""
   },
@@ -23449,10 +23449,10 @@
    "needs": [
     "A97:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:12:07",
+   "ended": "2026-11-25 10:14:17",
    "note": "",
    "detail": ""
   },
@@ -23470,10 +23470,10 @@
    "needs": [
     "A98:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:12:33",
+   "ended": "2026-11-25 10:14:01",
    "note": "",
    "detail": ""
   },
@@ -23491,10 +23491,10 @@
    "needs": [
     "A99:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:12:49",
+   "ended": "2026-11-25 10:15:29",
    "note": "",
    "detail": ""
   },
@@ -23512,10 +23512,10 @@
    "needs": [
     "A100:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:14:01",
+   "ended": "2026-11-25 10:15:08",
    "note": "",
    "detail": ""
   },
@@ -23533,10 +23533,10 @@
    "needs": [
     "A101:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:14:17",
+   "ended": "2026-11-25 10:15:29",
    "note": "",
    "detail": ""
   },
@@ -23554,10 +23554,10 @@
    "needs": [
     "A102:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:15:08",
+   "ended": "2026-11-25 10:16:10",
    "note": "",
    "detail": ""
   },
@@ -23575,10 +23575,10 @@
    "needs": [
     "A103:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:15:29",
+   "ended": "2026-11-25 10:16:31",
    "note": "",
    "detail": ""
   },
@@ -23596,10 +23596,10 @@
    "needs": [
     "A104:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:15:39",
+   "ended": "2026-11-25 10:17:21",
    "note": "",
    "detail": ""
   },
@@ -23617,10 +23617,10 @@
    "needs": [
     "A105:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:16:10",
+   "ended": "2026-11-25 10:18:02",
    "note": "",
    "detail": ""
   },
@@ -23638,10 +23638,10 @@
    "needs": [
     "A106:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:16:31",
+   "ended": "2026-11-25 10:18:17",
    "note": "",
    "detail": ""
   },
@@ -23659,10 +23659,10 @@
    "needs": [
     "A107:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:17:21",
+   "ended": "2026-11-25 10:19:09",
    "note": "",
    "detail": ""
   },
@@ -23680,10 +23680,10 @@
    "needs": [
     "A108:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:18:02",
+   "ended": "2026-11-25 10:19:50",
    "note": "",
    "detail": ""
   },
@@ -23701,10 +23701,10 @@
    "needs": [
     "A109:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:18:17",
+   "ended": "2026-11-25 10:20:15",
    "note": "",
    "detail": ""
   },
@@ -23722,10 +23722,10 @@
    "needs": [
     "A110:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:19:09",
+   "ended": "2026-11-25 10:21:17",
    "note": "",
    "detail": ""
   },
@@ -23743,10 +23743,10 @@
    "needs": [
     "A111:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:19:50",
+   "ended": "2026-11-25 10:21:53",
    "note": "",
    "detail": ""
   },
@@ -23764,10 +23764,10 @@
    "needs": [
     "A112:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:20:15",
+   "ended": "2026-11-25 10:22:18",
    "note": "",
    "detail": ""
   },
@@ -23785,10 +23785,10 @@
    "needs": [
     "A113:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:21:17",
+   "ended": "2026-11-25 10:23:04",
    "note": "",
    "detail": ""
   },
@@ -23806,10 +23806,10 @@
    "needs": [
     "A114:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:21:53",
+   "ended": "2026-11-25 10:23:20",
    "note": "",
    "detail": ""
   },
@@ -23827,10 +23827,10 @@
    "needs": [
     "A115:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:22:18",
+   "ended": "2026-11-25 10:23:36",
    "note": "",
    "detail": ""
   },
@@ -23848,10 +23848,10 @@
    "needs": [
     "A116:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:23:04",
+   "ended": "2026-11-25 10:23:36",
    "note": "",
    "detail": ""
   },
@@ -23869,10 +23869,10 @@
    "needs": [
     "A117:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:23:20",
+   "ended": "2026-11-25 10:24:54",
    "note": "",
    "detail": ""
   },
@@ -23890,10 +23890,10 @@
    "needs": [
     "A118:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:23:36",
+   "ended": "2026-11-25 10:24:38",
    "note": "",
    "detail": ""
   },
@@ -23911,10 +23911,10 @@
    "needs": [
     "A119:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:23:46",
+   "ended": "2026-11-25 10:25:14",
    "note": "",
    "detail": ""
   },
@@ -23932,10 +23932,10 @@
    "needs": [
     "A120:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:24:38",
+   "ended": "2026-11-25 10:26:25",
    "note": "",
    "detail": ""
   },
@@ -23953,10 +23953,10 @@
    "needs": [
     "A121:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:24:54",
+   "ended": "2026-11-25 10:26:00",
    "note": "",
    "detail": ""
   },
@@ -23974,10 +23974,10 @@
    "needs": [
     "A122:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:25:14",
+   "ended": "2026-11-25 10:26:25",
    "note": "",
    "detail": ""
   },
@@ -23995,10 +23995,10 @@
    "needs": [
     "A123:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:26:00",
+   "ended": "2026-11-25 10:27:16",
    "note": "",
    "detail": ""
   },
@@ -24016,10 +24016,10 @@
    "needs": [
     "A124:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:26:25",
+   "ended": "2026-11-25 10:28:13",
    "note": "",
    "detail": ""
   },
@@ -24037,10 +24037,10 @@
    "needs": [
     "A125:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:26:35",
+   "ended": "2026-11-25 10:28:13",
    "note": "",
    "detail": ""
   },
@@ -24058,10 +24058,10 @@
    "needs": [
     "A126:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:27:17",
+   "ended": "2026-11-25 10:29:19",
    "note": "",
    "detail": ""
   },
@@ -24079,10 +24079,10 @@
    "needs": [
     "A127:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:28:13",
+   "ended": "2026-11-25 10:29:45",
    "note": "",
    "detail": ""
   },
@@ -24100,10 +24100,10 @@
    "needs": [
     "A128:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:28:23",
+   "ended": "2026-11-25 10:30:01",
    "note": "",
    "detail": ""
   },
@@ -24121,10 +24121,10 @@
    "needs": [
     "A129:review"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:29:19",
+   "ended": "2026-11-25 10:30:36",
    "note": "",
    "detail": ""
   },
@@ -24183,10 +24183,10 @@
     "M8:revise",
     "M9:revise"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:29:45",
+   "ended": "2026-11-25 10:34:32",
    "note": "",
    "detail": ""
   },
@@ -24332,10 +24332,10 @@
     "A99:revise",
     "A9:revise"
    ],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-25 10:30:36",
+   "ended": "2026-11-25 10:37:11",
    "note": "",
    "detail": ""
   }
