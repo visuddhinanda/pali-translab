@@ -118,7 +118,7 @@ def book_end(book, after):
 
 def chapters(book, lo, hi):
     """本书的叶子章节：某条目录项到下一条之前即一章，裁剪到 [lo, hi]。"""
-    toc = sorted((t for t in jget("toc", f"{book}:{lo}", "--json", "--depth", "9")
+    toc = sorted((t for t in wp.toc_rows(book, lo)
                   if t.get("book") == book), key=lambda t: t["paragraph"])
     if not toc:
         return []
