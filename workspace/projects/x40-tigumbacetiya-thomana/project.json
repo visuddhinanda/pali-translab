@@ -3,11 +3,11 @@
  "name": "x40-tigumbacetiya-thomana",
  "title": "Tigumbacetiya thomanā 汉译（藏外·仅本文）",
  "created": "2026-11-24 02:47:57",
- "updated": "2026-11-24 11:02:48",
+ "updated": "2026-11-26 15:57:43",
  "book": 2,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "idle",
+ "state": "done",
  "command": null,
  "steps": [
   "translate"
@@ -161,10 +161,10 @@
    "sents": 51,
    "title": "Tigumbacetiya thomanā … 12.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-26 15:57:12",
+   "ended": "2026-11-26 15:57:43",
    "note": "",
    "detail": ""
   }

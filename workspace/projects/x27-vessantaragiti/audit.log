@@ -17,3 +17,17 @@
 {"ts":"2026-11-24T11:36:22Z","task":"M17:translate","status":"ok","detail":"64 句","book":"38","para":"1278-1357","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
 {"ts":"2026-11-24T11:39:34Z","task":"M18:translate","status":"ok","detail":"64 句","book":"38","para":"1358-1437","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
 {"ts":"2026-11-24T11:43:01Z","task":"M19:translate","status":"ok","detail":"64 句","book":"38","para":"1438-1517","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:25:38Z","task":"M20:translate","status":"ok","detail":"64 句","book":"38","para":"1518-1597","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:26:38Z","task":"M21:translate","status":"ok","detail":"64 句","book":"38","para":"1598-1677","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:27:51Z","task":"M22:translate","status":"ok","detail":"64 句","book":"38","para":"1678-1757","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:28:52Z","task":"M23:translate","status":"ok","detail":"64 句","book":"38","para":"1758-1837","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:30:07Z","task":"M24:translate","status":"ok","detail":"64 句","book":"38","para":"1838-1917","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:31:29Z","task":"M25:translate","status":"ok","detail":"62 句","book":"38","para":"1918-1994","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:32:35Z","task":"M26:translate","status":"ok","detail":"64 句","book":"38","para":"1995-2074","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:33:34Z","task":"M27:translate","status":"ok","detail":"64 句","book":"38","para":"2075-2154","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:34:40Z","task":"M28:translate","status":"ok","detail":"64 句","book":"38","para":"2155-2234","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:35:44Z","task":"M29:translate","status":"ok","detail":"64 句","book":"38","para":"2235-2314","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:36:57Z","task":"M30:translate","status":"ok","detail":"64 句","book":"38","para":"2315-2394","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:38:09Z","task":"M31:translate","status":"ok","detail":"64 句","book":"38","para":"2395-2474","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:39:12Z","task":"M32:translate","status":"ok","detail":"64 句","book":"38","para":"2475-2553","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
+{"ts":"2026-11-26T12:40:27Z","task":"M33:translate","status":"ok","detail":"48 句","book":"38","para":"2554-2613","channel":"73c03e1a-f333-11f0-808a-438f0af4b9e9","method":"default"}
