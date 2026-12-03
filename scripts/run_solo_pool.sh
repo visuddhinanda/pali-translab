@@ -106,7 +106,8 @@ print(p.get('state'), sum(1 for x in p['tasks'] if x.get('status') == 'failed'))
         run_daemon
         read -r ST BAD <<<"$(pstate)"
         [[ "$ST" == "paused" ]] && { log "$NAME 被停下（paused）"; return 0; }
-        if [[ "$ST" != "done" && "$BAD" -gt 0 ]]; then
+        # UPLOAD_ONLY：只上传，不能移走缓存（缓存一没 pipeline_batch 就会真调模型），失败留给人处理
+        if [[ "$ST" != "done" && "$BAD" -gt 0 && ! -f workspace/UPLOAD_ONLY ]]; then
             # 失败 task 的模型缓存移走：重试复用同一份坏产物是补不上的
             mkdir -p "$HOME_DIR/llm-cache.bad"
             python3 -c "
