@@ -224,8 +224,10 @@ def clean(row, zh):
 
 
 def merge(runs):
-    """多次运行合并：issue 取并集（同一处只留一条，级别取重的）；结论 err > same > ref > alt > noref。"""
-    order = {"same": 3, "ref": 2, "alt": 1, "noref": 0}
+    """多次运行合并：issue 取并集（同一处只留一条，级别取重的）。
+    结论从严：有 issue 就是 err；否则取各次里最低的一档（alt < ref < same），
+    每次都判 same 才是 same；noref 只在每次都是 noref 时成立。"""
+    order = {"alt": 1, "ref": 2, "same": 3}
     out = {"id": runs[0]["id"], "diff": "", "issues": [], "votes": [r["v"] for r in runs]}
     for r in runs:
         for i in r["issues"]:
@@ -242,24 +244,30 @@ def merge(runs):
         out["v"] = "err"
         out["diff"] = next((r["diff"] for r in runs if r["v"] == "err" and r["diff"]), "")
     else:
-        best = max(runs, key=lambda r: order.get(r["v"], 0))
-        out["v"], out["diff"] = best["v"], best["diff"]
+        seen = [r for r in runs if r["v"] in order]
+        low = min(seen, key=lambda r: order[r["v"]]) if seen else runs[0]
+        out["v"], out["diff"] = low["v"], low["diff"]
     out["score"] = score(out)
     return out
 
 
 def score(row):
-    """分数按结论与 issue 算，不让模型自己给。noref 不打分。"""
+    """分数按结论与 issue 算，不让模型自己给。noref 不打分。
+
+    档位对着阅读器的对勾颜色：95 确认无误 / 90 有差异但译文对 / 75 两解皆通 /
+    60–70 有 suggestion 或 warning / 50 以下有 error。每多一条 issue 减 5，但不跨档：
+    只有 suggestion、warning 的句子最低 60，有 error 的最低 10。
+    """
     v = row["v"]
     if v == "noref":
         return None
     if v != "err":
-        return {"same": 95, "ref": 90, "alt": 85}[v]
-    base = 80
+        return {"same": 95, "ref": 90, "alt": 75}[v]
+    base = 70
     for i in row["issues"]:
-        s = 30 if (i["sev"] == "error" and i["cat"] in SEVERE) else {"error": 50, "warning": 70, "suggestion": 80}[i["sev"]]
+        s = 30 if (i["sev"] == "error" and i["cat"] in SEVERE) else {"error": 50, "warning": 65, "suggestion": 70}[i["sev"]]
         base = min(base, s)
-    return max(10, base - 5 * (len(row["issues"]) - 1))
+    return max(60 if base >= 60 else 10, base - 5 * (len(row["issues"]) - 1))
 
 
 # ── run ─────────────────────────────────────────────────────────────────

@@ -73,8 +73,8 @@ description: "Atomic skill: review Pali-Chinese translations in a WikiPali chann
 |---|---|---|
 | `same` | 与参考意思相同 | 95 |
 | `ref` | 有差异，对照巴利被审译文是对的 | 90 |
-| `alt` | 有差异，巴利两解皆通 | 85 |
-| `err` | 被审译文有问题 | 按最重的一条：suggestion 80 / warning 70 / error 50 / 严重失真、教理违背 30；每多一条再减 5，最低 10 |
+| `alt` | 有差异，巴利两解皆通 | 75 |
+| `err` | 被审译文有问题 | 按最重的一条：suggestion 70 / warning 65 / error 50 / 严重失真、教理违背 30；每多一条再减 5，但只有 suggestion、warning 的最低 60，有 error 的最低 10 |
 | `noref` | 参考里找不到对应内容，且对照巴利没看出问题 | 不打分 |
 
 分数由执行层按上表算，不让模型自己给——同一批句子的分数才可比。
