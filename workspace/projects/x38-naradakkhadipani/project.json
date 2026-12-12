@@ -3,11 +3,11 @@
  "name": "x38-naradakkhadipani",
  "title": "Naradakkhadīpanī 汉译（藏外·仅本文）",
  "created": "2026-11-24 02:47:57",
- "updated": "2026-11-24 11:44:50",
+ "updated": "2026-11-26 12:46:33",
  "book": 35,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "paused",
+ "state": "done",
  "command": null,
  "steps": [
   "translate"
@@ -2742,11 +2742,11 @@
    "sents": 77,
    "title": "Ta. … 3.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
-   "note": "环境异常（网络/5xx），已退回队列",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-26 12:44:15",
+   "ended": "2026-11-26 12:45:37",
+   "note": "",
    "detail": ""
   },
   {
@@ -2761,10 +2761,10 @@
    "sents": 74,
    "title": "4. … 2.",
    "needs": [],
-   "status": "pending",
-   "tries": 0,
-   "began": "",
-   "ended": "",
+   "status": "done",
+   "tries": 1,
+   "began": "2026-11-26 12:45:37",
+   "ended": "2026-11-26 12:46:33",
    "note": "",
    "detail": ""
   }

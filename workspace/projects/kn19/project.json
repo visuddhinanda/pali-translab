@@ -3,11 +3,11 @@
  "name": "kn19",
  "title": "导论 Nettippakaraṇa 汉译（本文／义注／复注 Nettiṭīkā·Nettivibhāvinī）",
  "created": "2026-11-23 07:18:46",
- "updated": "2026-11-24 15:28:54",
+ "updated": "2026-12-03 05:18:33",
  "book": 153,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "idle",
+ "state": "done",
  "command": null,
  "steps": [
   "translate",

@@ -3,11 +3,11 @@
  "name": "x29-kavidappananiti",
  "title": "Kavidappaṇanīti 汉译（藏外·仅本文）",
  "created": "2026-11-24 02:47:57",
- "updated": "2026-11-24 11:44:47",
+ "updated": "2026-11-26 13:12:23",
  "book": 27,
  "channel": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
  "method": "default",
- "state": "paused",
+ "state": "done",
  "command": null,
  "steps": [
   "translate"
@@ -2711,11 +2711,11 @@
    "sents": 5,
    "title": "36.",
    "needs": [],
-   "status": "pending",
-   "tries": 1,
-   "began": "2026-11-24 11:43:11",
-   "ended": "2026-11-24 11:44:47",
-   "note": "退出码 -15，见 M18-translate.log",
+   "status": "done",
+   "tries": 2,
+   "began": "2026-11-26 13:12:02",
+   "ended": "2026-11-26 13:12:23",
+   "note": "",
    "detail": ""
   }
  ],
