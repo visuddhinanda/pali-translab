@@ -24,9 +24,10 @@ description: "Atomic skill: review Pali-Chinese translations in a WikiPali chann
 
 ## 三条前提
 
-- **参考译文不能逐句对应。** 语序会调整、几句会并成一句、重复段会省略。所以材料里
-  巴利与被审译文**逐句带坐标**，参考译文**整段**给出，让 worker 在段落层面理解参考，
-  再把结论落回句子坐标。
+- **参考译文不能逐句对应，对应关系交给 worker 判断。** 参考多是别处导入的旧译本：几句并成一条
+  （坐标跨句）、语序调整、重复段省略。执行层**不替它配对**——按坐标配一定会配错或丢内容。
+  材料按段给全三样（巴利、被审译文、参考），各带各的坐标，worker 在段落层面理解参考，
+  再把结论落回被审译文的句子坐标。
 - **差异 ≠ 错误。** 参考可能意译、依注释增补、省略，也可能译错。裁决标准是巴利原文。
 - **一次只用一个参考。** 多个参考译本各跑一遍，结果分开存。
 
@@ -47,7 +48,8 @@ description: "Atomic skill: review Pali-Chinese translations in a WikiPali chann
 2. 加载 method（项目 `methods/<method>/ref-review.md` 优先于 `methods/default/ref-review.md`，整文件覆盖）
    与 `references/grading.md`
 3. 取资源：`wikipali get <book>:<para> … --json --channel <巴利> --channel <被审> --channel <参考>`
-4. 拼材料：每段先逐句列 `[坐标]` + 巴利 + 被审译文，再给该段参考译文的全文（各句按原顺序拼接）
+4. 拼材料：按段分三块——巴利（`[起-止]`）、被审译文（`[book-para-起-止]`）、参考译文（各条带自己的
+   `[起-止]`，原样列出，不与巴利配对、不丢弃坐标对不上的条目）
 5. 按 chunk 提交（见下），收回 JSONL
 6. 校验：坐标一句不漏；`quote` 能在该句译文里逐字找到；`err` 必须带 issues
 7. 落盘；不写 channel

@@ -4,8 +4,8 @@
 
     巴利 + 被审译文（逐句带坐标）+ 参考译文（整段） → claude -p → 逐句 JSONL
 
-**默认只落本地，不写 WikiPali。** `push` 子命令目前只打印将要执行的 `wikipali discuss-add`
-命令（dry-run），真正写入要等用户确认方案后再放开。
+结果先落本地；`run --push` 每块审完就把结果写成 WikiPali 批注（issue + assessment），
+`push` 不带 `--apply` 只打印将要写的内容。写入记台账 `<ref>/pushed/<book>.jsonl`，重跑不重复写。
 
 项目配置 `workspace/projects/<项目>/project.refreview.json`：
 
@@ -23,12 +23,14 @@
     ref_review.py scan   --project P --ref my                 # 各书的参考覆盖（按段抽样）
     ref_review.py run    --project P --ref my --book 93 [--paras 6-300] [--workers 6]
     ref_review.py report --project P --ref my [--book 93]
-    ref_review.py push   --project P --ref my --book 93       # 只打印命令，不写入
+    ref_review.py run    … --push                             # 每块审完即写入 WikiPali
+    ref_review.py push   --project P --ref my --book 93 [--apply]   # 补写 / 预览
 """
 import argparse
 import collections
 import datetime
 import glob
+import hashlib
 import json
 import os
 import subprocess
@@ -77,35 +79,75 @@ def audit(cfg, **rec):
 
 # ── 取数与切 chunk ──────────────────────────────────────────────────────
 def fetch(cfg, book, paras):
-    """逐句对齐：[{id, para, pali, zh, ref}]。只保留有巴利的句子。"""
+    """按段取三样东西，**各带各的坐标，不做对应**：
+
+        [{"para": n, "pali": [{ws, we, text}], "zh": [{id, uid, ws, we, text}], "ref": [{ws, we, text}]}]
+
+    参考译文是别处导入的旧译本，句界与巴利不一致：几句并成一句（坐标跨句）、语序调换、
+    省略重复段。程序按坐标替它配对一定会配错或丢内容（律藏 213 实测因此丢掉约四分之一句子的
+    参考），所以这里只管原样取齐，谁对应谁交给 worker 判断。
+    """
     rows = _wp.get_rows(book, paras, channels=[_wp.PALI_UID, cfg["channel"], cfg["ref_uid"]])
+    names = {_wp.PALI_UID: "pali", cfg["channel"]: "zh", cfg["ref_uid"]: "ref"}
     by = {}
     for r in rows:
-        cid = r["channel"]["id"]
-        name = {_wp.PALI_UID: "pali", cfg["channel"]: "zh", cfg["ref_uid"]: "ref"}.get(cid)
-        if name:
-            by.setdefault((r["paragraph"], r["word_start"], r["word_end"]), {})[name] = _wp.plain(r)
+        name = names.get(r["channel"]["id"])
+        text = _wp.plain(r)
+        if not name or not text.strip():
+            continue
+        d = {"ws": r["word_start"], "we": r["word_end"], "text": text}
+        if name == "zh":
+            d["id"] = f"{book}-{r['paragraph']}-{r['word_start']}-{r['word_end']}"
+            d["uid"] = r["id"]
+        by.setdefault(r["paragraph"], {"pali": [], "zh": [], "ref": []})[name].append(d)
     out = []
-    for k in sorted(by):
-        d = by[k]
-        if d.get("pali"):
-            out.append({"id": f"{book}-{k[0]}-{k[1]}-{k[2]}", "para": k[0], "pali": d["pali"],
-                        "zh": d.get("zh", ""), "ref": d.get("ref", "")})
+    for p in sorted(by):
+        d = by[p]
+        for k in d:
+            d[k].sort(key=lambda x: (x["ws"], x["we"]))
+        if d["pali"]:
+            out.append({"para": p, "book": book, **d})
     return out
 
 
 def plan(book, paras, budget):
-    """按巴利字符数把段落切成 chunk（纯本地计算）。单段超限独立成块，执行时再按句拆。"""
+    """按巴利字符数把段落切成 chunk（纯本地计算）。单段超限独立成块，执行时再拆。"""
     return _wp.chunk_paras(book, paras, budget=budget, max_paras=0)
 
 
-def split_sents(sents, budget):
-    """一个 chunk 的句子再按预算切（只有单段超限时才会切出多块）。"""
+def _size(para):
+    return sum(len(x["text"]) for x in para["pali"])
+
+
+def split_para(para, budget):
+    """单段超限时按巴利句界切成几部分。汉译按起始词归入各部分；参考只要与该部分的词范围
+    有重叠就带上（跨切点的参考两边都给，宁可重复不可缺）。"""
+    if _size(para) <= budget * 1.3:
+        return [para]
+    cuts, cur, size = [], [], 0
+    for x in para["pali"]:
+        if cur and size + len(x["text"]) > budget:
+            cuts.append(cur); cur, size = [], 0
+        cur.append(x); size += len(x["text"])
+    if cur:
+        cuts.append(cur)
+    out = []
+    for n, c in enumerate(cuts):
+        lo = c[0]["ws"] if n else 0
+        hi = c[-1]["we"] if n < len(cuts) - 1 else 10 ** 9
+        out.append({"para": para["para"], "book": para["book"], "part": (n + 1, len(cuts)), "pali": c,
+                    "zh": [x for x in para["zh"] if lo <= x["ws"] <= hi],
+                    "ref": [x for x in para["ref"] if x["ws"] <= hi and lo <= x["we"]]})
+    return out
+
+
+def parts(paras, budget):
+    """一个 chunk 的段落装成若干次调用：通常就是一次；有超限的单段才会多次。"""
     out, cur, size = [], [], 0
-    for s in sents:
-        if cur and size + len(s["pali"]) > budget * 1.3 and s["para"] == cur[-1]["para"]:
+    for u in (u for p in paras for u in split_para(p, budget)):
+        if cur and size + _size(u) > budget * 1.3:
             out.append(cur); cur, size = [], 0
-        cur.append(s); size += len(s["pali"])
+        cur.append(u); size += _size(u)
     if cur:
         out.append(cur)
     return out
@@ -126,28 +168,24 @@ def load_method(project, method="default"):
     return _body(p), _body(os.path.join(SKILL, "references", "grading.md"))
 
 
-def material(sents, lang):
-    """巴利与被审译文逐句带坐标；参考译文**整段**给出（句界不可靠，不逐句对）。"""
-    paras = []
-    for s in sents:
-        if paras and paras[-1][0]["para"] == s["para"]:
-            paras[-1].append(s)
-        else:
-            paras.append([s])
+def material(paras, lang):
+    """按段给全三样：巴利、被审译文、参考译文，各带各的坐标，不替 worker 配对。"""
     L = []
     for p in paras:
-        book = p[0]["id"].split("-")[0]
-        L.append(f"## 段 {book}:{p[0]['para']}")
-        L.append("【巴利与汉译，逐句】")
-        for s in p:
-            L += [f"[{s['id']}]", f"巴利：{s['pali']}", f"汉译：{s['zh'] or '（无）'}"]
-        r = " ".join(s["ref"].strip() for s in p if s["ref"].strip())
-        L += [f"【参考译文（{lang}），整段】", r or "（本段无参考译文）", ""]
+        part = f"（本段过长，这是第 {p['part'][0]}/{p['part'][1]} 部分）" if p.get("part") else ""
+        L.append(f"## 段 {p['book']}:{p['para']}{part}")
+        L.append("【巴利原文】")
+        L += [f"[{x['ws']}-{x['we']}] {x['text']}" for x in p["pali"]]
+        L.append("【汉译（被审）】")
+        L += [f"[{x['id']}] {x['text']}" for x in p["zh"]] or ["（本段无汉译）"]
+        L.append(f"【参考译文（{lang}）】")
+        L += [f"[{x['ws']}-{x['we']}] {x['text']}" for x in p["ref"]] or ["（本段无参考译文）"]
+        L.append("")
     return "\n".join(L)
 
 
-def build(tpl, std, sents, lang):
-    return tpl.replace("{{LANG}}", lang).replace("{{STD}}", std).replace("{{MATERIAL}}", material(sents, lang))
+def build(tpl, std, paras, lang):
+    return tpl.replace("{{LANG}}", lang).replace("{{STD}}", std).replace("{{MATERIAL}}", material(paras, lang))
 
 
 # ── 调 worker ───────────────────────────────────────────────────────────
@@ -224,31 +262,47 @@ def clean(row, zh):
 
 
 def merge(runs):
-    """多次运行合并：issue 取并集（同一处只留一条，级别取重的）。
-    结论从严：有 issue 就是 err；否则取各次里最低的一档（alt < ref < same），
-    每次都判 same 才是 same；noref 只在每次都是 noref 时成立。"""
+    """多次运行合并。
+
+    issue 取并集。不同遍在**同一处**（译文上的位置有重叠）报出的算同一个问题：最早一遍的那条
+    作主条原样保留，后面各遍的挂在它的 `more` 里（写入时作为跟帖），`top` 是其中最重的级别。
+    结论从严：有 issue 就是 err；否则取各遍里最低的一档（alt < ref < same），每遍都判 same
+    才是 same；noref 不参与，只在每遍都是 noref 时成立。
+    """
     order = {"alt": 1, "ref": 2, "same": 3}
     out = {"id": runs[0]["id"], "diff": "", "issues": [], "votes": [r["v"] for r in runs]}
     for r in runs:
         for i in r["issues"]:
             for k in out["issues"]:
                 a, b = i["at"], k["at"]
-                if (a and b and a[0] < b[1] and b[0] < a[1]) or (not a and not b and i["title"] == k["title"]):
+                seen = {k.get("run")} | {m.get("run") for m in k["more"]}
+                if i.get("run") not in seen and (
+                        (a and b and a[0] < b[1] and b[0] < a[1]) or (not a and not b and i["title"] == k["title"])):
+                    k["more"].append(i)
                     k["n"] += 1
-                    if SEVS.index(i["sev"]) > SEVS.index(k["sev"]):
-                        k.update({**i, "n": k["n"]})
+                    if SEVS.index(i["sev"]) > SEVS.index(k["top"]):
+                        k["top"] = i["sev"]
                     break
             else:
-                out["issues"].append({**i, "n": 1})
+                out["issues"].append({**i, "n": 1, "top": i["sev"], "more": []})
     if out["issues"]:
         out["v"] = "err"
-        out["diff"] = next((r["diff"] for r in runs if r["v"] == "err" and r["diff"]), "")
+        out["diff"] = next((r["diff"] for r in reversed(runs) if r["v"] == "err" and r["diff"]), "")
     else:
         seen = [r for r in runs if r["v"] in order]
         low = min(seen, key=lambda r: order[r["v"]]) if seen else runs[0]
         out["v"], out["diff"] = low["v"], low["diff"]
     out["score"] = score(out)
     return out
+
+
+def top(i):
+    """一条（合并后的）issue 的最终级别。"""
+    return i.get("top") or i["sev"]
+
+
+def severe(i):
+    return any(x["sev"] == "error" and x["cat"] in SEVERE for x in [i, *i.get("more", [])])
 
 
 def score(row):
@@ -265,7 +319,7 @@ def score(row):
         return {"same": 95, "ref": 90, "alt": 75}[v]
     base = 70
     for i in row["issues"]:
-        s = 30 if (i["sev"] == "error" and i["cat"] in SEVERE) else {"error": 50, "warning": 65, "suggestion": 70}[i["sev"]]
+        s = 30 if severe(i) else {"error": 50, "warning": 65, "suggestion": 70}[top(i)]
         base = min(base, s)
     return max(60 if base >= 60 else 10, base - 5 * (len(row["issues"]) - 1))
 
@@ -276,19 +330,20 @@ def do_chunk(cfg, tpl, std, book, paras, runs, force):
     res = os.path.join(cfg["dir"], "results", str(book), tag + ".jsonl")
     if os.path.exists(res) and not force:
         return "cached", tag, {}
-    sents = [s for s in fetch(cfg, book, paras) if s["zh"]]
-    has_ref = sum(1 for s in sents if s["ref"])
+    data = fetch(cfg, book, paras)
+    sents = [x for p in data for x in p["zh"]]
+    has_ref = sum(1 for p in data if p["ref"] and p["zh"])
     if not sents or not has_ref:
         audit(cfg, book=book, chunk=tag, state="skip", why="无译文" if not sents else "无参考", sents=len(sents))
         os.makedirs(os.path.dirname(res), exist_ok=True)
         open(res, "w").close()
         return "skip", tag, {}
-    zh = {s["id"]: s["zh"] for s in sents}
+    zh = {s["id"]: s["text"] for s in sents}
     per = collections.defaultdict(list)
     st = collections.Counter()
-    for part_no, part in enumerate(split_sents(sents, cfg["chunk_chars"])):
+    for part_no, part in enumerate(parts([p for p in data if p["zh"]], cfg["chunk_chars"])):
         prompt = build(tpl, std, part, cfg["ref_lang"])
-        ids = [s["id"] for s in part]
+        ids = [x["id"] for p in part for x in p["zh"]]
         for k in range(runs):
             cache = os.path.join(cfg["dir"], "llm-cache", str(book), f"{tag}.p{part_no}.r{k}.json")
             d = call(prompt, cache, cfg["model"], ids)
@@ -300,9 +355,13 @@ def do_chunk(cfg, tpl, std, book, paras, runs, force):
             st["missing"] += d.get("missing", 0)
             for row in parse(d["text"]):
                 if row.get("id") in zh:
-                    per[row["id"]].append(clean(row, zh[row["id"]]))
-    rows = [merge(per[s["id"]]) if per.get(s["id"]) else
-            {"id": s["id"], "v": "missing", "diff": "", "issues": [], "votes": [], "score": None}
+                    c = clean(row, zh[row["id"]])
+                    for i in c["issues"]:
+                        i["run"] = k
+                    per[row["id"]].append(c)
+    rows = [{**(merge(per[s["id"]]) if per.get(s["id"]) else
+               {"id": s["id"], "v": "missing", "diff": "", "issues": [], "votes": [], "score": None}),
+             "uid": s["uid"]}
             for s in sents]
     os.makedirs(os.path.dirname(res), exist_ok=True)
     tmp = res + ".tmp"
@@ -311,7 +370,7 @@ def do_chunk(cfg, tpl, std, book, paras, runs, force):
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     os.replace(tmp, res)
     c = collections.Counter(r["v"] for r in rows)
-    sev = collections.Counter(i["sev"] for r in rows for i in r["issues"])
+    sev = collections.Counter(top(i) for r in rows for i in r["issues"])
     noq = sum(1 for r in rows for i in r["issues"] if not i["at"])
     audit(cfg, book=book, chunk=tag, state="done", sents=len(rows), verdicts=dict(c), issues=dict(sev),
           quote_miss=noq, missing=c["missing"], cost=round(st["cost"], 3), secs=round(st["secs"]))
@@ -343,18 +402,29 @@ def cmd_run(a):
         return
     tot = collections.Counter()
 
+    if a.push:
+        ensure_identity(cfg)
+
     def one(c):
         try:
-            return do_chunk(cfg, tpl, std, a.book, c, runs, a.force)
+            state, tag, info = do_chunk(cfg, tpl, std, a.book, c, runs, a.force)
         except SystemExit as e:                     # _wp 读失败会 sys.exit；别让一个块拖垮整批
             audit(cfg, book=a.book, chunk=f"{c[0]}-{c[-1]}", state="fail", why=str(e)[:300])
             return "fail", f"{c[0]}-{c[-1]}", {}
+        if a.push and state in ("done", "cached"):
+            f = os.path.join(cfg["dir"], "results", str(a.book), tag + ".jsonl")
+            rows = [json.loads(x) for x in open(f, encoding="utf-8") if x.strip()]
+            info = {**info, "push": dict(push_rows(cfg, a.book, rows, apply=True))}
+            if state == "cached" and any(v for k, v in info["push"].items() if k != "skip"):
+                state = "pushed"
+        return state, tag, info
 
     with ThreadPoolExecutor(workers) as ex:
         for state, tag, info in ex.map(one, chunks):
             tot[state] += 1
             if state != "cached":
-                print(f"  [{state}] {a.book}:{tag}", dict(info.get("c", {})), dict(info.get("sev", {})), flush=True)
+                print(f"  [{state}] {a.book}:{tag}", dict(info.get("c", {})), dict(info.get("sev", {})),
+                      info.get("push", ""), flush=True)
     print("完成：", dict(tot))
     if tot["fail"]:
         sys.exit(1)
@@ -374,7 +444,7 @@ def cmd_report(a):
     for r in results(cfg, a.book):
         c[r["v"]] += 1
         for i in r["issues"]:
-            sev[i["sev"]] += 1; cat[f"{i['sev']}/{i['cat']}"] += 1; noq += not i["at"]
+            sev[top(i)] += 1; cat[f"{top(i)}/{i['cat']}"] += 1; noq += not i["at"]
     n = sum(c.values())
     if not n:
         print("没有结果"); return
@@ -387,23 +457,207 @@ def cmd_report(a):
         print(f"  {k:<24} {v}")
 
 
-def cmd_push(a):
-    """**只打印**将要执行的命令。真正写入等用户确认后再放开。"""
-    cfg = load_cfg(a.project, a.ref)
-    method = f"ref-{a.ref}"
-    n = 0
-    for r in results(cfg, a.book):
+VERDICT_TEXT = {
+    "same": "与{lang}参考译文意思相同。",
+    "ref": "与{lang}参考译文有出入，对照巴利原文汉译无误。",
+    "alt": "与{lang}参考译文有出入，巴利两解皆通，待人工确认。",
+}
+_PUSH_LOCK = threading.Lock()
+_WARM = {"done": False, "lock": threading.Lock()}
+
+
+class _NoLock:
+    def __enter__(self): return self
+    def __exit__(self, *a): return False
+
+
+_NOLOCK = _NoLock()
+
+
+def method_name(cfg):
+    return f"ref-{cfg['ref_name']}"                 # assessment 的方法名（≤16 位）
+
+
+def ensure_identity(cfg):
+    """写入前把署名身份对准 worker 模型：editor = 授权人，co_editor = 这个模型。"""
+    name = cfg["model"].split("[")[0]
+    r = subprocess.run([_wp._exe(), "ensure-model", "--name", name, "--model", cfg["model"]],
+                       capture_output=True, text=True)
+    if r.returncode:
+        sys.exit(f"ensure-model 失败：{r.stderr.strip()[:300]}")
+    print(f"署名身份：{name}")
+
+
+def _md(t):
+    return (t or "").replace("`", "")              # 批注正文里不用反引号
+
+
+def issue_body(cfg, i):
+    q = f"「{_md(i['quote'])}」" if i.get("quote") else "（整句）"
+    return "\n".join([
+        f"1. **原文**：*{_md(i.get('pali'))}*",
+        f"2. **译文**：{q}",
+        f"3. **理由**：{_md(i.get('reason'))}",
+        f"4. **建议修改为**：「{_md(i.get('fix'))}」",
+        "",
+        f"（参考译文审稿 {method_name(cfg)}：对照{cfg['ref_lang']}参考译文）",
+    ])
+
+
+def assessment_body(cfg, r):
+    if r["v"] == "err":
+        c = collections.Counter(top(i) for i in r["issues"])
+        head = (f"有 {len(r['issues'])} 处问题（" +
+                "、".join(f"{k} {c[k]}" for k in ("error", "warning", "suggestion") if c[k]) + "），见本句 issue。")
+    else:
+        head = VERDICT_TEXT[r["v"]].format(lang=cfg["ref_lang"])
+    diff = _md(r.get("diff"))
+    return head + (f"\n\n差异：{diff}" if diff and r["v"] != "same" else "")
+
+
+def reply_body(cfg, i, base):
+    lines = [f"再审一遍，同一处仍报出问题：**[{_md(i['cat'])}] {_md(i['title'])}**（{i['sev']}）", "",
+             issue_body(cfg, i)]
+    if SEVS.index(i["sev"]) > SEVS.index(base["sev"]):
+        lines.insert(1, f"级别由 {base['sev']} 调为 {i['sev']}。")
+    return "\n".join(lines)
+
+
+def issue_key(sid, i):
+    return f"{sid}|issue|{i['sev']}|{i['title']}|{i.get('quote', '')}"
+
+
+def items(cfg, r):
+    """一句要写的批注，按顺序：[(动作, 台账键, 内容)]。
+
+    add    新建 issue / assessment，内容是 discuss-add 的参数（几种锚定方式，依次试）
+    reply  同一处后一遍报出的问题，跟在主条下面；内容是 (主条的键, 正文)
+    sev    后一遍定级更重时把主条的级别调上去（正文不动）；内容是 (主条的键, 级别)
+    """
+    out = []
+    target = ["--sent", r["uid"]] if r.get("uid") else None
+    if not target:
         book, para, ws, we = r["id"].split("-")
-        base = f"wikipali discuss-add {book}:{para} --channel {cfg['channel']} --words {ws}-{we}"
-        if r["score"] is not None:
-            print(f"{base} --type assessment --score {r['score']} --method {method} --content {r['v']!r}")
-            n += 1
-        for i in r["issues"]:
-            q = f" --quote-exact {i['quote']!r}" if i["at"] else ""
-            print(f"{base} --type issue --severity {i['sev']} --title {'[' + i['cat'] + '] ' + i['title']!r}{q}"
-                  f"  # 正文四项：原文 / 译文 / 理由 / 建议修改为")
-            n += 1
-    print(f"# 共 {n} 条（dry-run，未写入）", file=sys.stderr)
+        target = [f"{book}:{para}", "--channel", cfg["channel"], "--words", f"{ws}-{we}"]
+    for i in r["issues"]:
+        base = [*target, "--type", "issue", "--severity", i["sev"],
+                "--title", f"[{i['cat']}] {i['title']}"[:200], "--content", issue_body(cfg, i)]
+        tries = [base]                               # 锚定不上就退一步：位置 → 只给摘录 → 挂整句
+        if i.get("at"):
+            q = ["--quote-exact", i["quote"]]
+            tries = [base + q + ["--pos-start", str(i["at"][0]), "--pos-end", str(i["at"][1])], base + q, base]
+        bk = issue_key(r["id"], i)
+        out.append(("add", bk, tries))
+        for m in i.get("more", []):
+            out.append(("reply", f"{r['id']}|reply|{m.get('run')}|{m['title']}|{m.get('quote', '')}",
+                        (bk, reply_body(cfg, m, i))))
+        if top(i) != i["sev"]:
+            out.append(("sev", f"{bk}|sev|{top(i)}", (bk, top(i))))
+    if r.get("score") is not None:
+        body = assessment_body(cfg, r)
+        out.append(("add", f"{r['id']}|assessment",
+                    [[*target, "--type", "assessment", "--score", str(r["score"]),
+                      "--method", method_name(cfg), "--content", body]]))
+    return out
+
+
+def ledger_path(cfg, book):
+    return os.path.join(cfg["dir"], "pushed", f"{book}.jsonl")
+
+
+def ledger(cfg, book):
+    f = ledger_path(cfg, book)
+    done = {}
+    if os.path.exists(f):
+        for x in open(f, encoding="utf-8"):
+            if x.strip():
+                d = json.loads(x)
+                done[d["key"]] = d
+    return done
+
+
+def _sum(args):
+    """assessment 的内容指纹：分数或理由变了才重写（同一句再写是覆盖）。"""
+    return hashlib.md5("\x00".join(args[2:]).encode()).hexdigest()[:12]
+
+
+def wp_write(cfg, book, key, cmds, extra=None):
+    """执行一条写入（cmds 里几种写法依次试，成了就停），记台账。返回台账条目或 None。"""
+    out = ""
+    for n, cmd in enumerate(cmds):
+        r = subprocess.run([_wp._exe(), *cmd, "-y"], capture_output=True, text=True)
+        out = r.stdout + r.stderr
+        rid = next((x.split("：", 1)[1].strip() for x in out.splitlines() if x.startswith("已提交：")), "")
+        if not r.returncode and rid:
+            sig = next((x.split("：", 1)[1].strip() for x in out.splitlines() if x.startswith("署名核对：")), "")
+            rec = {"key": key, "id": rid, "sig": sig, **(extra or {}), **({"fallback": n} if n else {}),
+                   "ts": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
+            with _PUSH_LOCK:
+                os.makedirs(os.path.dirname(ledger_path(cfg, book)), exist_ok=True)
+                with open(ledger_path(cfg, book), "a", encoding="utf-8") as f:
+                    f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            return rec
+    audit(cfg, book=book, state="push-fail", key=key, why=out.strip()[-300:])
+    return None
+
+
+def push_rows(cfg, book, rows, apply):
+    """把一块的结果写成批注。台账里已有的跳过（assessment 看内容指纹，变了就覆盖）；
+    写入不自动重试，失败记台账，下次补写。"""
+    done = ledger(cfg, book)
+    c = collections.Counter()
+    for r in rows:
+        if r["v"] == "missing":
+            continue
+        for act, key, body in items(cfg, r):
+            extra = None
+            if act == "add":
+                cmds = [["discuss-add", *t] for t in body]
+                if key.endswith("|assessment"):
+                    extra = {"sum": _sum(body[0]), "score": r["score"]}
+                    if done.get(key, {}).get("sum") == extra["sum"]:
+                        c["skip"] += 1
+                        continue
+                elif key in done:
+                    c["skip"] += 1
+                    continue
+            else:
+                if key in done:
+                    c["skip"] += 1
+                    continue
+                base = done.get(body[0])
+                if not base:                         # 主条没写成，跟帖无处可挂
+                    c["fail"] += 1 if apply else 0
+                    continue
+                cmds = [["discuss-reply", base["id"], "--content", body[1]]] if act == "reply" else \
+                       [["discuss-edit", base["id"], "--severity", body[1]]]
+            kind = "assess" if extra else {"add": "issue", "reply": "reply", "sev": "sev"}[act]
+            if not apply:
+                print("wikipali " + " ".join(repr(x) if " " in x or "\n" in x else x for x in cmds[0]))
+                c[kind] += 1
+                done[key] = {"id": "<dry>"}
+                continue
+            with (_WARM["lock"] if not _WARM["done"] else _NOLOCK):   # 第一次写入单独做：签授权会写凭据文件
+                rec = wp_write(cfg, book, key, cmds, extra)
+                _WARM["done"] = _WARM["done"] or bool(rec)
+            if rec:
+                done[key] = rec
+                c[kind] += 1
+            else:
+                c["fail"] += 1
+    return c
+
+
+def cmd_push(a):
+    cfg = load_cfg(a.project, a.ref)
+    if a.model:
+        cfg["model"] = a.model
+    if a.apply:
+        ensure_identity(cfg)
+    c = push_rows(cfg, a.book, list(results(cfg, a.book)), apply=a.apply)
+    print(f"# {dict(c)}" + ("" if a.apply else "（未写入；加 --apply 写入）"), file=sys.stderr)
+    if c["fail"]:
+        sys.exit(1)
 
 
 def cmd_scan(a):
@@ -418,8 +672,8 @@ def cmd_scan(a):
         if not ps:
             continue
         samp = ps[::max(1, len(ps) // 20)][:20]
-        sents = fetch(cfg, b, samp)
-        zp = {s["para"] for s in sents if s["zh"]}; rp = {s["para"] for s in sents if s["ref"]}
+        data = fetch(cfg, b, samp)
+        zp = {p["para"] for p in data if p["zh"]}; rp = {p["para"] for p in data if p["ref"]}
         tot = sum(chars.values())
         out.append({"book": b, "chars": tot, "sample": len(samp), "zh": len(zp), "ref": len(rp)})
         if rp:
@@ -445,6 +699,9 @@ def main():
             p.add_argument("--chunk-chars", type=int); p.add_argument("--runs", type=int)
             p.add_argument("--workers", type=int, default=6); p.add_argument("--limit", type=int)
             p.add_argument("--force", action="store_true"); p.add_argument("--dry-run", action="store_true")
+            p.add_argument("--push", action="store_true", help="每块审完即写入 WikiPali")
+        if name == "push":
+            p.add_argument("--apply", action="store_true"); p.add_argument("--model")
     a = ap.parse_args()
     {"scan": cmd_scan, "run": cmd_run, "report": cmd_report, "push": cmd_push}[a.cmd](a)
 
