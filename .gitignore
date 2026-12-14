@@ -31,6 +31,9 @@ __pycache__/
 # 重新规划要用的对齐表 / 对照表（含手工 overrides）与故事型计划的专名表
 !/workspace/projects/*/align.json
 !/workspace/projects/*/align/
+# note_align 的模型原始输出（重试用）与删除留底（带账号资料）不进仓库
+/workspace/projects/*/align/*/llm-cache/
+/workspace/projects/*/align/*/deleted-*.jsonl
 !/workspace/projects/*/names.json
 !/workspace/projects/*/project.scan.json
 !/workspace/terms/
