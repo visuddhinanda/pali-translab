@@ -500,7 +500,7 @@ def issue_body(cfg, i):
         f"3. **理由**：{_md(i.get('reason'))}",
         f"4. **建议修改为**：「{_md(i.get('fix'))}」",
         "",
-        f"（参考译文审稿 {method_name(cfg)}：对照{cfg['ref_lang']}参考译文）",
+        f"（参考译文审稿 {method_name(cfg)}：对照{cfg['ref_lang']}参考译文，参考 channel：{cfg['ref_uid']}）",
     ])
 
 
