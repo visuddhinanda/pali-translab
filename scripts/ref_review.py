@@ -512,7 +512,8 @@ def assessment_body(cfg, r):
     else:
         head = VERDICT_TEXT[r["v"]].format(lang=cfg["ref_lang"])
     diff = _md(r.get("diff"))
-    return head + (f"\n\n差异：{diff}" if diff and r["v"] != "same" else "")
+    return (head + (f"\n\n差异：{diff}" if diff and r["v"] != "same" else "") +
+            f"\n\n（参考 channel：{cfg['ref_uid']}）")
 
 
 def reply_body(cfg, i, base):
