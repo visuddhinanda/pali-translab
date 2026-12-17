@@ -433,6 +433,8 @@ def do_pair(a, rules, cs, parent, child, ctx, only=None):
     """做一对，返回 (结果, 上一层没有被解释词的句子)。`only` 给定时子层只取这几句（补挂）。"""
     pid, kind = pair_id(parent, child), pair_kind(parent, child)
     base = os.path.join(a.dir, "align", a.book_name)
+    g = str(cs).split("+")                     # 并组太多时标签进文件名会超长：缩成 首-末xN
+    tag = cs if len(str(cs)) <= 60 else f"{g[0]}-{g[-1]}x{len(g)}"
     psents, csents = sentences(ctx, parent["book"]), sentences(ctx, child["book"])
     if only is not None:
         csents = [s for s in csents if s["sid"] in set(only)]
@@ -449,7 +451,7 @@ def do_pair(a, rules, cs, parent, child, ctx, only=None):
     for k, part in enumerate(parts, 1):
         prompt = rules + "\n\n" + material(parent, child, psents, part,
                                            title if k == 1 else None, carry)
-        cache = os.path.join(base, "llm-cache", f"cs{cs}.{pid}.c{k}")
+        cache = os.path.join(base, "llm-cache", f"cs{tag}.{pid}.c{k}")
         good, lo, bad, npr = [], [], ["没有调用"], []
         for r in (1, 2):                       # 有问题就带着问题清单重做一次
             d = call(prompt, f"{cache}.r{r}.json", a.model)
@@ -462,13 +464,17 @@ def do_pair(a, rules, cs, parent, child, ctx, only=None):
                 break
             prompt += ("\n\n## 上一次输出的问题\n" + "\n".join(f"- {x}" for x in bad)
                        + "\n\n上一次的输出：\n" + d["text"] + "\n\n修正后重新输出完整的 JSONL。")
+        if len(bad) == 1 and "没进任何一条对应" in bad[0] and good:
+            # 重做一次模型仍漏掉的句子：按挂不上留白，不因此整对不写
+            lo = lo + bad[0].split("：", 1)[1].split()
+            bad = []
         items += good
         loose += lo
         nopar += npr
         problems += [f"块 {k}/{len(parts)}：{x}" for x in bad]
         if good:
             carry = {x: good[-1][x] for x in good[-1] if x != "note"}
-    out = os.path.join(base, f"cs{cs}.{pid}.jsonl")
+    out = os.path.join(base, f"cs{tag}.{pid}.jsonl")
     os.makedirs(base, exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         for it in items:
