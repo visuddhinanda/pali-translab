@@ -10,7 +10,7 @@
 项目配置 `workspace/projects/<项目>/project.refreview.json`：
 
     {"channel": "<被审 channel uid>",
-     "refs": {"my": {"uid": "…", "lang": "缅文"}, …},          # 参考可带 "assess": false —— 只写 issue 不写评分
+     "refs": {"my": {"uid": "…", "lang": "缅文"}, …},          # 参考可带 "assess": false（只写 issue 不写评分）或 "fill"（别的参考已评分的句子不再评，只补没评过的）
      "model": "claude-opus-5-5", "chunk_chars": 6000, "runs": 2}
 
 产物（都在项目目录下，按参考分开）：
@@ -66,7 +66,7 @@ def load_cfg(project, ref):
     cfg["ref_uid"] = cfg["refs"][ref]["uid"]
     cfg["ref_lang"] = cfg["refs"][ref]["lang"]
     cfg["ref_name"] = ref
-    cfg["ref_assess"] = cfg["refs"][ref].get("assess", True)   # false：这个参考只写 issue，不写评分（一句只留一条评分，免得盖掉别的参考的）
+    cfg["ref_assess"] = cfg["refs"][ref].get("assess", True)   # false 不写评分；"fill" 只补别的参考没评过的句子（一句只留一条评分，免得盖掉）
     return cfg
 
 
@@ -607,11 +607,22 @@ def push_rows(cfg, book, rows, apply):
     """把一块的结果写成批注。台账里已有的跳过（assessment 看内容指纹，变了就覆盖）；
     写入不自动重试，失败记台账，下次补写。"""
     done = ledger(cfg, book)
+    scored = set()                                   # assess="fill"：别的参考已评过分的句子，不再评
+    if cfg.get("ref_assess") == "fill":
+        for f in glob.glob(os.path.join(os.path.dirname(cfg["dir"]), "*", "pushed", f"{book}.jsonl")):
+            if os.path.dirname(os.path.dirname(f)) != cfg["dir"]:
+                for x in open(f, encoding="utf-8"):
+                    if x.strip():
+                        k = json.loads(x)["key"]
+                        if k.endswith("|assessment"):
+                            scored.add(k)
     c = collections.Counter()
     for r in rows:
         if r["v"] == "missing":
             continue
         for act, key, body in items(cfg, r):
+            if key in scored:
+                continue
             extra = None
             if act == "add":
                 cmds = [["discuss-add", *t] for t in body]

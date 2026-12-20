@@ -3,7 +3,7 @@
   "refs": {
     "my":  {"uid": "9cb437ec-9f8e-11f1-b459-1be599c73338", "lang": "缅文", "name": "my-tipitaka"},
     "mcu": {"uid": "e4a5beae-013b-4d1e-a02f-1714fe3de29b", "lang": "泰文", "name": "MCU ฉบับมหาจุฬาฯ"},
-    "mbu": {"uid": "eed150f9-9ba6-49eb-a987-08391951e708", "lang": "泰文", "name": "MBU ฉบับมหามกุฏฯ", "assess": false}
+    "mbu": {"uid": "eed150f9-9ba6-49eb-a987-08391951e708", "lang": "泰文", "name": "MBU ฉบับมหามกุฏฯ", "assess": "fill"}
   },
   "model": "claude-opus-5-5",
   "chunk_chars": 6000,
