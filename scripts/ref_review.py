@@ -10,7 +10,7 @@
 项目配置 `workspace/projects/<项目>/project.refreview.json`：
 
     {"channel": "<被审 channel uid>",
-     "refs": {"my": {"uid": "…", "lang": "缅文"}, …},
+     "refs": {"my": {"uid": "…", "lang": "缅文"}, …},          # 参考可带 "assess": false —— 只写 issue 不写评分
      "model": "claude-opus-5-5", "chunk_chars": 6000, "runs": 2}
 
 产物（都在项目目录下，按参考分开）：
@@ -66,6 +66,7 @@ def load_cfg(project, ref):
     cfg["ref_uid"] = cfg["refs"][ref]["uid"]
     cfg["ref_lang"] = cfg["refs"][ref]["lang"]
     cfg["ref_name"] = ref
+    cfg["ref_assess"] = cfg["refs"][ref].get("assess", True)   # false：这个参考只写 issue，不写评分（一句只留一条评分，免得盖掉别的参考的）
     return cfg
 
 
@@ -554,7 +555,7 @@ def items(cfg, r):
                         (bk, reply_body(cfg, m, i))))
         if top(i) != i["sev"]:
             out.append(("sev", f"{bk}|sev|{top(i)}", (bk, top(i))))
-    if r.get("score") is not None:
+    if r.get("score") is not None and cfg.get("ref_assess", True):
         body = assessment_body(cfg, r)
         out.append(("add", f"{r['id']}|assessment",
                     [[*target, "--type", "assessment", "--score", str(r["score"]),
