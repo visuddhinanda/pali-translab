@@ -1,0 +1,27 @@
+{
+  "reviewed": {
+    "first": 8861,
+    "second": 8861,
+    "both": 8861,
+    "first_only": 0,
+    "second_only": 0
+  },
+  "issue_sentences": {
+    "first": 313,
+    "second": 1897,
+    "both": 286,
+    "first_only": 27,
+    "second_only": 1611
+  },
+  "issues_exact_anchor_and_category": {
+    "first": 345,
+    "second": 2234,
+    "both": 95,
+    "first_only": 250,
+    "second_only": 2139
+  },
+  "issue_counts": [
+    345,
+    2234
+  ]
+}

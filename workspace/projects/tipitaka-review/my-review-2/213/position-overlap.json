@@ -1,0 +1,12 @@
+{
+  "rule": "Same sentence; half-open Chinese text offsets intersect; category ignored. Missing offsets unclassified.",
+  "first_hits": 305,
+  "second_hits": 310,
+  "first_no_overlap": 38,
+  "second_no_overlap": 1924,
+  "first_missing": 2,
+  "overlap_pairs": 325,
+  "maximum_one_to_one": 293,
+  "first_with_multiple": 20,
+  "second_with_multiple": 15
+}

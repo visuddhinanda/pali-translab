@@ -1,0 +1,55 @@
+{
+  "first": {
+    "warning": {
+      "total": 174,
+      "overlap": 145,
+      "only": 28,
+      "unknown": 1,
+      "exact": 43
+    },
+    "error": {
+      "total": 166,
+      "overlap": 156,
+      "only": 9,
+      "unknown": 1,
+      "exact": 52
+    },
+    "suggestion": {
+      "total": 5,
+      "overlap": 4,
+      "only": 1,
+      "unknown": 0,
+      "exact": 0
+    }
+  },
+  "second": {
+    "warning": {
+      "total": 734,
+      "overlap": 106,
+      "only": 628,
+      "unknown": 0,
+      "exact": 43
+    },
+    "error": {
+      "total": 1500,
+      "overlap": 204,
+      "only": 1296,
+      "unknown": 0,
+      "exact": 52
+    }
+  },
+  "pairs": {
+    "warning": {
+      "warning": 98,
+      "error": 56
+    },
+    "error": {
+      "warning": 8,
+      "error": 159
+    },
+    "suggestion": {
+      "warning": 2,
+      "error": 2
+    }
+  }
+}
